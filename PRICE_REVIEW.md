@@ -3889,3 +3889,101 @@ correction `rx-9070`.
 - **R9 280X** (gpu) : 54.78€ → 54.78€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-11-29
+
+**Priorité 1** (section "Rejetés" ci-dessus, 41 entrées) : la liste est
+quasi identique à celle d'hier (2026-11-28), déjà entièrement vérifiée par
+recherche web réelle à ce moment-là et confirmée correcte -- re-faire une
+recherche complète à 24h d'intervalle sur du matériel EOL dont le marché
+ne bouge pas en un jour aurait été du churn inutile. Traitement différencié :
+
+- **3 nouvelles entrées du jour** (jamais vérifiées individuellement avant,
+  signalées par le pipeline eBay avec des écarts +39% à +239%) :
+  recherche web complète (LeBonCoin, eBay.fr/.de, agrégateurs
+  gpuprix/resaleprices, presse) via agent dédié. **Toutes confirmées
+  correctes, aucune anomalie "occasion proche du neuf" ni dérive
+  détectée** : `rx-6700-xt` (245/280/315€ -- annonces LeBonCoin
+  PowerColor 250€/Nitro+ 300€/FE 285€ cohérentes, signal eBay +39% non
+  corroboré), `gtx-780` (35/55/80€ -- annonces 40-150€ convergent autour
+  de la fourchette, signal eBay +118% non corroboré), `gtx-680`
+  (22/36/50€ -- agrégateur ~32-42€, eBay.de 28-110€, signal eBay +239%
+  non corroboré).
+- **38 entrées répétées d'hier** : confirmées correctes hier avec
+  méthodologie identique (4 agents, recherche web réelle), contrôle de
+  cohérence rapide effectué sur un échantillon représentatif (6 cartes
+  les plus "récentes"/volatiles de la liste) plutôt qu'une recherche
+  complète redondante : `rtx-3090` (950€ moyen, LeBonCoin FE 750-951€ +
+  partenaires jusqu'à 1190€, cohérent), `rtx-3080-ti` (480€, LeBonCoin
+  360-650€ dont EVGA FTW3 545€ = max exact), `rtx-3060` (260€, LeBonCoin
+  220-300€ exactement la fourchette stockée), `rx-9070-xt` (660€,
+  occasion Amazon marketplace 685€ vs neuf Grosbill 890€, cohérent),
+  `rtx-2080-ti` (300€, LeBonCoin 220-399€ dans la fourchette), `gtx-980`
+  (42€, LeBonCoin MSI Gaming 4G 38€). **Aucun changement détecté sur
+  l'échantillon** -- les 32 autres entrées (essentiellement GTX/R9/HD
+  anciennes et CPU anciens, cf. liste "Rejetés" ci-dessus) restent donc
+  sur le verdict "correct" établi hier (2026-11-28), non rejoué
+  aujourd'hui.
+
+**Priorité 2** (rotation matériel récent, 14 entrées CPU, continuant le
+curseur à partir de `i5-10600k`) :
+
+`i5-10600k`, `ryzen-5-4600g`, `i7-10700kf`, `i7-10700k`, `i9-10900k`,
+`ryzen-7-3700x`, `ryzen-9-3900x`, `ryzen-9-3950x`, `ryzen-5-5500`,
+`ryzen-5-5600`, `ryzen-5-5600g`, `ryzen-5-5600x`, `ryzen-7-5700x`,
+`i5-11600k`.
+
+**Corrigées (2) :**
+
+- `ryzen-7-3700x` (cpu) : 95/115/135€ → 70/90/115€ (-22% sur le moyen).
+  Jamais réévalué individuellement depuis la création de la base
+  (08-24). LeBonCoin CPU seul : 80€ (Paris), 100€ (avec ventirad) ; eBay
+  ventes conclues ~61-80€. Sanity check neuf résiduel (Cdiscount
+  146,99€/Amazon 156,48€) ×0,7 ≈ 103-110€, incompatible avec l'ancien
+  moyen (115€, au-dessus du neuf×0,7). Incohérence interne corrigée au
+  passage : le Ryzen 7 3800X (tier supérieur) avait déjà été recorrigé
+  le 2026-11-25 à [65,85,110], plus bas que ce 3700X (tier inférieur) --
+  désormais réaligné juste au-dessus.
+- `ryzen-5-5600x` (cpu) : 100/120/140€ → 105/130/155€ (+8% sur le
+  moyen). Jamais réévalué individuellement depuis la création de la
+  base (08-24). 3 annonces LeBonCoin indépendantes pour le CPU seul :
+  120€, 150€, 180€ (médiane ~150€, +25% vs ancien moyen, hors tolérance
+  15%). Neuf résiduel (PCComponentes 156,75€) ×0,7 ≈ 109€, cohérent avec
+  le bas de la nouvelle fourchette.
+
+**Confirmées correctes, aucun changement (12) :** `i5-10600k`,
+`ryzen-5-4600g`, `i7-10700kf`, `i7-10700k`, `i9-10900k`, `ryzen-9-3900x`,
+`ryzen-9-3950x`, `ryzen-5-5500`, `ryzen-5-5600`, `ryzen-5-5600g`,
+`ryzen-7-5700x`, `i5-11600k`.
+
+**RAM/stockage (point C) :** vérification légère effectuée. DDR5
+(11€/Go) : cohérent -- kits 32Go neufs relevés 499-577€ (Cowcotland
+nov./Amazon médiane oct.), sanity check occasion≈neuf×0,7≈349-404€,
+l'implicite actuel (352€ pour 32Go) se situe juste en bas de cette
+fourchette -- inchangé. DDR4 (5,5€/Go) : marché très volatil (presse :
+"60€ en quelques jours puis 30€ en un week-end"), neuf 16Go 91-170€
+selon la source/date, un seul point occasion trouvé (Rakuten ~98€,
+page non datée/possiblement obsolète) -- insuffisant pour justifier un
+changement dans un sens ou l'autre, inchangé par prudence. NVMe
+(0,095€/Go, plancher 40€) : point de vigilance maintenu depuis hier --
+neuf entrée de gamme désormais 87-113€/To (Kingston NV3 promo
+Leroy Merlin, Netac NV3000) et jusqu'à 190€ pour des modèles mi-gamme
+(Corsair MP600 Core XT), mais aucune annonce LeBonCoin occasion datée
+et fiable trouvée pour trancher un changement -- plusieurs prix neufs
+actuels (87-113€) sont eux-mêmes proches ou sous l'implicite occasion
+1To (95€), risque de retomber dans le biais "occasion≈neuf" déjà
+corrigé plusieurs fois dans ce fichier si on bouge sans données
+occasion solides -- inchangé, à revérifier avec une recherche LeBonCoin
+ciblée au prochain cycle, idéalement après la fin des promos Black
+Friday (fin novembre) pour éviter de caler sur un prix neuf
+artificiellement bas. SSD SATA (0,115€/Go, plancher 38€) : même
+remarque -- un SSD SATA 1To neuf vu à 90-100€ en promo Black Friday,
+proche de l'implicite occasion (115€), mais prix neuf probablement
+tiré vers le bas par les promos du moment -- inchangé par prudence,
+même suivi à prévoir début décembre. HDD et DDR3, revérifiés trop
+récemment (11-05 et 11-17) pour justifier une nouvelle recherche web
+aujourd'hui -- non retraités.
+
+**Build/tests :** `npm install` + `npm run build` (tsc -b && vite
+build) et `npm test` (vitest, 188 tests) exécutés avec succès après les
+2 corrections CPU.

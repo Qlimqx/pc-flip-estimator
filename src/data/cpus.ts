@@ -731,10 +731,19 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 7 3700X',
     marque: 'AMD',
     socket: 'AM4',
-    min: 95,
-    moyen: 115,
-    max: 135,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-11-29 (vérification quotidienne IA) : jamais réévalué
+    // individuellement depuis la création de la base (08-24). LeBonCoin CPU
+    // seul : 80€ (Paris), 100€ (avec ventirad) ; eBay ventes conclues
+    // ~61-80€. Sanity check neuf résiduel (Cdiscount 146,99€/Amazon 156,48€)
+    // x0,7 ≈ 103-110€, incompatible avec l'ancien moyen (115€, au-dessus du
+    // neuf x0,7). Incohérence interne corrigée au passage : le Ryzen 7 3800X
+    // (tier supérieur) avait déjà été recorrigé le 2026-11-25 à
+    // [65,85,110], plus bas que ce 3700X (tier inférieur) -- désormais
+    // réaligné juste au-dessus.
+    min: 70,
+    moyen: 90,
+    max: 115,
+    dateMaj: '2026-11-29',
     faciliteRevente: 0.7,
     decoteAnciennete: 0.95,
     tier: 3,
@@ -833,10 +842,16 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 5 5600X',
     marque: 'AMD',
     socket: 'AM4',
-    min: 100,
-    moyen: 120,
-    max: 140,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-11-29 (vérification quotidienne IA) : jamais réévalué
+    // individuellement depuis la création de la base (08-24). 3 annonces
+    // LeBonCoin indépendantes pour le CPU seul : 120€, 150€, 180€ (médiane
+    // ~150€, +25% vs ancien moyen 120€, hors tolérance). Neuf résiduel
+    // (PCComponentes 156,75€) x0,7 ≈ 109€, cohérent avec le bas de la
+    // nouvelle fourchette.
+    min: 105,
+    moyen: 130,
+    max: 155,
+    dateMaj: '2026-11-29',
     faciliteRevente: 0.85,
     decoteAnciennete: 1.0,
     tier: 3,
