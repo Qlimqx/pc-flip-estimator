@@ -77,6 +77,20 @@ export const STORAGE_TYPE_LABELS: Record<StorageType, string> = {
 // dernier calibrage réellement basé sur des annonces concrètes (10-18) :
 // nvme ramené à 0,095€/Go, plancher 40€.
 //
+// Corrigé le 2026-11-30 (vérification quotidienne IA) : le pipeline eBay a
+// flaggé nvme (0,143€/Go mesuré, +51% vs base, "à vérifier") sans trancher.
+// 3 sources neuf indépendantes confirment une hausse réelle depuis la
+// dernière vérification (10-18/10-26) : Corsair MP600 Core XT 1To à
+// 189,99€ (Amazon/Clubic, nov. 2026), Samsung 990 EVO Plus 1To à 239,95€
+// (LDLC), prix de détail moyen NVMe Gen4 1To ~144$ mi-octobre + contrat NAND
+// TLC 1To +123% en 6 mois (overclocking.com/Kioxia) -- la pénurie NAND
+// documentée depuis fin 2025 s'est donc bien aggravée sur ce segment.
+// neuf×0,7 sur ces repères implique ~96-168€/To occasion ; nvme relevé à
+// 0,115€/Go (milieu prudent de cette fourchette, pas la mesure brute eBay
+// non vérifiée) et le plancher de 40 à 45€. ddr3/ddr4/ddr5/hdd/ssd
+// revérifiés ce même jour (dont le flag ssd +37% du pipeline) sans source
+// occasion indépendante permettant de corroborer un changement -- inchangés.
+//
 // Corrigé le 2026-11-03 : hdd revérifié pour la première fois depuis le
 // 08-24 -- pénurie spécifique au disque dur mécanique (rachat massif des
 // capacités par les hyperscalers IA, distincte de la pénurie DRAM/NAND),
@@ -122,8 +136,8 @@ export const STORAGE_TYPE_PRICING: Record<StorageType, StorageTypePricing> = {
     decoteAnciennete: 1.0,
   },
   nvme: {
-    prixParGo: 0.095,
-    plancher: 40,
+    prixParGo: 0.115,
+    plancher: 45,
     faciliteRevente: 0.8,
     decoteAnciennete: 1.05,
   },

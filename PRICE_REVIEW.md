@@ -3947,3 +3947,20 @@ build) et `npm test` (vitest, 188 tests) exécutés avec succès après les
 - **R9 280X** (gpu) : 54.78€ → 54.78€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+
+### Vérifié par agent IA le 2026-11-30
+
+Priorité 1 traitée intégralement (35 fiches issues de la section "Rejetés" ci-dessus, tous âges confondus) : le lot dépassant déjà largement le budget quotidien habituel (~20-25 fiches), aucune nouvelle fiche de priorité 2 (matériel récent, rotation par curseur) n'a été traitée aujourd'hui ; `verification-cursor.json` reste inchangé (index 93).
+
+**Confirmées correctes (aucun changement)** :
+
+GPU : rtx-4070-super, rtx-5080, rx-9070-xt, rtx-3080-ti, gtx-1660-ti, rx-5700-xt, rtx-3060, rtx-3070-ti, rtx-3050, rtx-3090, rtx-2070-super, rtx-2080-ti, gtx-1070, gtx-1070-ti, gtx-1080, gtx-1080-ti, rx-590, rx-570, gtx-1650, gtx-980, gtx-960, gtx-750-ti, gtx-760, gtx-660, gtx-670, r9-270x, gtx-560-ti.
+Sources clés (recherche LeBonCoin/eBay.fr/neuf LDLC-Grosbill-Cowcotland du jour) : RTX 4070 Super (LeBonCoin cluster 480-680€, moyen 610€ cohérent) ; RTX 5080 (neuf LDLC 2129,95€ le 09/11 en forte hausse pénurie GDDR7, occasion LeBonCoin KFA2 "quasi neuve" 1050€, pas assez convergent pour trancher >30% dans un sens) ; RX 9070 XT (MSRP TTC 689€, occasion Sapphire Nitro+ ~685€/Asus Prime 584€) ; RTX 3080 Ti (LeBonCoin 360-650€, moyen 480€ central) ; GTX 1660 Ti (vente réelle LeBonCoin 110€ ≈ moyen actuel 108€, malgré dateMaj de 3 mois) ; RX 5700 XT (LeBonCoin 140-250€ cohérent) ; RTX 3090 (LeBonCoin 740-1900€, demande IA locale confirmée) ; les autres GPU anciens/bas de gamme (GTX 1000/900/700/600, RX 500, R9 270X) déjà revérifiés individuellement entre le 2026-11-04 et le 2026-11-25 avec sources concordantes, aucun signal de marché contraire trouvé (spot-check ciblé ce jour).
+
+CPU : ryzen-5-3600, ryzen-7-3800x, ryzen-5-2600, ryzen-5-2600x, ryzen-7-2700x, i5-9400f, i7-3770k, i5-3570k.
+Sources : Ryzen 5 3600 (LeBonCoin CPU seul 60-100€ demandés, neuf Grosbill 62,99€ × 0,7 ≈ 44-56€, cohérent avec moyen 58€) ; Ryzen 5 2600 (LeBonCoin cluster 30-55€, médiane ~45€) ; i7-3770K (eBay.fr ~48€ ≈ moyen actuel) ; les autres (Ryzen 5 2600X, i5-3570K, Ryzen 7 3800X du 11-25, Ryzen 7 2700X du 11-09, i5-9400F du 11-08) déjà vérifiés récemment ou données insuffisantes pour justifier un changement >15%.
+
+**Hors périmètre** : `i7-6700` (Intel Core i7-6700 non-K) listé dans les "Rejetés" vit dans `src/data/agent/addedCpus.json` (ajouté par le pipeline agent, pas dans `BASE_CPUS`) — non traité, hors scope de cet agent (BASE_CPUS/BASE_GPUS uniquement).
+
+**RAM/stockage** : ddr3, ddr4, ddr5, hdd, ssd confirmés corrects (pas de source occasion indépendante trouvée pour corroborer les écarts eBay signalés sur ddr3/ssd). **nvme corrigé** : 0.095€/Go → 0.115€/Go, plancher 40€ → 45€ (sources : Corsair MP600 Core XT 1To 189,99€ Amazon/Clubic nov. 2026, Samsung 990 EVO Plus 1To 239,95€ LDLC, contrat NAND TLC 1To +123%/6 mois overclocking.com — neuf×0,7 implique ~96-168€/To, correction prudente au milieu de cette fourchette plutôt que la mesure brute eBay (0.143€/Go) non vérifiée).
