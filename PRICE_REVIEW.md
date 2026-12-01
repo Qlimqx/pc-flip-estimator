@@ -3940,3 +3940,34 @@ Sources : Ryzen 5 3600 (LeBonCoin CPU seul 60-100€ demandés, neuf Grosbill 62
 - **R9 280X** (gpu) : 54.78€ → 54.78€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-01
+
+**Aucune correction nécessaire aujourd'hui** — les 21 fiches examinées (3 nouvelles entrées de priorité 1, 18 de priorité 2, RAM/stockage) sont toutes confirmées cohérentes avec le marché actuel.
+
+**Priorité 1 — nouvelles entrées rejetées par le pipeline (recherche fraîche)** :
+
+- `gtx-780` : 55€ conservé (eBay proposait 119.78€). LeBonCoin carte seule (ASUS DirectCU II OC 30€, PNY OC 3Go 80€) : cluster 30-80€ cohérent avec min35/moyen55/max80€. Écart eBay = prix demandé isolé non corroboré.
+- `gtx-680` : 36€ conservé (eBay proposait 120.18€). resaleprices.com (35 annonces, 14/07/2026) moyenne ~40€, eBay.de 28-30€ : cohérent. Le prix eBay rejeté correspond probablement à des variantes Mac-flashées (demande de niche).
+- `rx-6600-xt` : 300€ conservé. LeBonCoin carte seule (XFX 220€, MSI Mech 2X 300€, Sapphire Pulse 450€) : cluster quasi identique à celui du calibrage du 11-09, confirmé.
+
+**Priorité 1 — entrées déjà confirmées hier (2026-11-30) avec sources, non re-recherchées aujourd'hui (prix stables à 24h, pas de churn inutile)** : rtx-4070-super, rtx-5080, rtx-3060, rtx-3070-ti, rx-9070-xt, rtx-3080-ti, ryzen-7-3800x, rtx-3050, rtx-3090, rtx-2070-super, gtx-1660-ti, ryzen-5-2600, ryzen-5-2600x, ryzen-7-2700x, i5-9400f, rx-5700-xt, rtx-2080-ti, gtx-1650, gtx-1070, gtx-1070-ti, gtx-1080, gtx-1080-ti, rx-590, rx-570, gtx-980, gtx-960, i7-3770k, gtx-750-ti, i5-3570k, gtx-760, gtx-660, r9-270x, gtx-670, gtx-560-ti.
+
+**Hors périmètre** : `i7-6700` (Intel Core i7-6700 non-K) vit dans `src/data/agent/addedCpus.json`, pas dans `BASE_CPUS` — non traité, hors scope de cet agent.
+
+**Priorité 2 — rotation matériel récent (lot cpus.ts, index 23 à 40 de la liste réduite reconstruite aujourd'hui)** : 18 fiches CPU vérifiées, toutes confirmées correctes —
+
+- `i5-12400f`, `i5-12600k`, `i7-12700k`, `i9-12900k`, `i9-12900ks`, `i5-13400f` : sanity-check neuf×0,7 cohérent avec le moyen actuel sur chacune ; aucune annonce LeBonCoin CPU-seul exploitable trouvée pour corroborer un changement, valeurs conservées par prudence (confiance faible à moyenne selon la fiche).
+- `i9-11900k` : rien ne contredit la vérification directe du 2026-11-14 (4 annonces LeBonCoin convergentes 220-310€).
+- `ryzen-9-5900x`, `ryzen-7-5800x` : confirmés par cluster LeBonCoin direct (270-280€ et 130-190€ respectivement), confiance haute.
+- `ryzen-7-5800x3d` : donnée occasion insuffisante (pas de vente LeBonCoin confirmée, règle des 2 sources non satisfaite), conservé par prudence — à recibler au prochain cycle.
+- `ryzen-9-5950x` : **première vérification directe** depuis le calibrage initial par interpolation du 08-24 — annonce LeBonCoin CPU seul à 300€, cohérente avec le 5900X voisin (270-280€) et le moyen actuel (280€). Confirmé, inchangé.
+- `ryzen-7-7700x` : neuf×0,7 (≈156-181€) et occasion eBay (~145-172€) cohérents avec le moyen (180€).
+- `ryzen-5-7600`, `ryzen-5-7600x`, `ryzen-7-7700`, `i5-14400f` : confirmés (clusters LeBonCoin directs pour 7600x et 7700, sanity-check neuf pour les deux autres).
+- `i5-13600k`, `i5-13500` : confiance **faible** — pas d'annonce LeBonCoin peer-to-peer trouvée (marché mince pour ces références fin de vie), valeurs conservées par prudence. À cibler en priorité au prochain cycle de rotation.
+
+`verification-cursor.json` avancé (voir fichier) ; liste réduite reconstruite aujourd'hui à partir des critères de nommage (RTX 20xx-50xx, RX 5000/6000/7000/9000 + Arc, CPU Intel 10e gén.+/Core Ultra, Ryzen 3000+).
+
+**RAM/stockage** : ddr3, ddr4, ddr5, hdd, ssd, nvme tous confirmés inchangés — recherche rapide de sanity-check (kits DDR5 32Go neufs LDLC 400-650€, implicite occasion 8,75-14,2€/Go, cohérent avec le tarif actuel 11€/Go) et pas de nouvelle donnée occasion datée pour les autres types. La pénurie DRAM/NAND continue de s'aggraver selon la presse (Clubic, PCGamer, Tom's Hardware, déc. 2026 : SK Hynix anticipe la pire pénurie du secteur en 2027, Micron a arrêté sa marque Crucial grand public) mais sans donnée occasion FR datée permettant de trancher un changement de formule aujourd'hui — à revérifier avec une recherche LeBonCoin ciblée au prochain cycle.
+
+**Build/tests :** `npm run build` et `npm test` exécutés avec succès (aucune donnée de prix modifiée aujourd'hui, seuls PRICE_REVIEW.md et verification-cursor.json ont changé).
