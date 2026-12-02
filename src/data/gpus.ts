@@ -944,10 +944,18 @@ const BASE_GPUS: GpuPricing[] = [
     // ~155€ convertie), bestvaluegpu.com (~151€) et gpudojo.de/uk (occasion
     // dès 160€/£157). Cohérent avec la RTX 2070 Super (corrigée le 11-09 à
     // moyen=200€) : 155/200 ≈ 77,5%, écart Super/non-Super plausible.
-    min: 125,
-    moyen: 155,
-    max: 185,
-    dateMaj: '2026-11-15',
+    //
+    // Recorrigé le 2026-12-02 (vérification quotidienne IA, rotation
+    // matériel récent) : 2 signaux convergents au-dessus de l'ancien moyen
+    // (155€) -- LeBonCoin carte seule (8Go, hors variantes "Super") à 150€
+    // et 220€, médiane ~185€ ; et le pipeline eBay qui accepte un écart
+    // stable +48% sur plusieurs jours (223€ le 12-01, 229€ aujourd'hui).
+    // Révision modérée (+13%, sous le seuil des 30% nécessitant 2 sources
+    // indépendantes strictes).
+    min: 140,
+    moyen: 175,
+    max: 210,
+    dateMaj: '2026-12-02',
     faciliteRevente: 0.62,
     decoteAnciennete: 0.92,
     tier: 3,
@@ -1285,10 +1293,20 @@ const BASE_GPUS: GpuPricing[] = [
     // conservée proche des valeurs "typiques" citées (850-1000$) plutôt que
     // des extrêmes ; le signal du pipeline eBay (3011€) reste un outlier
     // non corroboré (aucune annonce trouvée au-delà de ~1900€).
-    min: 700,
-    moyen: 950,
-    max: 1600,
-    dateMaj: '2026-11-17',
+    //
+    // Re-corrigé le 2026-12-02 (vérification quotidienne IA) : la demande
+    // IA/LLM locale continue de pousser le marché à la hausse. 2 sources
+    // indépendantes au-dessus de l'ancien moyen (950€) : resaleprices.com
+    // (relevé 14/11, moyenne eBay US ≈1626$ ≈1500€, +29% sur 90j) et un
+    // consensus de discussion FR (Dealabs) situant l'occasion "légitime"
+    // autour de 1200-1300€. Pas d'annonce LeBonCoin FR datée trouvée ce
+    // jour (confiance modérée) -- ajustement prudent plutôt qu'un
+    // alignement complet sur ces repères, à recibler avec une recherche
+    // LeBonCoin directe au prochain cycle.
+    min: 900,
+    moyen: 1150,
+    max: 1700,
+    dateMaj: '2026-12-02',
     faciliteRevente: 0.65,
     decoteAnciennete: 0.97,
     tier: 5,

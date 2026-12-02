@@ -3934,3 +3934,51 @@ Sources : Ryzen 5 3600 (LeBonCoin CPU seul 60-100€ demandés, neuf Grosbill 62
 - **R9 280X** (gpu) : 54.78€ → 54.78€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-02
+
+**2 fiches corrigées aujourd'hui** (voir détail ci-dessous), le reste confirmé inchangé.
+
+**Priorité 1 — matériel récent (RTX/RX/Ryzen 3000+) parmi les rejetés du jour, recherche fraîche** :
+
+- `rtx-5080` : 1300/1550/1800€ conservé. Neuf FR actuel ~1800-2130€ (LDLC, FNAC, Infomax, Grosbill, Alternate, relevés 3-9/11, via kami-labs.fr/Pause Hardware), en hausse vs ~1850-1969€ mi-octobre. Occasion LeBonCoin : KFA2 "quasi neuve" 1050€, MSI Vanguard 1300€. Ratio occasion/neuf implicite (~0,75-0,8) reste cohérent avec la pénurie GDDR7 déjà documentée — confirmé.
+- `rtx-3090` : **corrigé, 700/950/1600€ → 900/1150/1700€**. 2 sources indépendantes au-dessus de l'ancien moyen : resaleprices.com (relevé 14/11, moyenne eBay US ≈1626$≈1500€, +29% sur 90j) et consensus de discussion FR (Dealabs) situant l'occasion "légitime" à 1200-1300€. Demande IA/LLM local (24Go VRAM) qui continue de pousser le marché. Pas d'annonce LeBonCoin FR datée trouvée ce jour (confiance modérée) — ajustement prudent, à recibler avec une recherche LeBonCoin directe au prochain cycle.
+- `rtx-3080-ti` : 415/480/545€ conservé — première vérification individuelle depuis le calibrage initial (figée depuis le 10-07, sans commentaire sourcé). 5 annonces LeBonCoin carte seule indépendantes (360€, 430€, 545€, 550€, 650€), médiane ~500-545€, cohérente avec la fourchette actuelle. Confiance haute.
+- `rtx-3060` : 220/260/310€ conservé. LeBonCoin carte seule 12Go : 220/230/230/250/300€, quasi identique au relevé du 11-17 déjà en base. La hausse croissante du rejet eBay (+80%→+104% sur 3 jours) est confirmée comme du bruit, pas un signal réel. Confiance haute.
+- `rtx-3070-ti` : 270/320/365€ conservé. LeBonCoin carte seule : 300/350/300/300/350€, à nouveau quasi identique au relevé du 11-14. Confiance haute.
+- `rx-9070-xt` : 580/660/760€ conservé. Occasion retailer : LDLC PowerColor Red Devil "dernier prix" 719,96€, Amazon reconditionné Sapphire Nitro+ 685,17€, toutes deux dans la fourchette actuelle. Confiance moyenne.
+- `rx-5700-xt` : 115/165/225€ conservé. LeBonCoin cartes seules : cluster 140-180€ (MSI Gaming X 160€, "excellent état" 140€, Nitro+ 250€ en haut de gamme), encadre bien le moyen actuel.
+
+**Priorité 1 — matériel récent, carry-forward (sourcé récemment, pas de churn)** : `rtx-3050` (sourcé 11-05), `rx-6600-xt` (sourcé 11-09), `rtx-2070-super` (sourcé 11-09), `rtx-2080-ti` (sourcé 11-20), `ryzen-7-3800x` (sourcé 11-25) — tous vérifiés avec sources concrètes il y a moins de 4 semaines, pas de signal de dérive dans le rejet eBay du jour, non re-recherchés aujourd'hui.
+
+**Priorité 1 — matériel ancien, recherche fraîche (fiches jamais réévaluées individuellement ou figées depuis >40 jours)** :
+
+- `gtx-1660-ti` : 88/108/128€ conservé — première vérification individuelle (figée depuis le 08-24). Cluster occasion carte seule ~110-127€ (Vinted Gigabyte OC 126,50€, MSI vendue 110€), médiane ~118€ vs moyen actuel 108€ (+9%, dans la tolérance). Confiance moyenne.
+- `gtx-960` : 28/42/55€ conservé. Cluster LeBonCoin carte seule 30-60€ (30/34/35/60€), médiane ~35-40€, cohérent avec le moyen actuel.
+- `ryzen-5-2600` : 35/46/57€ conservé — première vérification individuelle (figée depuis le 08-24). Cluster CPU seul 30/40/45/50/55€, médiane ~45€, quasi identique au moyen actuel (46€). Confiance haute (5 points convergents).
+- `ryzen-5-2600x` : 42/52/63€ conservé — première vérification individuelle. Un seul point P2P exploitable (40€) + un point eBay (~43€), échantillon trop mince pour trancher ; l'ordre logique 2600X > 2600 (confirmé à ~45€ ce jour) serait cassé par un alignement sur ces 2 points. Confiance faible, conservé par prudence — à recibler avec un échantillon plus large au prochain cycle.
+
+**Priorité 1 — matériel ancien, carry-forward (sourcé il y a moins de 4 semaines, pas de re-recherche aujourd'hui pour éviter le churn)** : `gtx-1650` (11-09), `gtx-1070-ti` (11-15), `gtx-1070` (11-15), `gtx-1080-ti` (11-14), `gtx-1080` (11-17), `rx-590` (11-06), `rx-570` (11-20), `gtx-980` (11-20), `gtx-750-ti` (11-05), `gtx-760` (11-04), `gtx-780` (confirmé le 12-01, recherche fraîche LeBonCoin ce jour-là), `gtx-660` (11-04), `gtx-670` (11-09), `gtx-680` (confirmé le 12-01, recherche fraîche resaleprices.com ce jour-là), `r9-270x` (11-11), `gtx-560-ti` (11-11), `i5-9400f` (11-08), `i7-3770k` (confirmé le 12-01), `i5-3570k` (confirmé le 12-01), `ryzen-7-2700x` (11-09).
+
+**Hors périmètre** : `i7-6700` (Intel Core i7-6700 non-K) vit dans `src/data/agent/addedCpus.json`, pas dans `BASE_CPUS` — non traité par cet agent.
+
+**Priorité 2 — rotation matériel récent (liste réduite reconstruite aujourd'hui : RTX 20xx-50xx, RX 5000/6000/7000/9000, CPU Intel 10e gén.+/Core Ultra, Ryzen 3000+ ; reprise à l'index 111 de la dernière rotation)** :
+
+- `ryzen-7-9700x` : 165/205/245€ conservé — première vérification individuelle (figée depuis le 10-13). 1 annonce LeBonCoin "très bon état" 179-181€ ; neuf 349,99-359,95€ (Topachat/LDLC) → neuf×0,7 ≈ 245-252€ ≈ max actuel. Cohérent.
+- `ryzen-9-9900x` : 270/310/350€ conservé — première vérification individuelle. Pas d'annonce occasion directe (attention à ne pas confondre avec le 9900X3D, modèle différent) ; neuf 439,95-489,95€ (LDLC/Materiel.net/Grosbill) → neuf×0,7 ≈ 308-343€, cohérent.
+- `ryzen-7-9800x3d` : 310/355/400€ conservé. **CPU de l'incident du 08-26 2026, vérifié avec vigilance particulière** : pas d'annonce LeBonCoin directe pour le 9800X3D aujourd'hui (seulement le 7800X3D, non comparable) ; eBay.de occasion 400€ et 470€ ; neuf LDLC tray 449,95-469,95€, en légère hausse vs les 410-450€ du 11-12 mais dans la tolérance (~15%). Pas de signal de dérive. Confiance faible aujourd'hui par manque de source occasion FR directe — à recibler avec une recherche LeBonCoin ciblée au prochain cycle.
+- `ryzen-9-9950x` : 360/400/440€ conservé — vérification légère (sourcé il y a seulement 5 jours, le 11-27). Neuf vu à 599-620€ (LDLC/Materiel.net) vs ~508-520€ cité le 11-27, écart probablement dû à des retailers plus chers, pas un vrai mouvement en 5 jours.
+- `ryzen-9-9950x3d` : 480/540/600€ conservé — première vérification individuelle (figée depuis le 08-25). Neuf trouvé 537,90-649,95€ selon source, pas d'annonce occasion FR directe trouvée. Sanity-check neuf×0,7 sur les valeurs récentes (538-650€) ≈ 376-455€, nettement sous le moyen actuel (540€) — signal potentiel de surévaluation, mais règle des 2 sources non satisfaite (aucune donnée occasion directe) pour un changement >30%. **Conservé par prudence, flaggé pour recherche LeBonCoin/eBay.fr ciblée en priorité au prochain cycle de rotation.**
+- `rtx-2060` : 115/155/195€ conservé. Signal contradictoire : cluster LeBonCoin carte seule (hors variantes Super/12G) à 90/130/140€ (médiane ~120€, sous le moyen actuel) vs tendance haussière du pipeline eBay (224€→232€). Échantillon bruité (3 points, dates inconnues) — confiance faible, conservé par prudence, à recibler avec un filtre plus précis (6Go, dates récentes) au prochain cycle.
+- `rtx-2060-super` : 130/160/190€ conservé. Cluster carte seule 135-280€ (FE 8Go 160€, Ventus 12G OC 189€, ITX 8Go 280€ en outlier haut, "bon état" 135€), médiane ~165-180€, cohérent.
+- `rtx-2070` : **corrigé, 125/155/185€ → 140/175/210€**. LeBonCoin carte seule (hors "Super") : 150€ et 220€, médiane ~185€, au-dessus du moyen actuel (+19%) ; cohérent avec le signal eBay stable sur plusieurs jours (223€→229€, +48%, "accepté"). 2 signaux indépendants convergents, révision modérée (<30%, pas de règle stricte des 2 sources).
+
+`verification-cursor.json` avancé : `lastIndex` 111 → 3 (liste réduite de 116 entrées reconstruite aujourd'hui, bouclée en fin de liste Ryzen puis reprise en tête de liste RTX).
+
+**RAM/stockage** : vérification légère ciblée sur les 2 points les moins tranchés récemment —
+
+- `ddr5` (11€/Go) : kits 32Go neufs 399,95-649,95€ (médiane ~500-550€), ratio occasion historique ~65-70% → ~10,2-13,3€/Go, cohérent avec le tarif actuel. Inchangé.
+- `ssd` SATA (0,115€/Go, plancher 38€) : le flag du pipeline eBay du 11-30 (+37%, jamais tranché faute de source) est désormais clos — annonce LeBonCoin concrète trouvée ce jour (WD Blue 500Go SATA 2.5" à 55€ = 0,11€/Go), quasi identique au tarif actuel. Inchangé.
+- `ddr3`, `ddr4`, `hdd`, `nvme` : non revérifiés aujourd'hui (déjà revérifiés récemment les 11-17, 11-09, 11-05 et 11-30 respectivement), dans le périmètre "vérification légère" demandé.
+
+**Build/tests :** `npm install` (dépendances absentes au démarrage du conteneur), puis `npm run build` et `npm test` exécutés avec succès (188 tests passés) après application des 2 corrections ci-dessus.
