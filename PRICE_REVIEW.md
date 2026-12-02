@@ -559,24 +559,21 @@ pour la trancher.
 de la liste réduite [117] : `rx-9070` à `rtx-5090`).
 
 <!-- price-review:rejetes-recent -->
-## 2026-12-01 (agent quotidien)
+## 2026-12-02 (agent quotidien)
 
 ### Rejetés (écart trop important, valeur inchangée)
 
-- **GTX 780** (gpu) : 55€ conservé, eBay proposait 119.78€ (+117.78%)
-- **GTX 680** (gpu) : 36€ conservé, eBay proposait 120.18€ (+233.83%)
-- **RTX 4070 Super** (gpu) : 699.28€ conservé, eBay proposait 989.69€ (+41.53%)
 - **RTX 5080** (gpu) : 1550€ conservé, eBay proposait 3287.41€ (+112.09%)
-- **RTX 3060** (gpu) : 297.1€ conservé, eBay proposait 537.1€ (+80.78%)
-- **RTX 3070 Ti** (gpu) : 320€ conservé, eBay proposait 577.9€ (+80.59%)
+- **RTX 3060** (gpu) : 297.1€ conservé, eBay proposait 606.65€ (+104.19%)
+- **RTX 3070 Ti** (gpu) : 320€ conservé, eBay proposait 620€ (+93.75%)
 - **RX 9070 XT** (gpu) : 660€ conservé, eBay proposait 1502.45€ (+127.64%)
 - **RTX 3080 Ti** (gpu) : 480€ conservé, eBay proposait 849€ (+76.88%)
 - **AMD Ryzen 7 3800X** (cpu) : 182.7€ conservé, eBay proposait 189.98€ (+3.98%)
 - **RTX 3050** (gpu) : 175€ conservé, eBay proposait 368.8€ (+110.74%)
+- **RTX 3090** (gpu) : 950€ conservé, eBay proposait 2857.12€ (+200.75%)
 - **RX 6600 XT** (gpu) : 440.52€ conservé, eBay proposait 486.1€ (+10.35%)
-- **RTX 3090** (gpu) : 950€ conservé, eBay proposait 2524.64€ (+165.75%)
 - **RTX 2070 Super** (gpu) : 200€ conservé, eBay proposait 350.33€ (+75.16%)
-- **GTX 1660 Ti** (gpu) : 108€ conservé, eBay proposait 253.36€ (+134.59%)
+- **GTX 1660 Ti** (gpu) : 108€ conservé, eBay proposait 260.7€ (+141.39%)
 - **AMD Ryzen 5 2600** (cpu) : 52.7€ conservé, eBay proposait 98.02€ (+86%)
 - **AMD Ryzen 5 2600X** (cpu) : 72.46€ conservé, eBay proposait 90€ (+24.21%)
 - **AMD Ryzen 7 2700X** (cpu) : 48€ conservé, eBay proposait 93.7€ (+95.21%)
@@ -584,10 +581,10 @@ de la liste réduite [117] : `rx-9070` à `rtx-5090`).
 - **RX 5700 XT** (gpu) : 165€ conservé, eBay proposait 333.1€ (+101.88%)
 - **RTX 2080 Ti** (gpu) : 300€ conservé, eBay proposait 679.02€ (+126.34%)
 - **GTX 1650** (gpu) : 115€ conservé, eBay proposait 197.73€ (+71.94%)
-- **GTX 1070** (gpu) : 152.85€ conservé, eBay proposait 234.24€ (+53.25%)
 - **GTX 1070 Ti** (gpu) : 130.7€ conservé, eBay proposait 267.76€ (+104.87%)
-- **GTX 1080** (gpu) : 221.77€ conservé, eBay proposait 262.39€ (+18.32%)
-- **GTX 1080 Ti** (gpu) : 180€ conservé, eBay proposait 405.01€ (+125.01%)
+- **GTX 1070** (gpu) : 152.85€ conservé, eBay proposait 234.24€ (+53.25%)
+- **GTX 1080 Ti** (gpu) : 180€ conservé, eBay proposait 415.95€ (+131.08%)
+- **GTX 1080** (gpu) : 221.77€ conservé, eBay proposait 282.31€ (+27.3%)
 - **RX 590** (gpu) : 105€ conservé, eBay proposait 192.85€ (+83.67%)
 - **RX 570** (gpu) : 65€ conservé, eBay proposait 130€ (+100%)
 - **GTX 980** (gpu) : 42€ conservé, eBay proposait 134.39€ (+219.98%)
@@ -597,9 +594,11 @@ de la liste réduite [117] : `rx-9070` à `rtx-5090`).
 - **GTX 750 Ti** (gpu) : 28€ conservé, eBay proposait 129.19€ (+361.39%)
 - **Intel Core i5-3570K** (cpu) : 30€ conservé, eBay proposait 71.88€ (+139.6%)
 - **GTX 760** (gpu) : 38€ conservé, eBay proposait 118.51€ (+211.87%)
+- **GTX 780** (gpu) : 55€ conservé, eBay proposait 119.78€ (+117.78%)
 - **GTX 660** (gpu) : 39.44€ conservé, eBay proposait 40.85€ (+3.58%)
-- **R9 270X** (gpu) : 27€ conservé, eBay proposait 46.35€ (+71.67%)
 - **GTX 670** (gpu) : 28€ conservé, eBay proposait 50.62€ (+80.79%)
+- **GTX 680** (gpu) : 36€ conservé, eBay proposait 120.18€ (+233.83%)
+- **R9 270X** (gpu) : 27€ conservé, eBay proposait 46.35€ (+71.67%)
 - **GTX 560 Ti** (gpu) : 20€ conservé, eBay proposait 35.91€ (+79.55%)
 <!-- /price-review:rejetes-recent -->
 
@@ -656,122 +655,6 @@ une poursuite de la hausse ; NAND : hausses contractuelles anticipées de
 annonce d'occasion datée trouvée contredisant les calibrages très récents
 du 2026-11-03/11-05 (ddr4, ddr5, hdd, ssd, nvme) — inchangés aujourd'hui.
 
-## 2026-11-01 (agent quotidien)
-
-### Rejetés (écart trop important, valeur inchangée)
-
-- **RTX 4080** (gpu) : 950€ conservé, eBay proposait 1708.79€ (+79.87%)
-- **GTX 670** (gpu) : 22€ conservé, eBay proposait 125.56€ (+470.73%)
-- **RTX 4070 Super** (gpu) : 610€ conservé, eBay proposait 1375.87€ (+125.55%)
-- **RTX 4060 Ti** (gpu) : 340€ conservé, eBay proposait 759.87€ (+123.49%)
-- **RTX 5060 Ti** (gpu) : 510€ conservé, eBay proposait 904.3€ (+77.31%)
-- **RTX 5080** (gpu) : 1200€ conservé, eBay proposait 2687.23€ (+123.94%)
-- **RTX 3060** (gpu) : 297.1€ conservé, eBay proposait 572.38€ (+92.66%)
-- **RTX 4070 Ti** (gpu) : 720€ conservé, eBay proposait 1215.03€ (+68.75%)
-- **AMD Ryzen 7 7700** (cpu) : 376.56€ conservé, eBay proposait 376.56€ (0%)
-- **RTX 3060 Ti** (gpu) : 320€ conservé, eBay proposait 424.9€ (+32.78%)
-- **AMD Ryzen 5 3600** (cpu) : 89.4€ conservé, eBay proposait 144.21€ (+61.31%)
-- **RTX 3070 Ti** (gpu) : 290€ conservé, eBay proposait 559.5€ (+92.93%)
-- **RTX 3080** (gpu) : 495.95€ conservé, eBay proposait 618.7€ (+24.75%)
-- **AMD Ryzen 5 3600X** (cpu) : 60€ conservé, eBay proposait 121.86€ (+103.1%)
-- **RX 9070 XT** (gpu) : 580€ conservé, eBay proposait 1294.46€ (+123.18%)
-- **RTX 3080 Ti** (gpu) : 480€ conservé, eBay proposait 871.55€ (+81.57%)
-- **AMD Ryzen 7 3800X** (cpu) : 182.7€ conservé, eBay proposait 182.7€ (0%)
-- **RTX 3050** (gpu) : 150€ conservé, eBay proposait 361.3€ (+140.87%)
-- **RX 6600 XT** (gpu) : 226.9€ conservé, eBay proposait 337.67€ (+48.82%)
-- **RX 6750 XT** (gpu) : 404.5€ conservé, eBay proposait 515.68€ (+27.49%)
-- **RTX 3090** (gpu) : 900€ conservé, eBay proposait 3366.09€ (+274.01%)
-- **RTX 2070 Super** (gpu) : 158€ conservé, eBay proposait 343.02€ (+117.1%)
-- **Intel Core i5-10400F** (cpu) : 114.12€ conservé, eBay proposait 143.97€ (+26.16%)
-- **GTX 1660 Super** (gpu) : 102€ conservé, eBay proposait 229.5€ (+125%)
-- **GTX 1660 Ti** (gpu) : 108€ conservé, eBay proposait 268.04€ (+148.19%)
-- **AMD Ryzen 7 2700X** (cpu) : 38€ conservé, eBay proposait 109.08€ (+187.05%)
-- **GTX 1660** (gpu) : 128.26€ conservé, eBay proposait 198.3€ (+54.61%)
-- **RX 5700 XT** (gpu) : 165€ conservé, eBay proposait 326.95€ (+98.15%)
-- **RTX 2080 Ti** (gpu) : 230€ conservé, eBay proposait 618.7€ (+169%)
-- **AMD Ryzen 5 1600** (cpu) : 37.1€ conservé, eBay proposait 62.58€ (+68.68%)
-- **Intel Core i3-10100F** (cpu) : 42€ conservé, eBay proposait 76.04€ (+81.05%)
-- **Intel Core i9-9900K** (cpu) : 319.99€ conservé, eBay proposait 380.76€ (+18.99%)
-- **GTX 1650** (gpu) : 82€ conservé, eBay proposait 213.65€ (+160.55%)
-- **GTX 1070** (gpu) : 152.85€ conservé, eBay proposait 229.5€ (+50.15%)
-- **GTX 1070 Ti** (gpu) : 130.7€ conservé, eBay proposait 266.53€ (+103.93%)
-- **GTX 1080 Ti** (gpu) : 180€ conservé, eBay proposait 407.05€ (+126.14%)
-- **GTX 1050 Ti** (gpu) : 70€ conservé, eBay proposait 125.24€ (+78.91%)
-- **RX 580** (gpu) : 115.12€ conservé, eBay proposait 128.1€ (+11.28%)
-- **RX 590** (gpu) : 85€ conservé, eBay proposait 168.35€ (+98.06%)
-- **RX 570** (gpu) : 55€ conservé, eBay proposait 132.95€ (+141.73%)
-- **GTX 970** (gpu) : 42€ conservé, eBay proposait 78.56€ (+87.05%)
-- **GTX 980** (gpu) : 55€ conservé, eBay proposait 134.81€ (+145.11%)
-- **RX 560** (gpu) : 33€ conservé, eBay proposait 80.39€ (+143.61%)
-- **GTX 960** (gpu) : 42€ conservé, eBay proposait 74.16€ (+76.57%)
-- **Intel Core i7-3770K** (cpu) : 48€ conservé, eBay proposait 92.22€ (+92.13%)
-- **GTX 950** (gpu) : 28€ conservé, eBay proposait 165.57€ (+491.32%)
-- **GTX 750 Ti** (gpu) : 22€ conservé, eBay proposait 119.06€ (+441.18%)
-- **Intel Core i5-3570K** (cpu) : 30€ conservé, eBay proposait 64.68€ (+115.6%)
-- **Intel Core i5-2500K** (cpu) : 12€ conservé, eBay proposait 21.5€ (+79.17%)
-- **GTX 760** (gpu) : 25€ conservé, eBay proposait 117.93€ (+371.72%)
-- **GTX 770** (gpu) : 27€ conservé, eBay proposait 73.5€ (+172.22%)
-- **GTX 780** (gpu) : 42€ conservé, eBay proposait 115.1€ (+174.05%)
-- **AMD FX-6300** (cpu) : 22€ conservé, eBay proposait 38.11€ (+73.23%)
-- **GTX 660** (gpu) : 19€ conservé, eBay proposait 39.44€ (+107.58%)
-- **GTX 680** (gpu) : 36€ conservé, eBay proposait 137.38€ (+281.61%)
-- **R9 270X** (gpu) : 23€ conservé, eBay proposait 46.35€ (+101.52%)
-- **GTX 460** (gpu) : 12€ conservé, eBay proposait 29.82€ (+148.5%)
-- **GTX 560 Ti** (gpu) : 15€ conservé, eBay proposait 37.49€ (+149.93%)
-- **Radeon HD 7870** (gpu) : 21€ conservé, eBay proposait 39.18€ (+86.57%)
-
-### Écarts notables acceptés (à vérifier)
-
-- **RTX 4080 Super** (gpu) : 1332.7€ → 1332.7€ (48% vs référence)
-- **AMD Ryzen 9 3900X** (cpu) : 226.38€ → 226.31€ (32% vs référence)
-- **AMD Ryzen 7 5800X** (cpu) : 208.7€ → 208.7€ (30% vs référence)
-- **RTX 3070** (gpu) : 363.7€ → 363.7€ (40% vs référence)
-- **RX 6600** (gpu) : 250.3€ → 250.3€ (35% vs référence)
-- **RTX 2060** (gpu) : 213.9€ → 219.1€ (56% vs référence)
-- **RX 6700 XT** (gpu) : 394.3€ → 400.91€ (43% vs référence)
-- **RTX 2070** (gpu) : 208.18€ → 208.18€ (47% vs référence)
-- **RTX 2080** (gpu) : 260.18€ → 260.7€ (41% vs référence)
-- **RX 6900 XT** (gpu) : 663.8€ → 669.69€ (59% vs référence)
-- **AMD Ryzen 5 2600X** (cpu) : 72.46€ → 72.46€ (39% vs référence)
-- **AMD Ryzen 3 3200G** (cpu) : 49€ → 48.25€ (27% vs référence)
-- **Intel Core i5-9400F** (cpu) : 74.59€ → 74.59€ (41% vs référence)
-- **GTX 1080** (gpu) : 187.9€ → 213.53€ (53% vs référence)
-- **Intel Core i3-8100** (cpu) : 20€ → 20€ (-29% vs référence)
-- **Intel Core i7-4790K** (cpu) : 83.46€ → 83.46€ (44% vs référence)
-- **Intel Core i5-4460** (cpu) : 25.54€ → 25.54€ (28% vs référence)
-- **Intel Core i5-4590** (cpu) : 31.9€ → 31.9€ (-36% vs référence)
-- **GT 1030** (gpu) : 94.05€ → 94.05€ (57% vs référence)
-
-### Vérifié par agent IA le 2026-11-01
-
-**Constat de départ** : la liste "### Rejetés" ci-dessus contient 58 entrées, quasiment toutes dans le **même sens** (eBay propose systématiquement +18% à +491% au-dessus de la base) et sur **tout le catalogue** (du GTX 460 de 2010 au RTX 5080 de 2026) — signature typique d'un bug de scraping/parsing côté pipeline (probable confusion neuf/occasion ou inclusion de bundles), pas d'un vrai mouvement de marché généralisé, comme déjà diagnostiqué le 2026-10-31. Pire : la section "Écarts notables acceptés" montre que le pipeline a **déjà appliqué en live** (malgré le flag "à relire") des hausses de 27% à 59% sur ~19 composants, dont plusieurs avérés faux ci-dessous.
-
-**39 entrées CPU/GPU vérifiées par recherche web réelle (6 sous-agents parallèles WebSearch), couvrant à la fois la Priorité 1 (25 des 58 rejets, tout le matériel récent de la liste, + 3 rejets anciens en spot-check) et la Priorité 2 (recoupement quasi-total avec le matériel récent rotatif, plus les 11 entrées "écart notable" live les plus récentes)** :
-
-**Priorité 1 — matériel récent rejeté** (`rtx-4080`, `rtx-4070-super`, `rtx-4060-ti`, `rtx-5060-ti`, `rtx-5080`, `rtx-3060`, `rtx-4070-ti`, `ryzen-7-7700`, `rtx-3060-ti`, `ryzen-5-3600`, `rtx-3070-ti`, `rtx-3080`, `ryzen-5-3600x`, `rx-9070-xt`, `rtx-3080-ti`, `ryzen-7-3800x`, `rtx-3050`, `rx-6750-xt`, `rtx-3090`, `rtx-2070-super`, `i5-10400f`, `rx-5700-xt`, `i3-10100f`) — **conservés**, tous dans la tolérance ~15-20% par recherche directe LeBonCoin/occasion FR (détail des sources dans les rapports des sous-agents). Sanity-check neuf×0,7 cohérent dans la majorité des cas ; données parfois insuffisantes (ex. `rtx-2070-super`, `rx-9070-xt`) mais aucune ne corrobore l'ampleur des hausses eBay.
-- `rx-6600-xt` : **CORRIGÉ** 175/205/235€ → **220/260/310€**. LeBonCoin (plusieurs annonces indépendantes convergentes, carte seule) : cluster 220-350€, nettement au-dessus de l'ancienne fourchette. Neuf agrégé jugé peu fiable, occasion directe retenue.
-- `rtx-2080-ti` : **CORRIGÉ** 188/230/270€ → **220/280/350€**. 2 annonces LeBonCoin indépendantes au-dessus du max actuel (Gigabyte Turbo 280€, EVGA FTW3 Ultra 285€) + cohérence avec la gamme premium bien plus chère.
-
-**Priorité 1 — spot-check matériel ancien rejeté** (budget limité vu le diagnostic de bug systémique ci-dessus, échantillon représentatif) : `gtx-670` (22€, LeBonCoin 20-33€, conservé), `rx-570` (55€, aucune donnée contredisant, conservé), `fx-6300` (22€, eBay.de ~27€, conservé). Les 55 autres rejets anciens non ré-vérifiés individuellement aujourd'hui suivent le même schéma uniforme déjà confirmé à plusieurs reprises (10-29, 10-30, 10-31) — aucune action requise, risque jugé faible.
-
-**Priorité 2 / vérification des "écarts notables" live** (`rtx-4080-super`, `ryzen-9-3900x`, `ryzen-7-5800x`, `rtx-3070`, `rx-6600`, `rtx-2060`, `rx-6700-xt`, `rtx-2070`, `rtx-2080`, `rx-6900-xt`, `ryzen-3-3200g`) — **base conservée pour toutes** (aucune ne nécessite de correction de BASE_CPUS/BASE_GPUS), mais **confirmation que plusieurs valeurs actuellement LIVE sur le site (override eBay appliqué) sont fausses** :
-  - `ryzen-7-5800x` : neuf confirmé 230-233€ (Amazon.fr, CDiscount) → implicite occasion ≈161€, quasi identique au moyen base (160€). **L'override live (208,7€, +30%) est erroné.**
-  - `rx-6700-xt` : LeBonCoin 250-300€ (annonces concordantes), moyen base (280€) en plein centre. **L'override live (400,91€, +43%) est erroné.**
-  - `rx-6900-xt` : LeBonCoin (67 annonces) cluster dominant 360-450€, moyen base (420€) cohérent. **L'override live (669,69€, +59%) est erroné.**
-  - `rtx-4080-super` : fourchette neuf/occasion trouvée (630-1200€) encadre mal 1332,7€. **L'override live est probablement erroné.**
-  - `rtx-3070` : occasion directe 200-270€, implicite neuf le plus haut ≈309€, le tout sous l'override live. **L'override live (363,7€, +40%) dépasse même l'estimation haute — probablement erroné.**
-  - `rtx-2080` : LeBonCoin 190-250€, moyen base (185€) cohérent. **L'override live (260,7€) semble surestimé.**
-  - `ryzen-9-3900x`, `rx-6600`, `rtx-2060`, `ryzen-3-3200g` : données insuffisantes pour confirmer/infirmer formellement l'override live, mais cohérentes avec le même biais systémique par schéma.
-
-**⚠️ Signalement — récidive de l'incident du 2026-09-27/2026-10-31** : le nouveau pipeline `daily-agent` (qui a remplacé l'ancien `scripts/update-prices.mjs`) continue de produire un biais haussier massif et quasi uniforme sur l'ensemble du catalogue, et **applique en live** (fichiers `src/data/priceOverrides/*.json`, hors du périmètre de cet agent) des prix erronés sur une partie croissante du catalogue malgré le flag "à relire" — déjà signalé le 2026-10-31 sans correction depuis (17 composants concernés alors, ~19-20 aujourd'hui). Ce point nécessite une intervention humaine ou une correction du pipeline lui-même (`scripts/agent/`), hors du périmètre strict de cet agent (qui ne modifie que `BASE_CPUS`/`BASE_GPUS`/`ram.ts`/`storage.ts`).
-
-**RAM/stockage** : formules actuelles conservées (DDR4 4€/Go, DDR5 11€/Go, SSD SATA 0,10€/Go, NVMe 0,095€/Go). Recherche web (DDR4/DDR5 neuf, SSD/NVMe) trop bruitée pour confirmer un écart >20% malgré la pénurie DRAM/NAND en cours ; mesures du pipeline du jour jugées plausibles pour DDR4 (4,51€/Go, appliqué, cohérent) mais le rejet DDR3/HDD (>60%, bruit confirmé) est justifié, et les applications "à vérifier" SSD/NVMe (+47-57%) restent à confirmer avec de vraies annonces LeBonCoin au prochain cycle.
-
-**Limite méthodologique** (persiste) : WebFetch direct vers LeBonCoin/eBay/LDLC/Materiel.net reste bloqué par la liste blanche réseau de cet environnement cloud ; recherche appuyée sur des extraits WebSearch, pas sur une lecture directe des annonces.
-
-**Curseur de rotation Priorité 2** : la liste "matériel récent" a été reconstruite aujourd'hui par filtrage direct de `cpus.ts`/`gpus.ts` (63 CPU + 53 GPU = 116 entrées, ordre fichier CPU puis GPU), car l'ancienne liste (140 entrées, 87 CPU + 53 GPU) ne correspond plus à la méthode de reconstruction utilisée aujourd'hui. `verification-cursor.json` : `lastIndex` recalé à **62** (= dernier CPU de la liste reconstruite). Prochain départ : `rx-5500-xt` (premier GPU de la liste, non couvert aujourd'hui).
-
-**Méthodologie** : 6 sous-agents parallèles WebSearch (LeBonCoin/eBay.fr/comparateurs prix neuf FR), synthèse et toutes les écritures faites par l'agent orchestrateur, seuil de tolérance ~15-20% (pas de modification sous ce seuil, 2 sources indépendantes exigées pour tout changement >30%, respecté pour les 2 corrections appliquées). `npm install`, `npm run build` et `npm test` (188 tests, tous passés) lancés après les 2 corrections.
 ## 2026-11-02 (agent quotidien)
 
 ### Rejetés (écart trop important, valeur inchangée)
@@ -3971,3 +3854,83 @@ Sources : Ryzen 5 3600 (LeBonCoin CPU seul 60-100€ demandés, neuf Grosbill 62
 **RAM/stockage** : ddr3, ddr4, ddr5, hdd, ssd, nvme tous confirmés inchangés — recherche rapide de sanity-check (kits DDR5 32Go neufs LDLC 400-650€, implicite occasion 8,75-14,2€/Go, cohérent avec le tarif actuel 11€/Go) et pas de nouvelle donnée occasion datée pour les autres types. La pénurie DRAM/NAND continue de s'aggraver selon la presse (Clubic, PCGamer, Tom's Hardware, déc. 2026 : SK Hynix anticipe la pire pénurie du secteur en 2027, Micron a arrêté sa marque Crucial grand public) mais sans donnée occasion FR datée permettant de trancher un changement de formule aujourd'hui — à revérifier avec une recherche LeBonCoin ciblée au prochain cycle.
 
 **Build/tests :** `npm run build` et `npm test` exécutés avec succès (aucune donnée de prix modifiée aujourd'hui, seuls PRICE_REVIEW.md et verification-cursor.json ont changé).
+## 2026-12-02 (agent quotidien)
+
+### Rejetés (écart trop important, valeur inchangée)
+
+- **RTX 5080** (gpu) : 1550€ conservé, eBay proposait 3287.41€ (+112.09%)
+- **RTX 3060** (gpu) : 297.1€ conservé, eBay proposait 606.65€ (+104.19%)
+- **RTX 3070 Ti** (gpu) : 320€ conservé, eBay proposait 620€ (+93.75%)
+- **RX 9070 XT** (gpu) : 660€ conservé, eBay proposait 1502.45€ (+127.64%)
+- **RTX 3080 Ti** (gpu) : 480€ conservé, eBay proposait 849€ (+76.88%)
+- **AMD Ryzen 7 3800X** (cpu) : 182.7€ conservé, eBay proposait 189.98€ (+3.98%)
+- **RTX 3050** (gpu) : 175€ conservé, eBay proposait 368.8€ (+110.74%)
+- **RTX 3090** (gpu) : 950€ conservé, eBay proposait 2857.12€ (+200.75%)
+- **RX 6600 XT** (gpu) : 440.52€ conservé, eBay proposait 486.1€ (+10.35%)
+- **RTX 2070 Super** (gpu) : 200€ conservé, eBay proposait 350.33€ (+75.16%)
+- **GTX 1660 Ti** (gpu) : 108€ conservé, eBay proposait 260.7€ (+141.39%)
+- **AMD Ryzen 5 2600** (cpu) : 52.7€ conservé, eBay proposait 98.02€ (+86%)
+- **AMD Ryzen 5 2600X** (cpu) : 72.46€ conservé, eBay proposait 90€ (+24.21%)
+- **AMD Ryzen 7 2700X** (cpu) : 48€ conservé, eBay proposait 93.7€ (+95.21%)
+- **Intel Core i5-9400F** (cpu) : 79.63€ conservé, eBay proposait 79.63€ (0%)
+- **RX 5700 XT** (gpu) : 165€ conservé, eBay proposait 333.1€ (+101.88%)
+- **RTX 2080 Ti** (gpu) : 300€ conservé, eBay proposait 679.02€ (+126.34%)
+- **GTX 1650** (gpu) : 115€ conservé, eBay proposait 197.73€ (+71.94%)
+- **GTX 1070 Ti** (gpu) : 130.7€ conservé, eBay proposait 267.76€ (+104.87%)
+- **GTX 1070** (gpu) : 152.85€ conservé, eBay proposait 234.24€ (+53.25%)
+- **GTX 1080 Ti** (gpu) : 180€ conservé, eBay proposait 415.95€ (+131.08%)
+- **GTX 1080** (gpu) : 221.77€ conservé, eBay proposait 282.31€ (+27.3%)
+- **RX 590** (gpu) : 105€ conservé, eBay proposait 192.85€ (+83.67%)
+- **RX 570** (gpu) : 65€ conservé, eBay proposait 130€ (+100%)
+- **GTX 980** (gpu) : 42€ conservé, eBay proposait 134.39€ (+219.98%)
+- **GTX 960** (gpu) : 62.7€ conservé, eBay proposait 120.94€ (+92.89%)
+- **Intel Core i7-3770K** (cpu) : 67.83€ conservé, eBay proposait 77.98€ (+14.96%)
+- **Intel Core i7-6700** (cpu) : 51.66€ conservé, eBay proposait 104.7€ (+102.67%)
+- **GTX 750 Ti** (gpu) : 28€ conservé, eBay proposait 129.19€ (+361.39%)
+- **Intel Core i5-3570K** (cpu) : 30€ conservé, eBay proposait 71.88€ (+139.6%)
+- **GTX 760** (gpu) : 38€ conservé, eBay proposait 118.51€ (+211.87%)
+- **GTX 780** (gpu) : 55€ conservé, eBay proposait 119.78€ (+117.78%)
+- **GTX 660** (gpu) : 39.44€ conservé, eBay proposait 40.85€ (+3.58%)
+- **GTX 670** (gpu) : 28€ conservé, eBay proposait 50.62€ (+80.79%)
+- **GTX 680** (gpu) : 36€ conservé, eBay proposait 120.18€ (+233.83%)
+- **R9 270X** (gpu) : 27€ conservé, eBay proposait 46.35€ (+71.67%)
+- **GTX 560 Ti** (gpu) : 20€ conservé, eBay proposait 35.91€ (+79.55%)
+
+### Écarts notables acceptés (à vérifier)
+
+- **RTX 5060 Ti** (gpu) : 914.5€ → 914.5€ (39% vs référence)
+- **RTX 5090** (gpu) : 9086.7€ → 9086.7€ (57% vs référence)
+- **RTX 4070 Ti** (gpu) : 1189.55€ → 1189.55€ (54% vs référence)
+- **RTX 3060 Ti** (gpu) : 404.5€ → 404.5€ (50% vs référence)
+- **RTX 3070** (gpu) : 404.5€ → 409.6€ (58% vs référence)
+- **AMD Ryzen 5 3600** (cpu) : 85.71€ → 85.71€ (48% vs référence)
+- **RTX 3080** (gpu) : 672.35€ → 672.35€ (56% vs référence)
+- **AMD Ryzen 7 3700X** (cpu) : 115.1€ → 122.9€ (37% vs référence)
+- **RX 6600** (gpu) : 280€ → 280€ (51% vs référence)
+- **RTX 2060** (gpu) : 232.1€ → 232.1€ (50% vs référence)
+- **RTX 2070** (gpu) : 228.98€ → 228.98€ (48% vs référence)
+- **GTX 1660 Super** (gpu) : 200€ → 212.8€ (52% vs référence)
+- **RTX 2080** (gpu) : 276.3€ → 276.3€ (49% vs référence)
+- **RX 6900 XT** (gpu) : 771.06€ → 771.06€ (40% vs référence)
+- **AMD Ryzen 3 3200G** (cpu) : 48.25€ → 48.25€ (27% vs référence)
+- **GTX 1660** (gpu) : 115.1€ → 115.1€ (31% vs référence)
+- **Intel Core i3-10100F** (cpu) : 66.65€ → 66.65€ (59% vs référence)
+- **Intel Core i7-9700K** (cpu) : 209.72€ → 209.72€ (50% vs référence)
+- **Intel Core i9-9900K** (cpu) : 319.99€ → 319.99€ (28% vs référence)
+- **Intel Core i5-7500** (cpu) : 58.54€ → 58.54€ (46% vs référence)
+- **Intel Core i5-7600K** (cpu) : 51.56€ → 51.56€ (29% vs référence)
+- **Intel Core i3-9100F** (cpu) : 41.28€ → 41.28€ (29% vs référence)
+- **Intel Core i3-8100** (cpu) : 17.56€ → 17.56€ (-37% vs référence)
+- **GTX 1050 Ti** (gpu) : 117.7€ → 120.3€ (42% vs référence)
+- **RX 580** (gpu) : 125.5€ → 128.1€ (51% vs référence)
+- **Intel Core i5-4460** (cpu) : 25.94€ → 25.94€ (30% vs référence)
+- **Intel Core i5-4590** (cpu) : 36.05€ → 36.05€ (-28% vs référence)
+- **GTX 970** (gpu) : 73.5€ → 73.5€ (34% vs référence)
+- **GTX 950** (gpu) : 52.7€ → 70.9€ (42% vs référence)
+- **Intel Core i3-4160** (cpu) : 6.5€ → 6.25€ (-30% vs référence)
+- **GTX 770** (gpu) : 39.9€ → 39.9€ (48% vs référence)
+- **GT 1030** (gpu) : 89.1€ → 89.1€ (48% vs référence)
+- **AMD FX-6300** (cpu) : 34.9€ → 34.9€ (29% vs référence)
+- **R9 280X** (gpu) : 54.78€ → 54.78€ (57% vs référence)
+- **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
+- **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
