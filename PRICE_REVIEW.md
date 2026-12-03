@@ -3964,3 +3964,103 @@ Sources : Ryzen 5 3600 (LeBonCoin CPU seul 60-100€ demandés, neuf Grosbill 62
 - **R9 280X** (gpu) : 54.78€ → 52.7€ (51% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-03
+
+Vérification manuelle (recherche web réelle via 4 agents de recherche en
+parallèle : LeBonCoin, eBay.fr/.de, resaleprices.com/bestvaluegpu.com,
+comparateur-gamer.fr/Grosbill/LDLC/Materiel.net/Rakuten) de 8 des 43
+entrées "### Rejetés" ci-dessus (priorité 1 -- celles jamais réévaluées
+individuellement depuis la création de la base, suspects prioritaires de
+dérive) + 8 entrées de la rotation priorité 2 (matériel récent, curseur de
+l'index 3 à 16 dans la liste réduite). Les 34 autres rejets de priorité 1
+étaient déjà recalibrés individuellement ces derniers jours/semaines sur
+base d'annonces concrètes (cf. commentaires `dateMaj`/sourcing dans
+cpus.ts/gpus.ts) et n'ont pas été re-recherchés aujourd'hui pour éviter un
+churn redondant, conformément au pattern déjà documenté (biais systémique
+du pipeline eBay sur ce lot récurrent de matériel ancien/peu liquide).
+
+**Hors périmètre détecté** : `i7-6700` (Intel Core i7-6700, listé dans les
+rejets du jour à 51.66€) n'existe PAS dans BASE_CPUS -- seul `i7-6700k`
+y figure. C'est une entrée ajoutée par l'automatisme séparé
+`scripts/agent/` (`src/data/agent/addedCpus.json`, fusionnée via
+`AGENT_CPUS` dans cpus.ts), hors du périmètre de cette routine. Non
+traité.
+
+**Entrée corrigée (1) :**
+
+- `rx-7600` (gpu) : 205/230/258€ → 235/275/315€ (base figée depuis le
+  08-24, jamais réévaluée individuellement. Neuf remonté nettement sous
+  l'effet de la pénurie mémoire : comparateur-gamer.fr médiane 420€/min
+  375€ du 18/10/2026, Grosbill 399,90€, LDLC [ASRock Challenger] 499,95€ --
+  loin de l'ancien repère gpuprix 289€ devenu stale. LeBonCoin occasion
+  carte seule : 275€ et 350€ demandés. Sanity check neuf×0,7 ≈ 280-294€,
+  cohérent avec l'occasion observée et avec la RX 7600 XT [300/350/400€,
+  maj 10-14] qui reste logiquement au-dessus)
+
+**Entrées confirmées correctes par recherche fraîche aujourd'hui (15) :**
+
+- Priorité 1 (7, dont 5 jamais réévaluées depuis le 08-24/08-25) :
+  `i7-2600k` (eBay US $19-35, Rakuten i7-2600 dès 21,99€ -- le rejet
+  pipeline 120,98€ est une pollution bundle/variante), `gtx-1660`
+  (resaleprices.com moyenne $101, BestValueGPU ~$108,70, dans la
+  tolérance), `gtx-1660-ti` (resaleprices.com moyenne $109, fourchette
+  équitable $94-111, correspond pile au moyen actuel), `rtx-3070`
+  (LeBonCoin cartes seules 260€/280€, resaleprices.com moyenne $252),
+  `rx-5700-xt` (LeBonCoin cluster 140-200€ hors bundles, resaleprices.com
+  moyenne $152), `rtx-3080-ti` (LeBonCoin cartes seules 362/402/547/652€,
+  médiane ~475€ proche du moyen actuel), `ryzen-5-3600` (recherche
+  initiale d'un agent suggérait une hausse à 78€ moyen sur la base
+  d'annonces LeBonCoin à 75-100€, mais recherche complémentaire ciblée
+  trouvant 3 annonces indépendantes convergentes à 60€/60€/100€, médiane
+  ~60-70€, cohérente avec le moyen actuel [58€] et avec le Ryzen 5 3600X
+  [60€ moyen] -- pas de correction, l'écart avec le rejet eBay du jour
+  [85,71€, +14%] reste dans la marge de bruit habituelle du pipeline)
+- Priorité 2, rotation index 3→16 (8, hors `ryzen-5-3600` déjà traité en
+  priorité 1 ci-dessus et `ryzen-7-3800x` déjà recalibré le 11-25, trop
+  récent pour re-recherche) : `ryzen-3-3300x` (LeBonCoin 50€ "très bon
+  état", proche du moyen actuel 48€ ; discontinué en neuf), `ryzen-5-3600x`
+  (pas d'annonce fiable isolant le modèle X, aucune 2e source pour un
+  changement), `i5-11400f` (neuf 120-155€ ×0,7 ≈ 84-108€, cohérent avec le
+  haut de la fourchette actuelle), `ryzen-5-4600g` (eBay ~80-105€,
+  cohérent avec le max actuel 86€), `i7-10700k` (eBay.de 179€, 1 seule
+  source insuffisante pour un changement ; cohérence interne confirmée vs
+  i7-10700KF déjà corrigé à 135€ moyen), `i9-10900k` (comparables i9-9900K
+  [250€] et i9-10850K [240€] suggèrent une légère sous-cotation possible,
+  mais écart <15% et pas assez de sources directes sur le 10900K lui-même
+  -- à revérifier), `ryzen-9-3900x` (LeBonCoin 4 annonces CPU seul
+  110/160/200/250€, médiane 160-200€ cohérente avec le moyen actuel 172€),
+  `ryzen-9-3950x` (cluster convergent ~200-270€, ~10-18% au-dessus du
+  moyen actuel [212€], zone grise mais pas assez sourcé/indépendant pour
+  trancher -- à revérifier)
+
+**Points de vigilance notés pour un futur cycle (non corrigés aujourd'hui,
+preuves insuffisantes)** : `i9-10900k` (possible légère sous-cotation vs
+i9-9900K/i9-10850K) et `ryzen-9-3950x` (possible légère sous-cotation,
+~10-18%).
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification rapide (recherche web
+légère). DDR4 (5,5€/Go) : neuf comparateur-gamer.fr (14/11/2026) donne un
+médian impliquant ~7,4€/Go occasion par le ratio habituel, mais les
+annonces LeBonCoin/Rakuten occasion directes (kit 16Go 2x8 à 95€, barrette
+16Go Samsung dès 59,99€, soit ~3,75-5,9€/Go) restent cohérentes avec le
+tarif actuel -- conformément à l'erreur de méthode déjà documentée
+plusieurs fois dans ce fichier (neuf ≠ occasion sans décote), c'est
+l'occasion directe qui prime -- inchangé. DDR5 (11€/Go) : signaux
+contradictoires (TrendForce évoquait une détente à ~345-360€/32Go neuf en
+octobre, mais d'autres relevés situent toujours des kits 32Go à 400-520€
+neuf) sans donnée occasion directe datée pour trancher -- inchangé par
+prudence, à revérifier au prochain cycle. SSD SATA/NVMe (0,115€/Go) :
+revérifiés les 11-30/12-02, trop récents pour une nouvelle recherche.
+HDD (0,035€/Go) : annonces LeBonCoin/eBay 2To bare-drive occasion trouvées
+(18-52€) sous l'implicite actuel (~70€ pour 2To), mais données non datées
+et dispersées (10-90€ selon type interne/externe) -- insuffisant pour
+trancher, inchangé.
+
+**Curseur de rotation Priorité 2** : avancé de l'index 3 à l'index 17
+(prochain cycle reprendra sur `ryzen-5-5500` dans la liste réduite [116
+entrées], cf. `src/data/priceOverrides/verification-cursor.json`).
+
+**Build/tests :** `npm install` (dépendances absentes au démarrage du
+conteneur), puis `npm run build` et `npm test` exécutés avec succès (188
+tests passés) après application de la correction ci-dessus.

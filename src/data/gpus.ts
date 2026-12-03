@@ -1357,10 +1357,18 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RX 7600',
     marque: 'AMD',
     vramGo: 8,
-    min: 205,
-    moyen: 230,
-    max: 258,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-03 (vérification quotidienne IA) : base figée
+    // depuis le 08-24, jamais réévaluée individuellement. Neuf remonté
+    // nettement (pénurie GDDR/mémoire) : comparateur-gamer.fr médiane 420€/
+    // min 375€ (18/10/2026), Grosbill 399,90€, LDLC (ASRock Challenger)
+    // 499,95€ -- loin de l'ancien repère (gpuprix 289€, stale juin 2026).
+    // LeBonCoin occasion carte seule : 275€ et 350€ (prix demandés).
+    // Sanity check neuf×0,7 ≈ 280-294€, cohérent avec l'occasion observée
+    // et avec la RX 7600 XT (300/350/400€, maj 10-14) qui reste au-dessus.
+    min: 235,
+    moyen: 275,
+    max: 315,
+    dateMaj: '2026-12-03',
     faciliteRevente: 0.68,
     decoteAnciennete: 1.0,
     tier: 3,
