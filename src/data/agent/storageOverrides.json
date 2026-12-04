@@ -5,13 +5,13 @@
     "sampleCount": 27
   },
   "nvme": {
-    "prixParGo": 0.134,
-    "dateMaj": "2026-12-03",
-    "sampleCount": 33
+    "prixParGo": 0.13,
+    "dateMaj": "2026-12-04",
+    "sampleCount": 37
   },
   "ssd": {
     "prixParGo": 0.157,
-    "dateMaj": "2026-12-03",
-    "sampleCount": 55
+    "dateMaj": "2026-12-04",
+    "sampleCount": 57
   }
 }
