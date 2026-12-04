@@ -229,13 +229,17 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'GTX 760',
     marque: 'NVIDIA',
     vramGo: 2,
-    // Corrigé le 2026-11-04 : 4 annonces LeBonCoin indépendantes pour la
-    // carte seule (35€ MSI Twin Frozr, 35€ Gigabyte Windforce, 40€, 49€) --
-    // cluster cohérent nettement au-dessus de l'ancien moyen (25€).
-    min: 22,
-    moyen: 38,
-    max: 52,
-    dateMaj: '2026-11-04',
+    // Corrigé le 2026-12-04 (vérification quotidienne IA) : le cluster du
+    // 11-04 (35/35/40/49€) s'avère non représentatif du marché actuel. 2
+    // sources indépendantes convergent vers une valeur nettement plus basse :
+    // resaleprices.com (moyenne $28, fourchette "fair" $22-31 sur 56
+    // annonces, marché en baisse de 16,5% sur 30j, converti ~20-29€) et une
+    // recherche LeBonCoin fraîche (15€, 15€, 25€, hors un outlier 4Go à
+    // 60€) -- médiane réelle ~20-25€.
+    min: 16,
+    moyen: 25,
+    max: 35,
+    dateMaj: '2026-12-04',
     faciliteRevente: 0.2,
     decoteAnciennete: 0.7,
     tier: 1,
@@ -698,13 +702,17 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'GTX 1650',
     marque: 'NVIDIA',
     vramGo: 4,
-    // Recalibré le 2026-11-09 : 2 annonces LeBonCoin datées indépendantes
-    // (Asus TUF "très bon état" 135€ ; MSI 110€, 19/09/2026) au-dessus de
-    // l'ancien moyen (82€) malgré la recalibration récente du 10-24.
-    min: 90,
-    moyen: 115,
-    max: 140,
-    dateMaj: '2026-11-09',
+    // Corrigé le 2026-12-04 (vérification quotidienne IA) : la recalibration
+    // du 11-09 s'appuyait sur seulement 2 annonces LeBonCoin hautes (135€,
+    // 110€) qui se sont révélées non représentatives. 3 sources indépendantes
+    // convergent nettement en dessous : resaleprices.com (moyenne $85,
+    // fourchette "fair" $73-87 sur 174 annonces), jawa.gg (moyenne $73) et
+    // bestvaluegpu.com (~$60 sur eBay US) -- converti (~x0,92) et ajusté pour
+    // le marché FR, la moyenne réelle se situe ~78-85€, pas 115€.
+    min: 60,
+    moyen: 82,
+    max: 105,
+    dateMaj: '2026-12-04',
     faciliteRevente: 0.5,
     decoteAnciennete: 0.85,
     tier: 1,

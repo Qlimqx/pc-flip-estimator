@@ -4019,3 +4019,98 @@ tests passés) après application de la correction ci-dessus.
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **R9 280X** (gpu) : 52.7€ → 52.7€ (51% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-04
+
+Vérification manuelle (recherche web réelle via 5 agents de recherche en
+parallèle : LeBonCoin, eBay.fr/.de/.com, Vinted, resaleprices.com/jawa.gg/
+bestvaluegpu.com/gpudojo.com, LDLC/Materiel.net/Grosbill/comparateur-gamer.fr)
+des 35 entrées "### Rejetés" ci-dessus (priorité 1 -- toutes traitées
+aujourd'hui, budget entièrement consacré à cette priorité absolue compte
+tenu du volume inhabituel ; aucune rotation priorité 2 effectuée aujourd'hui).
+
+**Hors périmètre détecté** : `i7-6700` (Intel Core i7-6700, 51.66€) n'existe
+PAS dans BASE_CPUS -- seul `i7-6700k` y figure. C'est une entrée ajoutée par
+l'automatisme séparé `scripts/agent/` (`src/data/agent/addedCpus.json`,
+fusionnée via `AGENT_CPUS` dans cpus.ts), hors du périmètre de cette
+routine. Non traité (même constat que le 12-03).
+
+**Entrées corrigées (2) :**
+
+- `gtx-1650` (gpu) : 90/115/140€ → 60/82/105€ (la recalibration du 11-09
+  s'appuyait sur seulement 2 annonces LeBonCoin hautes (135€, 110€) non
+  représentatives. 3 sources indépendantes convergent nettement plus bas :
+  resaleprices.com [moyenne $85, fourchette "fair" $73-87/174 annonces],
+  jawa.gg [moyenne $73], bestvaluegpu.com [~$60 eBay US] -- converti ~78-85€)
+- `gtx-760` (gpu) : 22/38/52€ → 16/25/35€ (le cluster LeBonCoin du 11-04
+  (35/35/40/49€) s'avère non représentatif. 2 sources indépendantes :
+  resaleprices.com [moyenne $28, fourchette "fair" $22-31/56 annonces,
+  marché en baisse de 16,5% sur 30j, converti ~20-29€] + recherche
+  LeBonCoin fraîche aujourd'hui [15€, 15€, 25€, hors un outlier 4Go à 60€])
+
+**Entrées confirmées correctes par recherche fraîche aujourd'hui (33) :**
+
+`ryzen-5-3600x`, `ryzen-5-3600`, `ryzen-7-3800x`, `ryzen-5-2600`,
+`ryzen-5-2600x`, `ryzen-7-2700x`, `i5-9400f`, `i7-3770k`, `i5-3570k`,
+`rtx-5080`, `rtx-3060`, `rtx-3070`, `rtx-3070-ti`, `rx-9070-xt`,
+`rtx-3080-ti`, `rtx-3050`, `rtx-3090`, `rtx-2070-super`, `gtx-1660-ti`,
+`rx-5700-xt`, `rtx-2080-ti`, `gtx-1070`, `gtx-1070-ti`, `gtx-1080`,
+`gtx-1080-ti`, `rx-590`, `rx-570`, `gtx-980`, `gtx-750-ti`, `gtx-660`,
+`gtx-670`, `r9-270x`, `gtx-560-ti`. Toutes recoupées par au moins 2 sources
+(LeBonCoin direct et/ou resaleprices.com/jawa.gg/bestvaluegpu.com/eBay
+ventes conclues, selon disponibilité) dans la tolérance de 15-20% -- le
+rejet du pipeline eBay mécanique vient très probablement de prix demandés
+pollués (mauvaises variantes, bundles PC complets, vendeurs fantaisistes)
+plutôt que d'un réel décalage de marché. Détail par composant disponible
+dans les logs de session si besoin.
+
+**⚠️ Anomalie structurelle détectée (hors périmètre de correction directe,
+signalée pour action humaine)** : pour plusieurs des entrées ci-dessus, une
+valeur de BASE déjà corrigée (par cette routine, un jour antérieur) est
+actuellement masquée côté site public par un **override eBay plus ancien
+mais toujours actif** dans `src/data/priceOverrides/{cpu,gpu}Overrides.json`
+-- `CPUS`/`GPUS` appliquent l'override en priorité sur la base
+(`cpus.ts`/`gpus.ts` ligne ~1520-1524), donc le prix réellement affiché aux
+utilisateurs reste l'ancienne valeur eBay, pas la base corrigée. Exemples
+observés aujourd'hui : `ryzen-7-3800x` (base 85€ depuis le 11-25, mais
+override encore à **182,70€**, daté du 10-23) ; `i5-9400f` (base 45€ depuis
+le 11-08, override à **79,63€**, daté du 11-07) ; `rtx-3060` (base 260€
+depuis le 11-17, override à **297,10€**, daté du 09-30) ; `rtx-3070` (base
+260€ figée au 08-24, override **récent** à **409,60€** daté du 12-02 --
+celui-ci pourrait refléter un vrai mouvement de marché, mais n'a pas pu
+être corroboré par la recherche web du jour qui converge plutôt vers
+200-280€, donc probablement lui aussi pollué) ; `gtx-1070` (base 88€,
+override à **152,85€**, daté du 10-18) ; `gtx-1070-ti` (base 98€, override
+à **130,70€**, daté du 11-18) ; `gtx-1080` (base 122€, override à
+**221,77€**, daté du 11-16). Cette routine n'a PAS le droit de modifier
+`priceOverrides/*.json` (hors périmètre explicite), donc ces écarts
+persistent tant qu'un humain ne les corrige pas manuellement ou que le
+pipeline eBay ne produit un nouvel échantillon qui passe son propre seuil
+de rejet (peu probable tant qu'il reste ancré sur ces overrides déjà
+faux pour le calcul de "saut >15% vs valeur actuelle" -- seul le seuil
+de rejet à 60% est ancré sur la vraie base selon `scripts/agent/lib/
+verify.mjs`). Recommandation : effacer manuellement ces entrées
+(`ryzen-7-3800x`, `i5-9400f`, `rtx-3060`, `gtx-1070`, `gtx-1070-ti`,
+`gtx-1080` au minimum) de `cpuOverrides.json`/`gpuOverrides.json` pour
+qu'elles retombent sur la base déjà vérifiée.
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification rapide (quelques
+recherches web). DDR4 (5,5€/Go) : LeBonCoin/Rakuten occasion 16Go toujours
+~90-100€ (~5,6-6,25€/Go), cohérent -- inchangé. DDR5 (11€/Go) : neuf en
+forte hausse continue (LDLC kits 32Go désormais 550-600€, comparateur-
+gamer.fr médian 639€→700€ mi-novembre), mais seule donnée occasion directe
+trouvée (cote Flipdeal ~380€/32Go, déjà utilisée le 11-09) reste dans la
+tolérance du tarif actuel (352€/32Go) -- inchangé par prudence, pas de
+nouvelle annonce LeBonCoin occasion datée pour trancher. NVMe (0,115€/Go) :
+LeBonCoin 1To occasion ~100-110€, cohérent -- inchangé. SSD SATA/HDD :
+non re-sondés aujourd'hui (dernières vérifications le 11-05, trop
+récentes).
+
+**Curseur de rotation Priorité 2** : inchangé (index 17, cf.
+`src/data/priceOverrides/verification-cursor.json`) -- aucune entrée
+traitée aujourd'hui, le volume de priorité 1 (35 entrées) a consommé tout
+le budget du jour.
+
+**Build/tests :** `npm install` (dépendances absentes au démarrage du
+conteneur), puis `npm run build` et `npm test` exécutés avec succès (188
+tests passés) après application des 2 corrections ci-dessus.
