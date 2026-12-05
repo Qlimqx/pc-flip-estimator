@@ -4097,3 +4097,89 @@ tests passés) après application des 2 corrections ci-dessus.
 - **R9 280X** (gpu) : 52.7€ → 52.7€ (51% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-05
+
+**Priorité 1** : 41 entrées listées ci-dessus sous "Rejetés". 35 d'entre elles
+se recoupent avec la liste déjà vérifiée en profondeur hier (2026-12-04) avec
+recherche web fraîche multi-sources ; vu qu'un seul jour s'est écoulé et qu'il
+s'agit de composants anciens à marché lent, ces 34 entrées (hors `i7-6700`,
+toujours hors périmètre — absent de `BASE_CPUS`, ajouté par l'automatisme
+séparé `src/data/agent/addedCpus.json`) ont reçu une vérification légère mais
+réelle (recherche web ciblée par entrée, approfondie en cas de doute) plutôt
+qu'une redite complète. Les 6 entrées nouvelles pour aujourd'hui (`gtx-780`,
+`gtx-680`, `rtx-3080`, `rtx-2060`, `rx-6600-xt`, `gtx-1660`) ont eu une
+recherche complète (neuf + occasion, LeBonCoin/eBay/resaleprices.com).
+
+**Entrée corrigée (1) :**
+
+- `rtx-5080` (gpu) : 1300/1550/1800€ → 1100/1250/1500€ (la hausse du 11-11
+  s'avère avoir surcorrigé. 4 sources indépendantes convergent aujourd'hui
+  nettement sous la fourchette actuelle : resaleprices.com [moyenne $1355 ≈
+  1250€, fourchette "fair" $1172-1386 ≈ 1080-1280€], jawa.gg [prix de vente
+  moyen $1242-1347 ≈ 1150-1250€], eBay.de ventes conclues [1000-1540€,
+  majorité 1000-1330€], LeBonCoin [annonces occasion 1000-1300€, ~1300€
+  "comme neuf"])
+
+**Entrées confirmées correctes (39) :** `gtx-780`, `gtx-680`, `rtx-3080`
+(l'override eBay à 618,7€ reste sans aucun support dans les données de
+marché trouvées — anomalie structurelle déjà signalée hier, hors périmètre),
+`rtx-2060`, `rx-6600-xt`, `gtx-1660`, `rtx-3060`, `rtx-3070`, `ryzen-5-3600`,
+`rtx-3070-ti`, `ryzen-5-3600x`, `rx-9070-xt`, `rtx-3080-ti`, `ryzen-7-3800x`,
+`rtx-3050`, `rtx-3090`, `rtx-2070-super`, `gtx-1660-ti`, `ryzen-5-2600`,
+`ryzen-5-2600x`, `ryzen-7-2700x`, `i5-9400f`, `rx-5700-xt`, `rtx-2080-ti`,
+`gtx-1650`, `gtx-1070`, `gtx-1070-ti`, `gtx-1080`, `rx-590`, `rx-570`,
+`gtx-980`, `i7-3770k`, `gtx-750-ti`, `i5-3570k`, `gtx-760`, `gtx-660`,
+`gtx-670`, `r9-270x`, `gtx-560-ti`.
+
+**Hors périmètre** : `i7-6700` (non présent dans `BASE_CPUS`, cf. note
+du 12-04).
+
+**Priorité 2 (rotation matériel récent)** : liste réduite reconstruite
+aujourd'hui à partir des critères de nommage (RTX 20xx-50xx, RX
+5000/6000/7000/9000, CPU Intel 10e gén.+/Core Ultra, Ryzen 3000+ ; 117
+entrées). Reprise à l'index 17, lot de 18 entrées GPU (en sautant celles
+déjà traitées en priorité 1 aujourd'hui) via 2 agents de recherche web en
+parallèle :
+
+- **Confirmées correctes (15)** : `rtx-4060-ti`, `rtx-4070`,
+  `rtx-4070-super`, `rtx-4070-ti`, `rtx-4070-ti-super`, `rtx-5060`,
+  `rtx-5070`, `rtx-5070-ti`, `rtx-5090`, `rx-5500-xt`, `rx-5600-xt`,
+  `rx-5700`, `rx-6600`, `rx-6650-xt`, `rx-6700-xt`.
+- **Examinées, changement envisagé mais NON appliqué (3)** : `rtx-4080`,
+  `rtx-4080-super`, `rtx-4090` — un premier passage de recherche (WebFetch
+  bloqué dans le sandbox sur les sites marchands, données issues
+  uniquement de snippets WebSearch/gpuprix.com) proposait une hausse
+  notable pour ces 3 cartes, en s'appuyant sur la hausse bien réelle du
+  prix NEUF (pénurie GDDR/DRAM, arrêt de production de plusieurs SKU 40
+  séries). Vérification complémentaire directe (LeBonCoin, recherche
+  dédiée) : les annonces d'occasion réelles trouvées (RTX 4080 Super
+  ASUS TUF 630-900€, ProArt ~1100€ ; RTX 4090 PC complets 1900-6000€ sans
+  carte seule isolable, repère secondaire tech-insider.org 2300-3000€)
+  restent globalement dans ou proches des fourchettes BASE actuelles
+  (4080 : 800/950/1150€ ; 4080 Super : 820/900/1000€ ; 4090 :
+  2050/2350/2900€) une fois le biais neuf/occasion retiré — exactement le
+  type de confusion à l'origine de l'incident du 2026-08-26 (9800X3D).
+  Preuves jugées insuffisantes (prix demandés non confirmés vendus, pas
+  de 2e source indépendante solide) pour justifier une correction >15%
+  aujourd'hui. À re-vérifier avec une recherche LeBonCoin plus large
+  (cartes seules) lors d'un prochain cycle.
+
+**Curseur de rotation Priorité 2** : avancé de l'index 17 à l'index 39 (18
+entrées traitées ; prochain cycle reprendra sur `rx-6750-xt` dans la liste
+réduite [117] reconstruite aujourd'hui — composition/ordre non garantis
+identiques au cycle précédent, la liste étant reconstruite à chaque run).
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification rapide. DDR4 (5,5€/Go,
+16Go≈92€) : LeBonCoin/Rakuten/forums convergent ~80-95€ — inchangé. DDR5
+(11€/Go, 32Go≈414€) : signaux contradictoires (occasion basse 150€ vs neuf
+sous blister 330-425€), pas de médiane occasion fiable aujourd'hui —
+inchangé par prudence. NVMe/SSD SATA : un seul relevé chacun en dessous de
+l'implicite (NVMe 1To ~50€ vs ~128€, SATA 1To ~80€ vs ~120€), pattern
+"occasion≈neuf" déjà vu plusieurs fois dans l'historique du fichier — signal
+à surveiller mais insuffisant seul pour corriger, inchangé. HDD 2To
+(45-90€, majorité 45-50€) cohérent avec ~58€ actuel — inchangé.
+
+**Build/tests :** `npm install`, puis `npm run build` et `npm test`
+exécutés avec succès (188 tests passés) après application de la correction
+`rtx-5080` ci-dessus.

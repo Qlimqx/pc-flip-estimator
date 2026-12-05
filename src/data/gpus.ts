@@ -1751,10 +1751,19 @@ const BASE_GPUS: GpuPricing[] = [
     // confirmé par generation-nt.com/cowcotland.com/clubic.com/galaxus.fr
     // sur la pénurie généralisée GDDR7. L'occasion (~70-80% du neuf) doit
     // suivre proportionnellement.
-    min: 1300,
-    moyen: 1550,
-    max: 1800,
-    dateMaj: '2026-11-11',
+    //
+    // Recorrigé le 2026-12-05 (vérification quotidienne IA) : la hausse du
+    // 11-11 s'avère avoir surcorrigé. 4 sources indépendantes convergent
+    // aujourd'hui nettement sous la fourchette actuelle : resaleprices.com
+    // (moyenne $1355 ≈ 1250€, fourchette "fair" $1172-1386 ≈ 1080-1280€),
+    // jawa.gg (prix de vente moyen $1242-1347 ≈ 1150-1250€), eBay.de ventes
+    // conclues (1000-1540€, majorité 1000-1330€) et LeBonCoin (annonces
+    // occasion 1000-1300€, ~1300€ pour "comme neuf"). moyen ramené de 1550
+    // à 1250€, min de 1300 à 1100€, max de 1800 à 1500€.
+    min: 1100,
+    moyen: 1250,
+    max: 1500,
+    dateMaj: '2026-12-05',
     faciliteRevente: 0.85,
     decoteAnciennete: 1.07,
     tier: 5,
