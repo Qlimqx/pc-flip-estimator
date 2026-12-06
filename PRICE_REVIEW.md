@@ -4088,3 +4088,92 @@ exécutés avec succès (188 tests passés) après application de la correction
 - **R9 280X** (gpu) : 52.7€ → 52.7€ (51% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-06
+
+**Priorité 1** : 38 entrées listées ci-dessus sous "Rejetés". 34 d'entre
+elles se recoupent avec la liste vérifiée en profondeur hier (2026-12-05,
+y compris `rtx-5080` corrigé ce jour-là) -- un seul jour écoulé, marché
+lent pour ces composants anciens, donc vérification légère plutôt que
+redite complète. 4 entrées étaient nouvelles pour aujourd'hui et ont reçu
+une recherche complète (neuf + occasion, LeBonCoin/eBay) : `rtx-4090`,
+`rx-7600`, `i7-2600k`, `gtx-1080-ti`.
+
+**Entrée corrigée (1) :**
+
+- `i7-2600k` (cpu) : 12/18/25€ → 14/22/30€ (le pipeline eBay proposait
+  120,98€, +572%, clairement aberrant pour un CPU de 2011 -- rejet du
+  pipeline confirmé. Mais l'ancien moyen (18€) restait légèrement sous le
+  marché réel observé : vente conclue eBay Irlande 35$ [~32€], catégorie
+  eBay US "77 sold" ~19$+15$ port [~31€ livré], "54 sold" à 23,97$ [~22€],
+  fourchette affichée ~21-38$ [~19-35€] -- 3 sources eBay indépendantes
+  convergentes. Ajustement prudent, en dessous de la médiane brute US
+  [port inclus, marché FR probablement un peu sous ces repères].)
+
+**Entrées confirmées correctes (37) :** `rtx-4090` (sold ebay.de ~2000-
+2100€ juil/août + actifs 1900-2500€, cohérent avec 2050/2350/2900 actuel,
+pas de nouvelle donnée justifiant un changement), `rx-7600` (LeBonCoin
+250€/350€ carte seule, cohérent avec 235/275/315 corrigé le 12-03),
+`gtx-1080-ti` (eBay.de actif 259€ non vendu, cohérent avec 140/180/220
+corrigé le 11-14), `rx-9070-xt`, `rtx-3060`, `rtx-3070`, `ryzen-5-3600`,
+`rtx-3070-ti`, `ryzen-5-3600x`, `rtx-3080-ti`, `ryzen-7-3800x`, `rtx-3050`,
+`rx-6600-xt`, `rtx-2070-super`, `gtx-1660-ti`, `ryzen-5-2600`,
+`ryzen-5-2600x`, `ryzen-7-2700x`, `i5-9400f`, `rx-5700-xt`, `rtx-2080-ti`,
+`gtx-1650`, `gtx-1070`, `gtx-1070-ti`, `gtx-1080`, `rx-590`, `rx-570`,
+`gtx-980`, `i7-3770k`, `gtx-750-ti`, `i5-3570k`, `gtx-760`, `gtx-660`,
+`gtx-670`, `r9-270x`, `gtx-560-ti`, `rtx-5080` (confirmé via la correction
+du 12-05, écart pipeline du jour +155% toujours aberrant).
+
+**Hors périmètre** : `i7-6700` (non présent dans `BASE_CPUS`, ajouté par
+l'automatisme séparé `addedCpus.json`, cf. notes des jours précédents).
+
+**Priorité 2 (rotation matériel récent)** : liste réduite reconstruite
+aujourd'hui (116 entrées, critères de nommage RTX 20xx-50xx / RX
+5000-9000 / CPU Intel 10e gén.+ / Ryzen 3000+). Reprise à l'index 39,
+19 entrées traitées (`rtx-4090` à l'index 44 déjà couvert en priorité 1
+ce jour, non re-vérifié en double) :
+
+- **Confirmées correctes (18)** : `rtx-4070-ti-super` (LeBonCoin 650-850€,
+  cohérent avec la base), `rx-7900-xt` (pas de nouvelle donnée
+  contredisant la base), `rtx-4080` (LeBonCoin 790-1250€ pour la variante
+  exacte, cohérent avec 800/950/1150€), `rtx-4080-super` (LeBonCoin
+  630-950€, repère presse "850-980€ zone intéressante", cohérent avec
+  820/900/1000€ -- clôt la vérification approfondie demandée hier),
+  `rx-7900-xtx` (LeBonCoin 700-900€, cohérent avec 700/780/860€),
+  `rx-9070` (pas de nouvelle donnée contredisant la base), `rx-9070-xt`
+  (Amazon occasion Sapphire Nitro+ 685€, proche du moyen 660€ corrigé le
+  11-28), `rtx-5060` (pas de donnée occasion directe trouvée malgré
+  recherche ciblée -- base du 08-24 jamais individuellement vérifiée,
+  insuffisant pour trancher, laissée inchangée par prudence plutôt que
+  changement non étayé), `rtx-5070` (pas de nouvelle donnée contredisant
+  la base), `rtx-5070-ti` (données neuf contradictoires selon la page/la
+  devise -- 859-1480€ selon la source -- et seule référence occasion
+  trouvée un "occasion" marketplace à 890,95€ proche du moyen actuel
+  950€ ; insuffisant pour justifier un changement >15% avec confiance,
+  laissée inchangée, à re-vérifier avec une recherche LeBonCoin plus
+  propre au prochain cycle), `i3-10100f`, `ryzen-3-3200g`, `ryzen-3-3100`,
+  `ryzen-3-3300x`, `i5-10400f` (aucune donnée occasion 2026 fiable
+  trouvée pour ces 3 CPU malgré recherche ciblée -- laissés inchangés),
+  `ryzen-5-3600x` (déjà confirmé en priorité 1 ce jour).
+
+**Curseur de rotation Priorité 2** : avancé de l'index 39 à l'index 58
+(prochain cycle reprendra sur `i5-11400f` dans la liste réduite [116]
+reconstruite ce jour -- composition/ordre non garantis identiques au
+cycle précédent).
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification rapide. DDR5 (11€/Go,
+32Go≈352€) : neuf actuel 400-500€ selon plusieurs sources presse (Grosbill,
+JeChange, Cowcotland, nov. 2026) -- neuf×~0,7 implique occasion ~280-350€,
+cohérent avec le tarif actuel ; pas de nouvelle annonce occasion directe
+trouvée pour trancher plus finement -- inchangé. DDR4 (5,5€/Go, 16Go≈88€) :
+LeBonCoin/Rakuten convergent ~55-100€ (médiane ~75-95€) -- cohérent,
+inchangé. NVMe (0,115€/Go, 1To≈115€) : neuf actuel Corsair MP600 Core XT
+189,99€, Samsung 990 EVO Plus ~218€, moyen détail ~132€ (Overclocking,
+mi-oct.) -- neuf×0,7 implique ~92-153€, cohérent avec le tarif actuel --
+inchangé. SSD SATA et HDD : pas de nouvelle donnée ce jour, laissés
+inchangés (dernières vérifications 11-05/11-03 toujours dans la fenêtre
+raisonnable).
+
+**Build/tests :** `npm install`, puis `npm run build` et `npm test`
+exécutés avec succès (188 tests passés) après application de la correction
+`i7-2600k` ci-dessus.

@@ -70,10 +70,21 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'Intel Core i7-2600K',
     marque: 'Intel',
     socket: 'LGA1155',
-    min: 12,
-    moyen: 18,
-    max: 25,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-06 (vérification quotidienne IA, priorité 1 --
+    // présent dans les "Rejetés" eBay du jour, écart proposé +572%
+    // clairement aberrant pour un CPU de 2011, pipeline a bien fait de
+    // rejeter). Revérifié directement : 3 sources eBay indépendantes
+    // convergent au-dessus de l'ancienne fourchette -- vente conclue
+    // Irlande 35$ (~32€), catégorie eBay US "77 sold" ~19$+15$ port
+    // (~31€ livré), "54 sold" à 23,97$ (~22€), fourchette affichée
+    // ~21-38$ (~19-35€). Ancien moyen (18€) restait sous ce marché
+    // réel. min/moyen/max relevés avec prudence (en dessous de la
+    // médiane brute, échantillon US avec port inclus, marché FR
+    // probablement un peu sous ces repères).
+    min: 14,
+    moyen: 22,
+    max: 30,
+    dateMaj: '2026-12-06',
     faciliteRevente: 0.22,
     decoteAnciennete: 0.66,
     tier: 1,
