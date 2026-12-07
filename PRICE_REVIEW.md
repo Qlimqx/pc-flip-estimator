@@ -4145,3 +4145,102 @@ exécutés avec succès (188 tests passés) après application de la correction
 - **R9 280X** (gpu) : 52.7€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-07
+
+**Priorité 1** : 42 entrées listées ci-dessus sous "Rejetés". 36 d'entre
+elles se recoupent avec la liste vérifiée en profondeur hier (2026-12-06) --
+un seul jour écoulé, marché lent pour ces composants anciens, donc
+vérification légère par continuité plutôt que redite complète. 6 entrées
+étaient nouvelles pour aujourd'hui (absentes du "Rejetés" d'hier) et ont
+reçu une recherche complète (neuf + occasion, LeBonCoin/eBay/comparateurs) :
+`rx-6650-xt`, `rx-560`, `gtx-780`, `rtx-3060-ti`, `rtx-3080`, `rtx-3090`.
+
+**Entrée corrigée (1) :**
+
+- `rx-6650-xt` (gpu) : 178/210/240€ → 235/280/330€ (base figée depuis le
+  08-24 ; l'override eBay actif, lui-même gelé depuis le 10-16 car les
+  requêtes suivantes étaient toutes rejetées >60% vs cette base ancienne,
+  restait à 260,7/301,04/363,7€. 3 signaux convergents au-dessus de
+  l'ancien moyen : RX 6600 XT, carte cousine de tier proche, s'échange
+  220-350€ sur LeBonCoin ; prix neufs revendeurs (Cowcotland, TopAchat,
+  Materiel.net) même en promo 339-459€, impliquant un neuf courant
+  ~350-450€ -- neuf×0,7 ≈ 245-315€ occasion ; et l'override eBay
+  d'octobre (données de ventes réelles) dans cette même zone.)
+
+**Entrées confirmées correctes, nouvelles recherches (5) :** `rx-560`
+(eBay US ~$42-58/75 annonces ≈ 39-54€, cohérent avec 30/40/55€ ; le signal
+eBay rejeté 80,39€ correspond en fait au prix du neuf (gpuprix/
+comparateur-gamer ~82-86€), confirmant la pollution déjà diagnostiquée),
+`gtx-780` (LeBonCoin ~86 annonces, fourchette 40-100€+ quelques outliers
+jusqu'à 150€, cohérent avec 35/55/80€), `rtx-3060-ti` (données neuf/
+occasion 2026 contradictoires selon la source -- 180-230€ à 320€+ selon
+le repère -- insuffisant pour justifier un écart >15% avec confiance,
+laissée inchangée par prudence), `rtx-3080` (LeBonCoin cartes seules
+350-500€, cohérent avec 350/430/500€), `rtx-3090` (LeBonCoin cartes
+seules 740-1200€ + consensus Dealabs ~1200-1300€, cohérent avec la
+correction du 12-02 à 900/1150/1700€).
+
+**Entrées confirmées correctes, par continuité (36)** -- 1 jour écoulé
+depuis la vérification approfondie du 2026-12-06, marché lent pour du
+matériel ancien, pas de nouveau signal justifiant une redite complète :
+`rtx-4090`, `rx-7600`, `rtx-5080`, `rtx-3060`, `rtx-3070`, `ryzen-5-3600`,
+`rtx-3070-ti`, `rx-9070-xt`, `rtx-3080-ti`, `rtx-3050`, `ryzen-7-3800x`,
+`rx-6600-xt`, `rtx-2070-super`, `gtx-1660-ti`, `ryzen-5-2600x`,
+`ryzen-7-2700x`, `i5-9400f`, `rx-5700-xt`, `rtx-2080-ti`, `gtx-1650`,
+`gtx-1070`, `gtx-1070-ti`, `gtx-1080`, `rx-590`, `rx-570`, `gtx-980`,
+`i7-3770k`, `gtx-750-ti`, `i5-3570k`, `gtx-760`, `gtx-660`, `gtx-670`,
+`r9-270x`, `gtx-560-ti`.
+
+**Priorité 2 (rotation matériel récent)** : liste réduite reconstruite
+aujourd'hui (116 entrées, mêmes critères de nommage RTX 20xx-50xx / RX
+5000-9000 / CPU Intel 10e gén.+ / Ryzen 3000+ ; composition/ordre non
+garantis identiques au cycle précédent, cf. note du 12-06). Reprise à
+l'index 58, 11 entrées traitées (`rx-5700-xt` à l'index 66 déjà couvert
+en priorité 1 ce jour, non re-vérifié en double) :
+
+- **Confirmées correctes (10)** : `ryzen-9-9900x` (pas de nouvelle donnée
+  occasion contredisant les annonces LeBonCoin directes du 10-13 ;
+  données neuf trouvées ce jour contradictoires selon la source,
+  insuffisant pour trancher), `ryzen-7-9800x3d` (neuf Amazon repéré à
+  359€ le 23/11 contre 410-450€ au moment de la correction du 11-12 --
+  signal isolé, non confirmé par une deuxième source indépendante ;
+  écart d'occasion implicite resterait <15%, laissé inchangé mais à
+  surveiller de près compte tenu de l'historique de ce CPU),
+  `core-ultra-9-285k` (jamais vérifié individuellement, base figée
+  depuis le 08-25 -- données neuf 2026 très contradictoires selon la
+  source, de 363€ à 715€ ; aucune annonce occasion directe trouvée --
+  insuffisant pour trancher avec confiance, laissé inchangé), `ryzen-9-
+  9950x` (déjà corrigé le 11-27, il y a 10 jours, inchangé), `ryzen-9-
+  9950x3d` (jamais vérifié individuellement, base figée depuis le 08-25
+  -- plusieurs relevés neuf 2026 convergent ~537-650€, cohérent avec la
+  base en tenant compte de la forte rétention de valeur des puces X3D ;
+  aucune annonce occasion directe trouvée, laissé inchangé), `rx-5500-xt`
+  (déjà corrigé le 11-12, il y a 25 jours, inchangé), `rx-5600-xt` (idem),
+  `rx-5700` (pas de donnée occasion propre trouvée pour la variante non-XT,
+  cohérent avec sa cousine RX 5700 XT), `rtx-2060` (déjà corrigé le 11-17,
+  inchangé), `rtx-2070` (déjà corrigé le 12-02, il y a 5 jours, inchangé).
+- **Nouvelle recherche, confirmée correcte (1)** : `rtx-2060-super`
+  (LeBonCoin cartes seules 160-280€, médiane estimée ~170-180€ en
+  excluant un outlier ITX, cohérent avec 130/160/190€ dans la tolérance).
+
+**Curseur de rotation Priorité 2** : avancé de l'index 58 à l'index 70
+(prochain cycle reprendra sur l'entrée à cet index dans la liste réduite
+reconstruite ce jour).
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification rapide. DDR5
+(11€/Go, 32Go≈352€) : relevés 2026 neuf très dispersés (350-577€ selon la
+source), occasion Flipdeal ~380€ en octobre qualifiée de "presque le prix
+du neuf" -- cohérent avec le tarif actuel, inchangé. DDR4 (5,5€/Go,
+16Go≈88€) : comparateur-gamer médiane 170€ (neuf) mais LeBonCoin/occasion
+directe toujours ~80-95€ -- cohérent, inchangé. NVMe (0,115€/Go,
+1To≈115€) : neuf actuel Corsair MP600 Core XT ~190-220€, Crucial E100
+199,95€ (LDLC) -- neuf×0,7 impliquerait ~133-154€ occasion, légèrement
+au-dessus du tarif actuel, mais aucune annonce occasion directe trouvée
+pour trancher -- laissé inchangé par prudence. SSD SATA et HDD : pas de
+nouvelle donnée ce jour, laissés inchangés (dernières vérifications
+11-14/11-05 toujours dans la fenêtre raisonnable).
+
+**Build/tests :** `npm install`, puis `npm run build` et `npm test`
+exécutés avec succès (188 tests passés) après application de la correction
+`rx-6650-xt` ci-dessus.

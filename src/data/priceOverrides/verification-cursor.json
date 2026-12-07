@@ -1,10 +1,9 @@
 {
-  "lastIndex": 58,
-  "lastRunDate": "2026-12-06",
+  "lastIndex": 70,
+  "lastRunDate": "2026-12-07",
   "lastProcessed": [
-    "rtx-4070-ti-super", "rx-7900-xt", "rtx-4080", "rtx-4080-super",
-    "rx-7900-xtx", "rx-9070", "rx-9070-xt", "rtx-5060", "rtx-5070",
-    "rtx-5070-ti", "i3-10100f", "ryzen-3-3200g", "ryzen-3-3100",
-    "ryzen-3-3300x", "i5-10400f", "ryzen-5-3600x"
+    "ryzen-9-9900x", "ryzen-7-9800x3d", "core-ultra-9-285k", "ryzen-9-9950x",
+    "ryzen-9-9950x3d", "rx-5500-xt", "rx-5600-xt", "rx-5700",
+    "rtx-2060", "rtx-2060-super", "rtx-2070"
   ]
 }

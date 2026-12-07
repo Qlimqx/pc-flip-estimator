@@ -1085,10 +1085,22 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RX 6650 XT',
     marque: 'AMD',
     vramGo: 8,
-    min: 178,
-    moyen: 210,
-    max: 240,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-07 (vérification quotidienne IA) : base figée
+    // depuis le 08-24, l'override eBay actif (301,04€, gelé depuis le
+    // 10-16 car les requêtes suivantes ont toutes été rejetées >60% vs
+    // cette base ancienne) la laissait déjà sous-évaluée. 3 signaux
+    // convergents au-dessus de l'ancien moyen (210€) : la carte cousine
+    // RX 6600 XT (tier proche) s'échange 220-350€ sur LeBonCoin ; les prix
+    // neufs pratiqués par les revendeurs (Cowcotland/TopAchat/Materiel.net)
+    // sur les dernières promos restent 339-459€ même en solde, impliquant
+    // un neuf courant plutôt 350-450€ -- neuf×0,7 ≈ 245-315€ occasion ; et
+    // l'override eBay d'octobre (260,7/301,04/363,7€, données de ventes
+    // réelles) reste dans cette même zone. Revalorisation au niveau de
+    // ces repères convergents plutôt que de l'ancienne base.
+    min: 235,
+    moyen: 280,
+    max: 330,
+    dateMaj: '2026-12-07',
     faciliteRevente: 0.65,
     decoteAnciennete: 0.97,
     tier: 3,
