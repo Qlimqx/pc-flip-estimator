@@ -1,9 +1,9 @@
 {
-  "lastIndex": 70,
-  "lastRunDate": "2026-12-07",
+  "lastIndex": 83,
+  "lastRunDate": "2026-12-08",
   "lastProcessed": [
-    "ryzen-9-9900x", "ryzen-7-9800x3d", "core-ultra-9-285k", "ryzen-9-9950x",
-    "ryzen-9-9950x3d", "rx-5500-xt", "rx-5600-xt", "rx-5700",
-    "rtx-2060", "rtx-2060-super", "rtx-2070"
+    "rtx-2070", "rtx-2070-super", "rtx-2080", "rtx-2080-super", "rtx-2080-ti",
+    "rtx-3050", "rx-6600", "rx-6600-xt", "rx-6650-xt", "rtx-3060",
+    "rtx-3060-ti", "rx-6700-xt", "rx-6750-xt"
   ]
 }

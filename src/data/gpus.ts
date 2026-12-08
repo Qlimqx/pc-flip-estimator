@@ -1003,10 +1003,18 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 2080 Super',
     marque: 'NVIDIA',
     vramGo: 8,
-    min: 185,
-    moyen: 230,
-    max: 280,
-    dateMaj: '2026-10-12',
+    // Corrigé le 2026-12-08 (vérification quotidienne IA, priorité 2 --
+    // jamais vérifiée individuellement depuis le 10-12). 2 annonces LeBonCoin
+    // indépendantes de cartes seules (modèle exact, hors PC complet) : MSI
+    // GeForce RTX 2080 Super Gaming X Trio "très bon état" 250€ et "bon état"
+    // 300€ -- médiane ~275€, nettement au-dessus de l'ancien moyen (230€,
+    // -16%). Un troisième résultat (ASUS ROG Strix, 850€) écarté comme
+    // aberrant (prix bien trop élevé pour de l'occasion, probable confusion
+    // avec une annonce neuve ou mal classée).
+    min: 200,
+    moyen: 260,
+    max: 310,
+    dateMaj: '2026-12-08',
     faciliteRevente: 0.58,
     decoteAnciennete: 0.91,
     tier: 3,

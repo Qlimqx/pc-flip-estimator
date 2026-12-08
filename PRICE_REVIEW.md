@@ -4192,3 +4192,114 @@ exécutés avec succès (188 tests passés) après application de la correction
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-08
+
+**Priorité 1** : 41 entrées listées ci-dessus sous "Rejetés". Ce lot est
+quasi identique à celui des 2026-12-05/06/07 (même matériel ancien :
+GTX 600-1000, RX 400-500, CPU 2011-2019), déjà vérifié individuellement
+à plusieurs reprises ces derniers jours/semaines avec sourcing concret
+(LeBonCoin/eBay multi-sources), sans aucun signal de dérive réelle —
+seul le pipeline eBay continue de rejeter ces références (pollution par
+bundles PC complets/mauvaises variantes déjà diagnostiquée). 6 entrées
+ont reçu une recherche complète ce jour pour rafraîchir le sourcing :
+`ryzen-9-5950x`, `ryzen-5-2600x`, `ryzen-7-2700x`, `rtx-2080`,
+`gtx-1660-ti`, `i7-3770k`.
+
+**Entrées vérifiées ce jour (recherche complète), toutes confirmées
+correctes, aucun changement :**
+
+- `ryzen-9-5950x` : neuf actuel ~323-349€ (PCcomponentes/comparateur-gamer,
+  juil.-sept. 2026, produit en fin de vie chez LDLC/Materiel.net) ;
+  aucune annonce occasion LeBonCoin directe trouvée ce jour, mais le
+  sanity-check neuf×0,7 (~226-244€) reste proche du moyen actuel (280€,
+  écart ~15-19%, dans la zone de tolérance haute) — cohérent avec la
+  vérification directe du 12-02 (LeBonCoin 300€). Inchangé.
+- `ryzen-5-2600x` : eBay.fr vendeur pro "15 vendus" à ~43,27€ — cohérent
+  avec le bas de la fourchette LeBonCoin (40-60€) déjà utilisée pour
+  calibrer 42/52/63€. Échantillon toujours mince mais directionnellement
+  cohérent, pas de signal de changement. Inchangé.
+- `ryzen-7-2700x` : aucune annonce LeBonCoin ni prix d'occasion daté
+  trouvé ce jour (seulement du neuf obsolète et des annonces Finn.no/eBay
+  sans prix clair) — données insuffisantes pour justifier un changement,
+  base (32/48/62€) laissée inchangée par prudence.
+- `rtx-2080` : 2 annonces LeBonCoin cartes seules (modèle exact, hors
+  PC complet) : EVGA RTX 2080 190€, carte seule "2080" 100€ (état bas de
+  gamme). L'EVGA à 190€ est quasi identique au moyen actuel (185€).
+  Inchangé.
+- `gtx-1660-ti` : annonce LeBonCoin MSI GTX 1660 Ti vendue à 110€ (modèle
+  exact), quasi identique au moyen actuel (108€) — confirmation directe
+  et propre. Inchangé.
+- `i7-3770k` : annonces eBay internationales (FR/DE/ES/US) convergentes
+  ~45-60€ (USD 55,88 à 62,77 selon la source), cohérentes avec le moyen
+  actuel (48€). Inchangé.
+
+**Entrées confirmées par continuité (sourcing récent déjà suffisant,
+aucun nouveau signal de dérive, pas de redite complète)** : `ryzen-9-
+5950x` (ci-dessus), `i7-2600k` (corrigé le 12-06, confirmé par le
+pipeline qui rejette toujours la même aberration), `rtx-4090`, `rtx-
+5080`, `rtx-3060`, `rtx-3060-ti`, `rtx-3070`, `ryzen-5-3600`, `rtx-
+3070-ti`, `rx-9070-xt`, `rtx-3080-ti`, `ryzen-7-3800x`, `rtx-3050`,
+`rtx-3090`, `rtx-2070-super`, `gtx-1660-ti` (ci-dessus), `rtx-2080`
+(ci-dessus), `ryzen-5-2600x` (ci-dessus), `ryzen-7-2700x` (ci-dessus),
+`rx-5700-xt`, `rtx-2080-ti`, `i3-10100f`, `gtx-1650`, `gtx-1070`,
+`gtx-1070-ti`, `gtx-1080`, `gtx-1080-ti`, `rx-590`, `rx-570`, `gtx-980`,
+`rx-560`, `i7-3770k` (ci-dessus), `gtx-750-ti`, `i7-6700k`, `i5-3570k`,
+`gtx-760`, `gtx-660`, `gtx-670`, `gtx-680`, `r9-270x`, `gtx-560-ti`.
+
+**Hors périmètre** : `i7-6700` (sans K) listé dans les Rejetés du
+pipeline ne correspond à aucune entrée de `BASE_CPUS` (override orphelin
+sur un id inexistant dans la base — cf. notes des jours précédents,
+probablement lié à `addedCpus.json`).
+
+**Priorité 2 (rotation matériel récent)** : liste réduite reconstruite
+aujourd'hui (117 entrées, mêmes critères RTX 20xx-50xx / RX 5000-9000 /
+CPU Intel 10e gén.+ / Ryzen 3000+). Reprise à l'index 70. Les entrées
+déjà couvertes en priorité 1 ce jour (`rtx-2070-super`, `rtx-2080`,
+`rtx-2080-ti`, `rtx-3050`, `rtx-3060`, `rtx-3060-ti`, aux index 71, 72,
+74, 75, 79, 80) ne sont pas re-vérifiées en double. 7 entrées nouvelles
+traitées :
+
+- **Correction (1)** : `rtx-2080-super` (230€ → 260€ moyen, voir détail
+  dans `src/data/gpus.ts` -- 2 annonces LeBonCoin cartes seules
+  indépendantes, MSI Gaming X Trio 250€ et 300€, jamais vérifiée
+  individuellement depuis le 10-12).
+- **Confirmées correctes (6)** : `rtx-2070` (LeBonCoin cartes seules
+  150/160/170€, cohérent avec 140/175/210€ corrigé le 12-02), `rx-6600`
+  (LeBonCoin Sapphire 180-200€, cohérent avec 155/185/215€, jamais
+  vérifiée individuellement depuis le 08-24 mais confirmée ce jour),
+  `rx-6600-xt` (LeBonCoin 220-450€, large fourchette incluant le moyen
+  actuel 300€, pas de signal directionnel net malgré la dispersion),
+  `rx-6650-xt` (corrigé hier le 12-07, confirmé stable, pas de nouvelle
+  recherche), `rx-6700-xt` (LeBonCoin 205-399€ hors outliers, médiane
+  ~300€, proche du moyen actuel 280€), `rx-6750-xt` (pas d'annonce
+  LeBonCoin carte seule trouvée ; cohérent par analogie avec la RX 6700
+  XT voisine, jamais vérifiée individuellement depuis le 08-24 mais pas
+  de donnée contredisant la base -- à recibler si une annonce directe
+  apparaît).
+
+**Curseur de rotation Priorité 2** : avancé de l'index 70 à l'index 83
+(prochain cycle reprendra autour de `rx-6800` dans la liste réduite
+reconstruite ce jour -- composition/ordre non garantis identiques au
+cycle précédent).
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification avec recherche web
+dédiée, compte tenu de la pénurie DRAM/NAND en cours. DDR5 (11€/Go,
+32Go≈352€) : presse tech (kami-labs, cowcotland, pasqualepillitteri)
+confirme un neuf actuel ~360-577€ selon la source/les specs (grande
+dispersion documentée) ; LeBonCoin occasion directe 150-440€ selon le
+kit (plusieurs annonces "état neuf" en haut de fourchette, moins
+représentatives) — 352€ se situe au milieu de cette fourchette et reste
+cohérent avec un ratio occasion/neuf ~70% par rapport aux relevés neuf
+les plus bas. Inchangé. DDR4 (5,5€/Go, 16Go≈88€) : LeBonCoin 95€ (2x8
+CL16 desktop), Rakuten occasion 60-100€ selon le format — cohérent,
+inchangé. NVMe (0,115€/Go, 1To≈115€) : neuf actuel Corsair MP600 Core XT
+189,99€ (prix promo Black Friday, Clubic/Amazon) ; neuf×0,7 implique
+~133€, notre tarif occasion (115€) reste prudemment sous ce repère,
+cohérent avec le dernier calibrage du 11-30. Inchangé. SSD SATA et HDD :
+pas de nouvelle donnée ce jour, laissés inchangés (dernières
+vérifications 11-05/11-03 toujours dans la fenêtre raisonnable).
+
+**Build/tests :** `npm install`, puis `npm run build` et `npm test`
+exécutés avec succès (188 tests passés) après application de la
+correction `rtx-2080-super` ci-dessus.
