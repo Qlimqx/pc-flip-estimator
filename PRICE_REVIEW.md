@@ -4316,3 +4316,135 @@ correction `rtx-2080-super` ci-dessus.
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-09
+
+**Priorité 1** : 45 entrées listées ci-dessus sous "Rejetés" (bien au-delà
+du budget quotidien habituel de ~20-25 entrées) -- Priorité 2 (rotation
+matériel récent) non traitée aujourd'hui par manque de budget, curseur
+(`verification-cursor.json`) inchangé. Parmi ces 45, 32 avaient déjà un
+commentaire de vérification individuelle récent et documenté (recherche
+réelle LeBonCoin/eBay multi-sources, ces derniers jours/semaines) dans
+`cpus.ts`/`gpus.ts` -- confirmées par continuité sans nouvelle recherche
+ce jour. 13 entrées n'avaient jamais été vérifiées individuellement
+(valeurs du lot initial du 08-24/08-25, ou corrigées sans sourcing
+documenté) : recherche complète effectuée ce jour pour ces 13 (2 forks
+de recherche web en parallèle, un pour les CPU, un pour les GPU, avec
+vérification spécifique d'une éventuelle hausse de marché liée à la
+pénurie GDDR/mémoire documentée ailleurs dans ce dépôt pour les GPU
+récents).
+
+**Correction (1)** : `i3-10100f` (CPU) : 32/42/52€ → 36/50/62€ (voir
+commentaire dans `src/data/cpus.ts`). Jamais réévalué individuellement
+depuis le 08-24. Sources : cluster eBay.de/eBay.com convergent CPU seul
+(ventes conclues ~34-35€ et ~59€, une annonce conclue ~67€) + Rakuten
+occasion "dès 40€" ; sanity check neuf résiduel ~79-89€
+(comparateur-gamer.fr) × 0.7 ≈ 55-62€, cohérent avec le haut de ce
+cluster.
+
+**Entrées vérifiées ce jour par recherche complète, confirmées
+correctes, aucun changement (12)** :
+
+- `ryzen-9-5950x` : LeBonCoin CPU seul 300€ (+7% vs moyen 280€, dans la
+  tolérance) ; neuf résiduel ~320-345€ (comparateur-gamer.fr) × 0.7 ≈
+  231€, cohérent. Inchangé (250/280/315€).
+- `i5-3570k` : cluster eBay.de/eBay.com convergent ~17-25€ (CPU seul, hors
+  variante non-K) ; pas de prix neuf fiable (discontinué). Inchangé
+  (20/30/45€).
+- `ryzen-5-2600x` : LeBonCoin "Processeur AMD Ryzen 5 2600X - Socket AM4
+  (Parfait état)" 40€ + eBay.fr ~43,27€, cohérent avec la base
+  (42/52/63€). Inchangé. Override eBay actif affiché (72,46€) signalé
+  comme probablement surestimé vs ces relevés directs -- hors périmètre
+  (fichier JSON).
+- `ryzen-5-3600` : LeBonCoin CPU seul 60€ et 100€, Cowcotland (forum) 50€
+  port inclus, cluster eBay.de 28-80€ -- médiane ~60-65€, cohérent avec
+  la base (40/58/75€, moyen 58€). Inchangé. Override actif affiché
+  (85,71€) signalé comme probablement surestimé -- hors périmètre.
+- `i7-3770k` : cluster international eBay.de/eBay.es ~47-63€, cohérent
+  avec la base (35/48/60€). Inchangé. Override actif affiché (67,83€)
+  dans la variance internationale normale, pas de signal d'erreur fort.
+- `gtx-1660-ti` : vente eBay/LeBonCoin MSI GTX 1660 Ti 110€, quasi
+  identique au moyen actuel (108€). Inchangé (88/108/128€).
+- `rtx-3080-ti` : LeBonCoin cartes seules (Asus TUF 360€, EVGA FTW3 Ultra
+  545€, FE 550€, AORUS Master 650€) encadrant bien la fourchette actuelle
+  (415/480/545€) -- l'EVGA FTW3 correspond exactement au max actuel.
+  Inchangé.
+- `gtx-680` : annonce eBay réelle (modèle PC standard, hors variante
+  flashée Mac) 29,90€, cohérente avec le bas de fourchette actuel.
+  Inchangé (22/36/50€). Le +245% eBay rejeté reste un outlier non
+  corroboré (probable bundle/variante mal filtrée).
+- `rtx-3070` : LeBonCoin cartes seules (MSI Gaming X Trio 260€, FE "état
+  neuf" 280€) quasi identiques au moyen/max actuels (230/260/292€).
+  Inchangé. Override eBay actif affiché (409,6€, 23-24 échantillons) NON
+  corroboré par ces relevés directs -- probable biais structurel du
+  pipeline (vendeurs pro/port/international), signalé mais hors périmètre
+  (fichier JSON interdit).
+- `gtx-1660` : aucune donnée occasion FR fiable et comparable (carte
+  seule, pas Super) trouvée ce jour pour trancher dans un sens ou
+  l'autre -- règle des 2 sources non remplie pour un changement > 30%.
+  Inchangé par prudence (70/88/105€).
+- `rtx-2080` : aucune donnée carte-seule FR exploitable trouvée ce jour
+  (annonces FR = PC complets uniquement) ; donnée allemande (969€, datée
+  juillet, marché DE) écartée comme non pertinente. Inchangé par prudence
+  (150/185/220€).
+- `rtx-3060-ti` : LeBonCoin cartes seules (Gaming Z Trio 240€, ASUS TUF
+  GDDR6X 340€, "X Trio NO LHR" 370€, médiane ~310-320€) recoupent très
+  bien les 2 sources déjà documentées le 11-11 et le max actuel (320€).
+  Inchangé (220/270/320€). Override eBay actif affiché (424,9€, 23
+  échantillons) toujours non corroboré par une vente FR réelle -- pas de
+  preuve d'une vraie hausse de marché en 1 mois, probable biais
+  structurel du pipeline, signalé mais hors périmètre.
+
+**Point de vigilance (hors périmètre d'édition)** : pour 5 entrées à
+override eBay actif (`ryzen-5-2600x`, `ryzen-5-3600`, `rtx-3070`,
+`rtx-3060-ti`, et dans une moindre mesure `i7-3770k`), la recherche
+réelle du jour converge vers des prix sensiblement inférieurs à la
+valeur actuellement AFFICHÉE sur le site (celle de l'override
+`priceOverrides/{cpu,gpu}Overrides.json`, qui prime toujours sur
+`BASE_CPUS`/`BASE_GPUS` au rendu). Le contexte de pénurie GDDR/mémoire
+documenté ailleurs dans ce dépôt concerne surtout le neuf RTX 50/GDDR7,
+pas directement ces références (GDDR6/GDDR6X, plateformes plus
+anciennes) -- aucune preuve trouvée d'une vraie hausse de marché occasion
+de cette ampleur pour elles. BASE_CPUS/BASE_GPUS reste donc corrigée
+correctement (ou laissée inchangée) comme référence fiable, mais les prix
+réellement affichés aux utilisateurs pour `rtx-3070`/`rtx-3060-ti`
+notamment restent potentiellement surévalués de ~40-60% via l'override
+actif -- correction impossible depuis cet agent (fichiers JSON
+interdits), à signaler pour une intervention manuelle ou une revue du
+filtrage de titres du pipeline eBay.
+
+**Entrées confirmées par continuité (sourcing récent déjà suffisant,
+aucun nouveau signal de dérive, pas de redite complète ce jour) (32)** :
+`ryzen-5-1600`, `ryzen-7-7800x3d`, `i7-10700kf`, `ryzen-7-3800x`,
+`ryzen-7-2700x`, `rx-6600-xt`, `gtx-780`, `rtx-4090`, `rtx-5080`,
+`rtx-3060`, `rtx-3070-ti`, `rx-9070-xt`, `rtx-3050`, `rtx-3090`,
+`rtx-2070-super`, `rtx-2080-ti`, `gtx-1650`, `gtx-1070`, `gtx-1070-ti`,
+`gtx-1080`, `gtx-1080-ti`, `rx-590`, `rx-570`, `gtx-980`, `rx-560`,
+`gtx-960`, `gtx-750-ti`, `gtx-760`, `gtx-660`, `gtx-670`, `r9-270x`,
+`gtx-560-ti`.
+
+**Priorité 2 (rotation matériel récent)** : non traitée aujourd'hui,
+budget entièrement consommé par la Priorité 1 (45 entrées, largement
+au-delà des ~20-25/jour habituels). Curseur (`verification-cursor.json`)
+laissé inchangé (`lastIndex: 83`) pour reprendre normalement au prochain
+cycle où le volume de Priorité 1 le permettra.
+
+**RAM/stockage (ram.ts, storage.ts)** : vérification légère avec
+recherche web. DDR4 (5,5€/Go, 16Go≈88€) : Rakuten occasion Samsung 16Go
+"dès 59,99€", Crucial SO-DIMM "dès 99,99€", kit Corsair occasion "dès
+97,80€" -- fourchette ~60-100€ cohérente avec le tarif actuel, et avec
+l'article Cowcotland (nov. 2026) évoquant un 2x16Go sous 200€ comme
+signe de stabilisation. Inchangé. NVMe/SSD (0,115€/Go) : neuf actuel
+Corsair MP600 Core XT 1To 189,99€, Crucial E100 1To 199,95€ -- dans la
+continuité des repères déjà utilisés lors du calibrage du 11-30, pas de
+nouvelle hausse significative détectée. Inchangé. HDD : pas de nouvelle
+donnée ce jour, dernière vérification (11-03/11-05) toujours dans la
+fenêtre raisonnable, inchangé. L'override eBay du jour sur
+`ram:ddr4`/`ssd` (mesuré 4,12€/Go et 0,167€/Go) n'est pas corroboré par
+la recherche indépendante ci-dessus -- cohérent avec les biais déjà
+documentés dans les commentaires de ces fichiers (ces fichiers JSON
+n'étant de toute façon pas consommés par `ram.ts`/`storage.ts`).
+
+**Build/tests :** `npm install`, puis `npm run build` et `npm test`
+exécutés avec succès (188 tests passés) après application de la
+correction `i3-10100f` ci-dessus.

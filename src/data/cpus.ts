@@ -384,10 +384,17 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'Intel Core i3-10100F',
     marque: 'Intel',
     socket: 'LGA1200',
-    min: 32,
-    moyen: 42,
-    max: 52,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-09 (vérification quotidienne IA, priorité 1 --
+    // jamais réévalué individuellement depuis le 08-24). Cluster eBay.de/
+    // eBay.com convergent CPU seul (~34-35€ et ~59€ ventes conclues,
+    // ~67€ une annonce conclue plus haute) + Rakuten occasion "dès 40€" --
+    // médiane estimée ~45-55€, au-dessus de l'ancien moyen (42€). Sanity
+    // check : neuf résiduel ~79-89€ (comparateur-gamer.fr) × 0.7 ≈ 55-62€,
+    // cohérent avec le haut de ce cluster.
+    min: 36,
+    moyen: 50,
+    max: 62,
+    dateMaj: '2026-12-09',
     faciliteRevente: 0.5,
     decoteAnciennete: 0.9,
     tier: 1,
