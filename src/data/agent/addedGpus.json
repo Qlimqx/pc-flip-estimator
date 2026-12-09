@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "gtx-260",
+    "nom": "GTX 260",
+    "marque": "NVIDIA",
+    "min": 42.5,
+    "moyen": 50,
+    "max": 57.5,
+    "dateMaj": "2026-12-09",
+    "faciliteRevente": 0.25,
+    "decoteAnciennete": 0.72,
+    "tier": 1,
+    "vramGo": 8,
+    "agent": {
+      "ajouteLe": "2026-12-09",
+      "confiance": "moyenne",
+      "sources": [
+        "eBay Browse FR (annonces d'occasion, prix demandés)",
+        "en.wikipedia.org"
+      ],
+      "prixEstimeDepuisNeuf": false,
+      "prixSaisiParDemandeur": false,
+      "attributsEstimes": [
+        "tier",
+        "faciliteRevente",
+        "decoteAnciennete"
+      ],
+      "voisinReference": "gtx-950",
+      "echantillons": 9,
+      "prixNeufIndicatif": null,
+      "annoncesVues": 6,
+      "vendeursDistincts": 5
+    }
+  }
+]
