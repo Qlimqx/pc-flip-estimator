@@ -4451,3 +4451,20 @@ correction `i3-10100f` ci-dessus.
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-10
+
+Vérification de la section "Rejetés" ci-dessus (41 entrées, pipeline eBay) + 8 entrées de rotation Priorité 2 (curseur 83→92). Recherche web multi-sources (LeBonCoin, eBay.fr/de/com, LDLC/Materiel.net/comparateurs neuf) pour chaque entrée. **Conclusion : aucune correction appliquée aujourd'hui** — les 41 rejets eBay se confirment tous comme des faux positifs du pipeline mécanique (cohérent avec l'incident du 2026-09-27 : vieux matériel avec peu d'annonces, bundles ou variantes mal filtrées faussant la comparaison eBay). Pour chaque entrée, la valeur [min, moyen, max] actuelle reste dans la tolérance (~15-20%) des prix d'occasion trouvés, ou bien l'écart trouvé n'est pas corroboré par 2 sources indépendantes datées comme l'exige la méthodologie pour un changement >30%.
+
+**Confirmées correctes (aucun changement), Priorité 1 — Rejetés 2026-12-10 :**
+ryzen-7-7800x3d, rtx-5080, rtx-3060, rtx-3060-ti, rtx-3070, ryzen-5-3600, rtx-3070-ti, rx-9070-xt, rtx-3080-ti, ryzen-7-3800x, ryzen-9-5950x, rtx-3050, rx-6600 (confirmé par continuité, revérifié le 2026-12-08), rtx-3090, rtx-2070-super, rtx-2080, gtx-1660-ti (par continuité, 2026-12-09), ryzen-5-2600x (par continuité, 2026-12-09), ryzen-7-2700x (par continuité, 2026-12-08), i7-10700kf, rx-5700-xt, rtx-2080-ti, ryzen-5-1600, gtx-1650, gtx-1070, gtx-1070-ti, gtx-1080, gtx-1080-ti, rx-590, rx-570, gtx-980, rx-560, gtx-960, i7-3770k (par continuité, 2026-12-09), gtx-750-ti, i5-3570k (par continuité, 2026-12-09), gtx-760, gtx-660, gtx-670, gtx-680 (par continuité, 2026-12-09), r9-270x, gtx-560-ti.
+
+*Non vérifiable depuis cet agent :* **i7-6700** (override eBay conservé à 51.66€, mais cette fiche appartient à `addedCpus.json` / au catalogue géré par le pipeline agent quotidien, hors périmètre BASE_CPUS de cet agent).
+
+**Confirmées correctes (aucun changement), Priorité 2 — rotation curseur 83→92 :** rtx-3070-ti, rx-6800, rx-6800-xt, rx-6900-xt, rtx-3080-ti, rx-6950-xt, rtx-3090, rtx-3090-ti.
+
+**Points de vigilance signalés (pas assez de sources corroborantes pour agir aujourd'hui, à resurveiller) :** rtx-2080 (un repère occasion suggère un marché un peu au-dessus du moyen actuel, 153-389€ selon la source, trop épars), rtx-3060-ti (signal contradictoire entre annonces basses ~200€ et reconditionné ~320€), rx-6900-xt (une estimation faible échantillon suggère un moyen plus proche de ~420€ que les 550€ actuels, mais confiance insuffisante), gtx-660 (deux annonces non confirmées vendues suggèrent un marché possiblement plus haut, ~65-75€ vs moyen=25€ actuel), ryzen-5-3600 (légère pression haussière possible sur le marché LeBonCoin).
+
+**RAM/stockage (recherche web légère) :** DDR4 16Go occasion ~60-100€ (Rakuten, cohérent avec 88€ implicite actuel) ; DDR5 32Go occasion ~290-400€ (LeBonCoin, cohérent avec ~352-390€ implicite actuel, pénurie DRAM toujours active mi-Q4 2026 selon TrendForce/Barclays/Cowcotland) ; NVMe 1To occasion ~50-115€ (cohérent avec ~115€ implicite actuel). Tout dans la tolérance — **aucun changement**.
+
+Détail des sources par entrée : voir les rapports de recherche associés à cette vérification (LeBonCoin, eBay.fr/de/com, LDLC, Materiel.net, comparateur-gamer.fr, resaleprices.com, gpuprix.com, Cowcotland, Overclocking.com, TrendForce/Barclays via presse tech).
