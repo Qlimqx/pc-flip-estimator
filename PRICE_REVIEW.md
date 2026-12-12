@@ -4516,3 +4516,30 @@ Détail des sources par entrée : voir les rapports de recherche associés à ce
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-12
+
+Vérification de la section "Rejetés" ci-dessus (44 entrées, pipeline eBay) + 8 entrées de rotation Priorité 2 (curseur 100→109) + contrôle léger RAM/stockage. Recherche web réelle multi-sources (LeBonCoin, eBay.fr/de/com, Vinted, LDLC/Materiel.net/TopAchat/Amazon.fr, resaleprices.com/jawa.gg/gpudojo.com, racingtech.fr/zeus-pc.com/gpuprix.com, Cowcotland/overclocking.com/PCGamesHardware.de) via 4 lots de recherche parallèles. **Conclusion : 3 corrections appliquées** (GTX 1650 à la baisse, RTX 4080 Super et RX 7900 XTX à la hausse), le reste confirmé correct.
+
+**Corrigées :**
+- **gtx-1650** : 60/82/105€ → 50/68/90€ (Vinted : Palit StormX 4Go 65-69€ ; eBay.de : modèle reconditionné 60€, Twin X2 OC vendue 79€ — médiane réelle sous l'ancien moyen en isolant le modèle exact hors Super/TUF premium).
+- **rtx-4080-super** (priorité 2, jamais vérifiée individuellement depuis le 10-07) : 820/900/1000€ → 870/1150/1400€ (racingtech.fr : médiane LeBonCoin 1200€ au 08-12-2026 ; zeus-pc.com : occasion ~975€ sept-oct puis neuf grimpé à ~2033€ le 10-11 — hausse confirmée par la pénurie GDDR/DRAM, contexte Cowcotland nov-déc 2026).
+- **rx-7900-xtx** (priorité 2, jamais vérifiée individuellement depuis le 10-15) : 700/780/860€ → 820/970/1150€ (racingtech.fr : médiane LeBonCoin 1000€ au 01-12-2026 ; cowcotland.com : neuf passé de 1199,90€ à 1409,90€ en une semaine, +17,5%, sept. 2026 — ce modèle est anormalement touché par la pénurie contrairement aux RX 7900 GRE/XT restées stables).
+
+**Confirmées correctes (aucun changement), Priorité 1 — Rejetés 2026-12-12 (43 entrées sur 44 ; i7-6700 hors périmètre BASE_CPUS, voir note du 12-10/12-11) :**
+gtx-780, rtx-5080 (neuf LDLC/Cowcotland envolé mi-nov. à 1750-2150€, ratio×0,7 ≈1225-1505€ cohérent avec la base vérifiée le 12-05 — pas de correction), rtx-3060 (reflux confirmé après le pic d'août-septembre lié à la relance de production Nvidia), rtx-3060-ti, rtx-3070 (jamais vérifié individuellement, confirmé par LeBonCoin 260-280€), rtx-3070-ti, rx-9070-xt, rtx-3080-ti, rtx-3050, rx-6600 (jamais vérifié individuellement, confirmé 180-210€ LeBonCoin), rx-6600-xt, rtx-3090 (prime IA/LLM confirmée en hausse, base du 12-02 déjà cohérente avec les asks US jusqu'à ~1850€ — à resurveiller, forte volatilité), rtx-2070-super, gtx-1660-ti (jamais vérifié individuellement, une vente LeBonCoin conclue à 110€ quasi exacte), rtx-2080 (données bruitées, à revérifier plus finement au prochain cycle sans correction aujourd'hui), gtx-1660 (jamais vérifié individuellement, confirmé 85-150€ hors variante Super/bundle), rx-5700-xt, rtx-2080-ti (cartes premium Strix/AMP Extreme expliquent le signal pipeline), gtx-1070, gtx-1070-ti, gtx-1080, gtx-1080-ti, rx-580, rx-590, rx-570, gtx-980, rx-560, gtx-960, gtx-750-ti, gtx-760, i5-3570k, gtx-660, gtx-680, gtx-670, r9-270x, gtx-560-ti, ryzen-7-7800x3d (bien vérifié qu'il s'agit du 7800X3D et non du 9800X3D piégé en 08-2026 — Cowcotland 269-301€ neuf, occasion ~240-265€ cohérent), ryzen-5-3600, ryzen-7-3800x, ryzen-5-2600x (jamais vérifié individuellement), ryzen-7-2700x, i7-10700kf, ryzen-5-1600 (jamais vérifié individuellement), i7-3770k.
+
+*Non vérifiable depuis cet agent :* **i7-6700** (override eBay conservé, cette fiche appartient à `addedCpus.json`, hors périmètre BASE_CPUS de cet agent — déjà noté les 2026-12-10/11).
+
+**Confirmées correctes (aucun changement), Priorité 2 — rotation curseur 100→109 :** rx-7900-gre, rtx-4070-ti, rtx-4070-ti-super, rx-7900-xt (jamais vérifiée individuellement, confirmée par racingtech.fr médiane 575€), rtx-4080, rtx-4090 (sources très dispersées 1725-3000€+, la majorité indépendante converge autour de 2100-2900€, cohérent avec la base — l'outlier bas racingtech écarté faute de corroboration).
+
+**Points de vigilance signalés (à resurveiller, pas de changement aujourd'hui) :**
+- **rtx-3090** : asks US en forte hausse (jusqu'à ~1850€ mi-novembre) liée à la demande IA/LLM locale ; base déjà large (900/1150/1700€) et cohérente, mais volatilité élevée — à revérifier dans 2-3 semaines.
+- **rtx-2080** et **gtx-1660-ti** : données disponibles ténues/bruitées (une seule source fiable chacune) ; pas assez pour trancher aujourd'hui mais à revérifier avec une recherche LeBonCoin/eBay.fr plus ciblée.
+- **rtx-4070-ti-super** : médiane occasion (750-800€) légèrement sous la moyenne base (870€, -8% à -14%), signal de ramollissement pas encore net.
+- **rx-7900-gre** : tendance +22%/30j signalée par racingtech.fr en octobre, pas encore confirmée par une donnée plus récente.
+- **rtx-4090** : l'outlier bas racingtech.fr (1725€ médiane) contredit nettement les 3 autres sources (DE ~2104€, vente réelle 2329€, FR 2300-3000€) — si un second signal bas apparaît au prochain cycle, creuser avant de trancher.
+
+**RAM/stockage (recherche web légère) :** DDR4 16Go occasion LeBonCoin ~60-100€ (médiane ~80-90€), cohérent avec la base actuelle (5,5€/Go → ~88€ pour 16Go) — inchangé. DDR5 32Go neuf toujours en forte hausse (sources dispersées 400-577€ selon Grosbill/Amazon/jechange, TrendForce annonce encore +13-18% au T4 2026), occasion Flipdeal ~380€ (oct. 2026) cohérente avec l'implicite actuel (11€/Go → 352€ pour 32Go, écart ~8%, dans la tolérance) — inchangé mais proche de la borne haute, à resurveiller vu les hausses T4 2026 annoncées. NVMe/SSD : pas de donnée occasion FR datée trouvée, mais la hausse du neuf documentée (ex. Kingston NV3 1To 80€→160€) reste cohérente avec le tarif occasion actuel (0,115€/Go) via le ratio habituel — inchangé.
+
+Détail des sources par entrée : voir les rapports de recherche associés à cette vérification (4 lots parallèles couvrant GPU haut de gamme/récents, GPU milieu de gamme, GPU anciens + CPU, et rotation Priorité 2 RDNA3/Ada).

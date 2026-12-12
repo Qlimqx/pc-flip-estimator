@@ -709,10 +709,16 @@ const BASE_GPUS: GpuPricing[] = [
     // fourchette "fair" $73-87 sur 174 annonces), jawa.gg (moyenne $73) et
     // bestvaluegpu.com (~$60 sur eBay US) -- converti (~x0,92) et ajusté pour
     // le marché FR, la moyenne réelle se situe ~78-85€, pas 115€.
-    min: 60,
-    moyen: 82,
-    max: 105,
-    dateMaj: '2026-12-04',
+    //
+    // Corrigé le 2026-12-12 (vérification quotidienne IA) : 2 sources
+    // indépendantes isolant le modèle exact (hors Super, hors ASUS TUF premium
+    // à 135€) convergent sous l'ancien moyen -- Vinted (Palit StormX 4Go,
+    // 65-69€) et eBay.de (modèle reconditionné 60€, Twin X2 OC vendue 79€) --
+    // médiane réelle ~65-79€, pas 82€.
+    min: 50,
+    moyen: 68,
+    max: 90,
+    dateMaj: '2026-12-12',
     faciliteRevente: 0.5,
     decoteAnciennete: 0.85,
     tier: 1,
@@ -1611,10 +1617,18 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 4080 Super',
     marque: 'NVIDIA',
     vramGo: 16,
-    min: 820,
-    moyen: 900,
-    max: 1000,
-    dateMaj: '2026-10-07',
+    // Corrigé le 2026-12-12 (vérification quotidienne IA, priorité 2 --
+    // jamais vérifiée individuellement depuis le 10-07). 2 sources
+    // indépendantes confirment une hausse nette liée à la pénurie GDDR/DRAM :
+    // racingtech.fr (médiane LeBonCoin 1200€, 08-12-2026, seuil "bonne
+    // affaire" 860€) et zeus-pc.com (occasion ~975€ courant sept-oct, neuf
+    // grimpé à ~2033€ le 10-11, confirmant la trajectoire haussière) --
+    // cohérent avec le contexte marché général (hausses tarifaires AMD/NVIDIA
+    // non freinées par le Black Friday, cowcotland nov-déc 2026).
+    min: 870,
+    moyen: 1150,
+    max: 1400,
+    dateMaj: '2026-12-12',
     faciliteRevente: 0.75,
     decoteAnciennete: 1.03,
     tier: 5,
@@ -1624,10 +1638,18 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RX 7900 XTX',
     marque: 'AMD',
     vramGo: 24,
-    min: 700,
-    moyen: 780,
-    max: 860,
-    dateMaj: '2026-10-15',
+    // Corrigé le 2026-12-12 (vérification quotidienne IA, priorité 2 --
+    // jamais vérifiée individuellement depuis le 10-15). 2 sources
+    // indépendantes confirment que ce modèle est anormalement touché par la
+    // pénurie GDDR/DRAM (contrairement aux RX 7900 GRE/XT, restées stables) :
+    // racingtech.fr (médiane LeBonCoin 1000€, 01-12-2026, seuil "bonne
+    // affaire" 820€, mais -18,3%/7j -- début de correction) et cowcotland.com
+    // (neuf passé de 1199,90€ à 1409,90€ en une semaine, +17,5%, sept. 2026) --
+    // sanity-check neuf×0,7 (~987€) cohérent avec la médiane occasion.
+    min: 820,
+    moyen: 970,
+    max: 1150,
+    dateMaj: '2026-12-12',
     faciliteRevente: 0.62,
     decoteAnciennete: 1.0,
     tier: 5,

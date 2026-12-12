@@ -1,8 +1,8 @@
 {
-  "lastIndex": 100,
-  "lastRunDate": "2026-12-11",
+  "lastIndex": 109,
+  "lastRunDate": "2026-12-12",
   "lastProcessed": [
-    "rx-7600", "rx-7600-xt", "rtx-4060", "rtx-4060-ti",
-    "rx-7700-xt", "rx-7800-xt", "rtx-4070", "rtx-4070-super"
+    "rx-7900-gre", "rtx-4070-ti", "rtx-4070-ti-super", "rx-7900-xt",
+    "rtx-4080", "rtx-4080-super", "rx-7900-xtx", "rtx-4090"
   ]
 }
