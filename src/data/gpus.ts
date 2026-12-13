@@ -1765,10 +1765,20 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 5070 Ti',
     marque: 'NVIDIA',
     vramGo: 16,
-    min: 870,
-    moyen: 950,
-    max: 1050,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-13 (vérification quotidienne IA) : base jamais
+    // réévaluée individuellement depuis sa création (08-24), désormais
+    // nettement stale. Relevés neuf FR très récents et datés (01-08/12/2026) :
+    // LaBonneConfig (comparateur, relevé 07/12) médiane ~1799,95€, moins cher
+    // 1459,99€ (Joybuy/PNY) ; Fnac 1469,99€ (relevé 01/12) ; Ouest-France
+    // (08/12) MSI à 1690,94€. Confirme la poursuite de la hausse au-delà du
+    // pic Black Friday déjà élevé (Cowcotland : 1349,90€ fin nov.), cohérent
+    // avec la pénurie GDDR7/DRAM déjà documentée sur les RTX 5080/5090/5060 Ti
+    // (même génération). Sanity check neuf×0,7 sur ces relevés ≈ 1022-1260€,
+    // nettement au-dessus de l'ancien plafond (1050€).
+    min: 1000,
+    moyen: 1150,
+    max: 1350,
+    dateMaj: '2026-12-13',
     faciliteRevente: 0.9,
     decoteAnciennete: 1.07,
     tier: 5,
