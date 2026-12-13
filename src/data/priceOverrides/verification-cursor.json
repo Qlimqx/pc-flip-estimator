@@ -1,8 +1,8 @@
 {
-  "lastIndex": 109,
-  "lastRunDate": "2026-12-12",
+  "lastIndex": 3,
+  "lastRunDate": "2026-12-13",
   "lastProcessed": [
-    "rx-7900-gre", "rtx-4070-ti", "rtx-4070-ti-super", "rx-7900-xt",
-    "rtx-4080", "rtx-4080-super", "rx-7900-xtx", "rtx-4090"
+    "rx-9070", "rtx-5060", "rtx-5060-ti", "rtx-5070",
+    "rtx-5070-ti", "rtx-5090", "i3-10100f", "ryzen-3-3200g", "ryzen-3-3100"
   ]
 }
