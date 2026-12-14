@@ -4594,3 +4594,67 @@ La conclusion "confirmée, inchangé" pour **rtx-5070-ti** dans la section "Vér
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-14
+
+**Priorité 1 — les 40 "Rejetés" ci-dessus** : recherche web réelle (LeBonCoin
+en priorité, complétée par eBay.fr/de, Amazon.fr occasion, Vinted,
+Cybertek seconde vie, gpuprix.com, comparateur-gamer.fr, Dealabs) pour
+chacune, en 4 lots parallèles. **39/40 confirmées correctes, aucun
+changement** (tolérance ~15% respectée, ou écart eBay clairement
+identifié comme un faux positif : bundle PC complet/carte mère+CPU,
+mauvaise variante (Ti/Super/XT/K/KF confondus), carte modded
+Mac Pro/collector, stock neuf résiduel vendu à prix de pénurie, ou
+simplement échantillon eBay trop petit/pollué) : `ryzen-7-7700`,
+`rtx-5080`, `rtx-3060`, `rtx-3060-ti`, `rtx-3070`, `ryzen-5-3600`,
+`rtx-3070-ti`, `rx-9070-xt`, `ryzen-5-3600x`, `rtx-3080-ti`,
+`ryzen-7-3800x`, `rtx-3050`, `rx-6600`, `rtx-3090`, `rtx-2070-super`,
+`gtx-1660-ti`, `ryzen-5-2600`, `ryzen-5-2600x`, `ryzen-7-2700x`,
+`i7-10700kf`, `rx-5700-xt`, `rtx-2080-ti`, `ryzen-5-1600`, `gtx-1650`,
+`gtx-1070`, `gtx-1070-ti`, `gtx-1080`, `gtx-1080-ti`, `rx-590`, `rx-570`,
+`gtx-960`, `gtx-980`, `gtx-750-ti`, `i5-3570k`, `gtx-760`, `gtx-660`,
+`gtx-670`, `gtx-680`, `r9-270x`, `gtx-560-ti`. Point de vigilance commun
+à plusieurs cartes Ampere/RDNA3+ (`rtx-3070`, `rtx-3070-ti`,
+`rtx-3080-ti`, `rx-6600`) : le prix **neuf** de stock résiduel grimpe
+fort (pénurie mémoire GDDR, cartes en fin de vie), mais ce signal ne se
+répercute pas encore sur le marché d'occasion peer-to-peer réel
+(LeBonCoin) — à resurveiller si la tendance neuve persiste. La 40e
+entrée, **Intel Core i7-6700** (non-K), est **hors périmètre de cette
+routine** : ce n'est pas une entrée de `BASE_CPUS` mais un composant
+ajouté automatiquement par l'agent quotidien
+(`src/data/agent/addedCpus.json`), donc non traitée ici (du ressort de
+cet autre automatisme).
+
+**Priorité 2 — rotation sur le matériel récent** : curseur avancé de
+l'index 3 à l'index 15 dans la liste réduite [117] (RTX/RX 5000+ +
+CPU Intel 10e gén.+/AMD Ryzen 3000+, ordre de catalogue). 8 nouvelles
+entrées vérifiées par recherche web (les 4 autres entrées de cette
+tranche — `ryzen-5-3600x`, `i7-10700kf`, `ryzen-5-3600`, `ryzen-7-3800x`
+— avaient déjà été revérifiées ci-dessus en Priorité 1, donc non
+répétées) : `ryzen-3-3300x`, `i5-10400f`, `i5-11400f`, `i5-10600k`,
+`ryzen-5-4600g`, `i7-10700k`, `i9-10900k`, `ryzen-7-3700x` — **toutes
+confirmées correctes, aucun changement**. Point de vigilance :
+`i9-10900k` a deux repères eBay.de/eBay.fr à 275-285€, ~20-25%
+au-dessus du max actuel (260€) mais sous le seuil des 30% requis pour
+une correction — à revérifier en priorité au prochain passage sur ce
+cycle.
+
+**RAM et stockage** : vérification légère de `src/data/ram.ts` et
+`src/data/storage.ts` contre le marché FR début décembre 2026
+(Rakuten, comparateur-gamer.fr, Grosbill, Clubic, Kami-labs, Amazon.fr,
+Back Market). Les 6 tarifs (ddr3 1.3€/Go, ddr4 5.5€/Go, ddr5 11€/Go,
+hdd 0.035€/Go, ssd-sata 0.115€/Go, nvme 0.115€/Go) restent **cohérents**
+avec le marché observé, **aucun changement**. Deux points de vigilance
+pour la pénurie mémoire en cours : le tarif **ddr5** (marge réduite à
+±0-15% par rapport à l'occasion implicite via ratio 0,7 sur les kits
+32 Go neufs désormais à 400-500€, contre ~119€ mi-2025) et le tarif
+**nvme** (marge de sécurité par rapport au neuf nettement resserrée,
+plancher neuf 1 To désormais ~130€ contre ~85-110€ fin octobre) — tous
+deux à resurveiller en priorité lors d'une prochaine passe si la
+tendance haussière NAND/DRAM se poursuit.
+
+**Bilan du jour** : aucune correction nécessaire — toutes les valeurs
+vérifiées (39 entrées Priorité 1 + 8 entrées Priorité 2 + RAM/stockage)
+se confirment cohérentes avec une recherche web réelle multi-sources.
+Curseur de rotation Priorité 2 avancé à l'index 15 dans
+`verification-cursor.json`.
