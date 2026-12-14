@@ -1,26 +1,26 @@
-# Rapport de l'agent quotidien — 2026-12-14
+# Rapport de l'agent quotidien — 2026-12-15
 
 **Statut : Terminé avec avertissements**
 
-- Déclencheur : push ([exécution](https://github.com/Qlimqx/pc-flip-estimator/actions/runs/49224137644))
-- Début : 2026-12-14 07:04 (Paris) · Fin : 2026-12-14 07:06 (Paris) · Durée : 103 s
-- Échéance de travail : 2026-12-14 07:44 (Paris) · Terminé avant 10 h (Paris) : oui
+- Déclencheur : schedule ([exécution](https://github.com/Qlimqx/pc-flip-estimator/actions/runs/49420371541))
+- Début : 2026-12-15 00:32 (Paris) · Fin : 2026-12-15 00:34 (Paris) · Durée : 112 s
+- Échéance de travail : 2026-12-15 01:12 (Paris) · Terminé avant 10 h (Paris) : oui
 
 ## Bilan
 
 | Indicateur | Valeur |
 |---|---|
 | Composants du catalogue analysés | 216 |
-| Prix vérifiés (données reçues) | 91 |
-| Prix mis à jour | 49 (dont 34 à relire) |
-| En attente de confirmation (saut > 15 %) | 1 |
-| Données insuffisantes (valeur conservée) | 125 |
-| Rejetés (écart aberrant, valeur conservée) | 42 |
+| Prix vérifiés (données reçues) | 96 |
+| Prix mis à jour | 51 (dont 33 à relire) |
+| En attente de confirmation (saut > 15 %) | 0 |
+| Données insuffisantes (valeur conservée) | 120 |
+| Rejetés (écart aberrant, valeur conservée) | 46 |
 | Source indisponible | 0 |
 | Non traités | 0 |
 | Composants ajoutés | 0 |
 | Composants manquants détectés mais non ajoutés | 12 |
-| Prix absents ou obsolètes (> 45 jours) | 99 |
+| Prix absents ou obsolètes (> 45 jours) | 101 |
 | Anomalies de cohérence | 0 |
 
 ## Sources
@@ -30,44 +30,47 @@
 
 ## Avertissements
 
-- 42 prix rejeté(s) comme aberrants (valeur conservée)
+- 46 prix rejeté(s) comme aberrants (valeur conservée)
 
 ## RAM et stockage (€/Go)
 
 - **ram:ddr3** : rejete (mesuré 2.8306 €/Go, 22 annonces) — écart de 118 % à la référence (1.3 € -> 2.8306 €), au-delà de 60 %
-- **ram:ddr4** : mis-a-jour (mesuré 4.2047 €/Go, 12 annonces) — appliqué
+- **ram:ddr4** : mis-a-jour (mesuré 4.8125 €/Go, 16 annonces) — appliqué
 - **ram:ddr5** : donnees-insuffisantes — moins de 4 annonces valides après filtrage : valeur conservée
-- **stockage:hdd** : mis-a-jour (mesuré 0.0396 €/Go, 29 annonces) — appliqué
+- **stockage:hdd** : mis-a-jour (mesuré 0.0367 €/Go, 30 annonces) — appliqué
 - **stockage:ssd** : mis-a-jour-a-verifier (mesuré 0.1616 €/Go, 52 annonces) — appliqué mais écart de 41 % à la référence : relecture humaine conseillée
-- **stockage:nvme** : mis-a-jour-a-verifier (mesuré 0.1493 €/Go, 40 annonces) — appliqué mais écart de 30 % à la référence : relecture humaine conseillée
+- **stockage:nvme** : mis-a-jour-a-verifier (mesuré 0.1486 €/Go, 42 annonces) — appliqué mais écart de 29 % à la référence : relecture humaine conseillée
 
 ## À vérifier manuellement
 
-- **AMD Ryzen 7 7700** [prix-rejete] : écart de 96 % à la référence (180 € -> 352.01 €), au-delà de 60 %
-- **RTX 5060 Ti** [ecart-notable] : appliqué mais écart de 32 % à la référence : relecture humaine conseillée
+- **RX 7800 XT** [prix-rejete] : écart de 143 % à la référence (410 € -> 995.84 €), au-delà de 60 %
+- **Intel Core i7-8700** [prix-rejete] : écart de 126 % à la référence (68 € -> 153.85 €), au-delà de 60 %
+- **RTX 4070** [prix-rejete] : écart de 112 % à la référence (430 € -> 912.55 €), au-delà de 60 %
+- **RTX 4060 Ti** [prix-rejete] : écart de 126 % à la référence (340 € -> 767.04 €), au-delà de 60 %
+- **RX 5600 XT** [ecart-notable] : appliqué mais écart de 26 % à la référence : relecture humaine conseillée
+- **AMD Ryzen 7 7800X3D** [prix-rejete] : écart de 156 % à la référence (250 € -> 639.07 €), au-delà de 60 %
+- **RTX 5060 Ti** [ecart-notable] : appliqué mais écart de 29 % à la référence : relecture humaine conseillée
+- **RTX 5080** [prix-rejete] : écart de 153 % à la référence (1250 € -> 3163.37 €), au-delà de 60 %
 - **RTX 5090** [ecart-notable] : appliqué mais écart de 57 % à la référence : relecture humaine conseillée
-- **RTX 5080** [prix-rejete] : écart de 154 % à la référence (1250 € -> 3173.43 €), au-delà de 60 %
 - **RTX 3060** [prix-rejete] : écart de 193 % à la référence (260 € -> 761.7 €), au-delà de 60 %
 - **RTX 3060 Ti** [prix-rejete] : écart de 69 % à la référence (270 € -> 455.5 €), au-delà de 60 %
-- **RTX 3070** [prix-rejete] : écart de 73 % à la référence (260 € -> 450.4 €), au-delà de 60 %
+- **RTX 3070** [prix-rejete] : écart de 81 % à la référence (260 € -> 469.62 €), au-delà de 60 %
 - **AMD Ryzen 5 3600** [prix-rejete] : écart de 109 % à la référence (58 € -> 121.07 €), au-delà de 60 %
 - **RTX 3070 Ti** [prix-rejete] : écart de 122 % à la référence (320 € -> 711.21 €), au-delà de 60 %
-- **RTX 3080** [ecart-notable] : appliqué mais écart de 44 % à la référence : relecture humaine conseillée
-- **RX 9070 XT** [prix-rejete] : écart de 185 % à la référence (660 € -> 1882 €), au-delà de 60 %
+- **RTX 3080** [ecart-notable] : appliqué mais écart de 48 % à la référence : relecture humaine conseillée
 - **AMD Ryzen 5 3600X** [prix-rejete] : écart de 107 % à la référence (60 € -> 124.46 €), au-delà de 60 %
-- **AMD Ryzen 7 3700X** [ecart-notable] : appliqué mais écart de 28 % à la référence : relecture humaine conseillée
-- **RTX 3080 Ti** [prix-rejete] : écart de 88 % à la référence (480 € -> 900 €), au-delà de 60 %
+- **RX 9070 XT** [prix-rejete] : écart de 185 % à la référence (660 € -> 1882 €), au-delà de 60 %
 - **AMD Ryzen 7 3800X** [prix-rejete] : écart de 124 % à la référence (85 € -> 189.98 €), au-delà de 60 %
-- **AMD Ryzen 9 7950X** [ecart-notable] : appliqué mais écart de 57 % à la référence : relecture humaine conseillée
+- **RTX 3080 Ti** [prix-rejete] : écart de 86 % à la référence (480 € -> 894.1 €), au-delà de 60 %
 - **RTX 3050** [prix-rejete] : écart de 119 % à la référence (175 € -> 382.38 €), au-delà de 60 %
 - **RX 6600** [prix-rejete] : écart de 63 % à la référence (185 € -> 302.3 €), au-delà de 60 %
 - **RTX 2060** [ecart-notable] : appliqué mais écart de 55 % à la référence : relecture humaine conseillée
-- **RTX 3090** [prix-rejete] : écart de 325 % à la référence (1150 € -> 4892.86 €), au-delà de 60 %
 - **RX 6650 XT** [ecart-notable] : appliqué mais écart de 47 % à la référence : relecture humaine conseillée
+- **RTX 3090** [prix-rejete] : écart de 329 % à la référence (1150 € -> 4934.4 €), au-delà de 60 %
 - **RTX 2070 Super** [prix-rejete] : écart de 71 % à la référence (200 € -> 341.55 €), au-delà de 60 %
-- **GTX 1660 Ti** [prix-rejete] : écart de 241 % à la référence (108 € -> 368.81 €), au-delà de 60 %
 - **GTX 1660 Super** [ecart-notable] : appliqué mais écart de 49 % à la référence : relecture humaine conseillée
 - **RTX 2080** [ecart-notable] : appliqué mais écart de 57 % à la référence : relecture humaine conseillée
+- **GTX 1660 Ti** [prix-rejete] : écart de 241 % à la référence (108 € -> 368.81 €), au-delà de 60 %
 - **AMD Ryzen 5 2600** [prix-rejete] : écart de 113 % à la référence (46 € -> 98.02 €), au-delà de 60 %
 - **AMD Ryzen 5 2600X** [prix-rejete] : écart de 73 % à la référence (52 € -> 90 €), au-delà de 60 %
 - **AMD Ryzen 3 3200G** [ecart-notable] : appliqué mais écart de 27 % à la référence : relecture humaine conseillée
@@ -75,41 +78,41 @@
 - **Intel Core i5-9400F** [ecart-notable] : appliqué mais écart de 53 % à la référence : relecture humaine conseillée
 - **Intel Core i5-10600K** [ecart-notable] : appliqué mais écart de 32 % à la référence : relecture humaine conseillée
 - **Intel Core i7-10700KF** [prix-rejete] : écart de 79 % à la référence (135 € -> 241.15 €), au-delà de 60 %
-- **GTX 1660** [ecart-notable] : appliqué mais écart de 46 % à la référence : relecture humaine conseillée
+- **GTX 1660** [ecart-notable] : appliqué mais écart de 31 % à la référence : relecture humaine conseillée
 - **RX 5700 XT** [prix-rejete] : écart de 102 % à la référence (165 € -> 333.1 €), au-delà de 60 %
 - **RTX 2080 Ti** [prix-rejete] : écart de 126 % à la référence (300 € -> 677.97 €), au-delà de 60 %
 - **AMD Ryzen 5 1600** [prix-rejete] : écart de 90 % à la référence (33 € -> 62.58 €), au-delà de 60 %
 - **Intel Core i3-10100F** [ecart-notable] : appliqué mais écart de 38 % à la référence : relecture humaine conseillée
-- **Intel Core i7-9700K** [ecart-notable] : appliqué mais écart de 50 % à la référence : relecture humaine conseillée
 - **Intel Core i9-9900K** [ecart-notable] : appliqué mais écart de 28 % à la référence : relecture humaine conseillée
-- **GTX 1650** [prix-rejete] : écart de 191 % à la référence (68 € -> 197.73 €), au-delà de 60 %
+- **Intel Core i7-9700K** [ecart-notable] : appliqué mais écart de 50 % à la référence : relecture humaine conseillée
+- **GTX 1650** [prix-rejete] : écart de 192 % à la référence (68 € -> 198.35 €), au-delà de 60 %
 - **GTX 1070** [prix-rejete] : écart de 212 % à la référence (88 € -> 274.76 €), au-delà de 60 %
-- **GTX 1070 Ti** [prix-rejete] : écart de 252 % à la référence (98 € -> 344.75 €), au-delà de 60 %
+- **GTX 1070 Ti** [prix-rejete] : écart de 212 % à la référence (98 € -> 306.02 €), au-delà de 60 %
 - **GTX 1080** [prix-rejete] : écart de 163 % à la référence (122 € -> 320.28 €), au-delà de 60 %
-- **GTX 1080 Ti** [prix-rejete] : écart de 150 % à la référence (180 € -> 449.34 €), au-delà de 60 %
+- **GTX 1080 Ti** [prix-rejete] : écart de 141 % à la référence (180 € -> 434.4 €), au-delà de 60 %
 - **Intel Core i5-7500** [ecart-notable] : appliqué mais écart de 51 % à la référence : relecture humaine conseillée
-- **Intel Core i5-7600K** [ecart-notable] : appliqué mais écart de 29 % à la référence : relecture humaine conseillée
+- **Intel Core i5-7600K** [ecart-notable] : appliqué mais écart de 27 % à la référence : relecture humaine conseillée
 - **Intel Core i3-9100F** [ecart-notable] : appliqué mais écart de 29 % à la référence : relecture humaine conseillée
 - **Intel Core i3-8100** [ecart-notable] : appliqué mais écart de 32 % à la référence : relecture humaine conseillée
 - **GTX 1050 Ti** [ecart-notable] : appliqué mais écart de 35 % à la référence : relecture humaine conseillée
-- **RX 580** [ecart-notable] : appliqué mais écart de 51 % à la référence : relecture humaine conseillée
+- **RX 580** [ecart-notable] : appliqué mais écart de 48 % à la référence : relecture humaine conseillée
 - **RX 590** [prix-rejete] : écart de 84 % à la référence (105 € -> 192.85 €), au-delà de 60 %
 - **Intel Core i7-4790K** [ecart-notable] : appliqué mais écart de 31 % à la référence : relecture humaine conseillée
 - **RX 480** [ecart-notable] : appliqué mais écart de 27 % à la référence : relecture humaine conseillée
-- **RX 570** [prix-rejete] : écart de 109 % à la référence (65 € -> 135.9 €), au-delà de 60 %
+- **RX 570** [prix-rejete] : écart de 97 % à la référence (65 € -> 127.75 €), au-delà de 60 %
 - **Intel Core i5-4590** [ecart-notable] : appliqué mais écart de 34 % à la référence : relecture humaine conseillée
-- **GTX 970** [ecart-notable] : appliqué mais écart de 36 % à la référence : relecture humaine conseillée
-- **GTX 960** [prix-rejete] : écart de 63 % à la référence (42 € -> 68.3 €), au-delà de 60 %
+- **GTX 970** [ecart-notable] : appliqué mais écart de 44 % à la référence : relecture humaine conseillée
 - **GTX 980** [prix-rejete] : écart de 425 % à la référence (42 € -> 220.6 €), au-delà de 60 %
+- **GTX 960** [prix-rejete] : écart de 63 % à la référence (42 € -> 68.3 €), au-delà de 60 %
 - **Intel Core i7-3770K** [ecart-notable] : appliqué mais écart de 52 % à la référence : relecture humaine conseillée
 - **Intel Core i7-6700** [prix-rejete] : écart de 123 % à la référence (47 € -> 104.7 €), au-delà de 60 %
 - **GTX 750 Ti** [prix-rejete] : écart de 500 % à la référence (28 € -> 167.95 €), au-delà de 60 %
 - **Intel Core i5-3570K** [prix-rejete] : écart de 178 % à la référence (30 € -> 83.47 €), au-delà de 60 %
 - **Intel Core i3-4160** [ecart-notable] : appliqué mais écart de 33 % à la référence : relecture humaine conseillée
 - **GTX 760** [prix-rejete] : écart de 423 % à la référence (25 € -> 130.7 €), au-delà de 60 %
-- **GTX 770** [ecart-notable] : appliqué mais écart de 48 % à la référence : relecture humaine conseillée
-- **AMD FX-6300** [ecart-notable] : appliqué mais écart de 29 % à la référence : relecture humaine conseillée
+- **GTX 770** [ecart-notable] : appliqué mais écart de 43 % à la référence : relecture humaine conseillée
 - **GT 1030** [ecart-notable] : appliqué mais écart de 48 % à la référence : relecture humaine conseillée
+- **AMD FX-6300** [ecart-notable] : appliqué mais écart de 29 % à la référence : relecture humaine conseillée
 - **GTX 660** [prix-rejete] : écart de 63 % à la référence (25 € -> 40.85 €), au-delà de 60 %
 - **GTX 670** [prix-rejete] : écart de 75 % à la référence (28 € -> 49.06 €), au-delà de 60 %
 - **GTX 680** [prix-rejete] : écart de 261 % à la référence (36 € -> 129.8 €), au-delà de 60 %
@@ -123,14 +126,14 @@
 - **Intel Core i3-4130** [composant-manquant] : 4 annonce(s), 3 vendeur(s) — seulement 4 annonce(s) (minimum 6)
 - **Intel Core i9-9900** [composant-manquant] : 4 annonce(s), 3 vendeur(s) — seulement 4 annonce(s) (minimum 6)
 - **Intel Core i9-10900** [composant-manquant] : 4 annonce(s), 4 vendeur(s) — seulement 4 annonce(s) (minimum 6)
-- **GTX 1060** [composant-manquant] : 4 annonce(s), 4 vendeur(s) — variante proche d'un composant déjà au catalogue (« GTX 1060 3Go ») : doublon possible
 - **Intel Core i3-10100** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
 - **Intel Core i3-9100** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
 - **Intel Core i3-2100** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
 - **Intel Core i3-4170** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
+- **Intel Core i5-7400** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
 - **Intel Core i7-3770** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
-- **Intel Core i7-4770** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
 - **Intel Core i7-7700K** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
+- **Intel Core i7-4770** [composant-manquant] : 3 annonce(s), 3 vendeur(s) — seulement 3 annonce(s) (minimum 6)
 
 ## Limites
 
