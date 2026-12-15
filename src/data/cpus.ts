@@ -456,14 +456,18 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 7 2700X',
     marque: 'AMD',
     socket: 'AM4',
-    // Corrigé le 2026-11-09 : 2 annonces LeBonCoin indépendantes du CPU
-    // seul (50€ "très bon état" ; 70€ avec ventirad Wraith Prism + boîte,
-    // CPU seul estimé ~55-60€) -- médiane nettement au-dessus de l'ancien
-    // moyen (38€).
-    min: 32,
-    moyen: 48,
-    max: 62,
-    dateMaj: '2026-11-09',
+    // Corrigé le 2026-12-15 (vérification quotidienne IA) : pipeline eBay
+    // rejeté (+127%, prix demandé non fiable), mais recherche web réelle
+    // confirme une hausse modérée et bien réelle -- 3 annonces LeBonCoin
+    // directes du CPU seul (50€ "très bon état" ; 70€ avec ventirad Wraith
+    // Prism ; 80€ état "neuf"), Rakuten occasion dès 75€, et tendance macro
+    // documentée (notebookcheck.com/techradar.com) de hausse des CPU AM4
+    // d'occasion en 2026 (pénurie DDR5 qui pousse vers les plateformes
+    // DDR4). min/moyen/max relevés de 32/48/62 à 35/58/80.
+    min: 35,
+    moyen: 58,
+    max: 80,
+    dateMaj: '2026-12-15',
     faciliteRevente: 0.55,
     decoteAnciennete: 0.9,
     tier: 2,

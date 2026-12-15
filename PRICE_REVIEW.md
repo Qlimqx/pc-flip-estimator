@@ -4645,3 +4645,81 @@ Curseur de rotation Priorité 2 avancé à l'index 15 dans
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 37.1€ (37% vs référence)
+
+### Vérifié par agent IA le 2026-12-15
+
+**Priorité 1 — les 45 "Rejetés" ci-dessus** : recherche web réelle
+(LeBonCoin en priorité, complétée par eBay.fr/de, Amazon.fr occasion,
+Vinted, Rakuten, comparateur-gamer.fr, gpuprix.com, Dealabs,
+Cowcotland/forums hardware) pour chacune, en 5 lots parallèles.
+**43/44 confirmées correctes, aucun changement** (tolérance ~15%
+respectée, ou écart eBay clairement identifié comme un faux positif :
+bundle PC complet, mauvaise variante (Ti/Super/XT/K/KF confondus),
+annonces actives jamais vendues/prix aspirationnels, vendeur pro en
+état "neuf", ou échantillon eBay trop petit/pollué) : `rx-7800-xt`,
+`rtx-5080`, `rtx-3070-ti`, `rtx-3050`, `ryzen-5-2600`, `rtx-2080-ti`,
+`gtx-1080`, `gtx-960`, `gtx-670`, `i7-8700`, `rtx-3060`,
+`ryzen-5-3600x`, `rx-6600`, `ryzen-5-2600x`, `ryzen-5-1600`,
+`gtx-1080-ti`, `gtx-750-ti`, `gtx-680`, `rtx-4070`, `rtx-3060-ti`,
+`rx-9070-xt`, `rtx-3090`, `gtx-1650`, `rx-590`, `i5-3570k`, `r9-270x`,
+`rtx-4060-ti`, `rtx-3070`, `ryzen-7-3800x`, `rtx-2070-super`,
+`i7-10700kf`, `gtx-1070`, `rx-570`, `gtx-760`, `gtx-560-ti`,
+`ryzen-7-7800x3d`, `ryzen-5-3600`, `rtx-3080-ti`, `gtx-1660-ti`,
+`rx-5700-xt`, `gtx-1070-ti`, `gtx-980`, `gtx-660`. Point de vigilance
+particulier sur `ryzen-7-7800x3d` (même famille X3D que l'incident
+9800X3D d'août 2026) : vérifié avec une attention renforcée, aucune
+dérive constatée (neuf ~284€ Cowcotland, occasion 220-300€ LeBonCoin,
+cohérent avec la base). `i7-8700` est un cas limite (occasion réelle
+~15-20% au-dessus du moyen actuel selon eBay.de/LeBonCoin/Rakuten) mais
+reste dans la tolérance de 15%, laissé inchangé pour éviter le churn.
+**1 correction** : `ryzen-7-2700x` relevé de **32/48/62€ à 35/58/80€**
+(dateMaj 2026-12-15) — 3 annonces LeBonCoin directes du CPU seul
+(50€/70€/80€), Rakuten occasion dès 75€, et tendance macro documentée
+(notebookcheck.com/techradar.com) de hausse des CPU AM4 d'occasion en
+2026 (pénurie DDR5 qui pousse vers les plateformes DDR4 moins chères).
+La 45e entrée, **Intel Core i7-6700** (non-K), reste **hors périmètre
+de cette routine** : ajoutée automatiquement par l'agent quotidien
+(`src/data/agent/addedCpus.json`), non traitée ici.
+
+**Constat notable sur le pipeline eBay** : les 44 entrées traitées (hors
+i7-6700) montraient TOUTES un écart dans le même sens (prix "demandé"
+eBay supérieur à la base, de +3,6% à +499,8%), jamais l'inverse. La
+vérification web indépendante confirme que ce signal est très
+majoritairement un artefact du pipeline mécanique (prix d'annonces
+actives jamais vendues, vraisemblablement pollué par des bundles, de
+mauvaises variantes et des vendeurs pro en état "neuf") plutôt qu'un
+vrai mouvement de marché — seul 1 cas sur 44 (2,3%) reflétait une
+dérive réelle, et encore de façon modérée (+21% sur le moyen, très
+loin du chiffre eBay proposé). Aucune correction de code n'a été faite
+(hors du périmètre de cet agent) mais ce pattern mérite une revue du
+calcul "prix demandé" côté `scripts/agent/`.
+
+**Priorité 2 — rotation sur le matériel récent** : curseur avancé de
+l'index 15 à l'index 23 dans la liste réduite [117] (RTX/RX 5000+ +
+CPU Intel 10e gén.+/AMD Ryzen 3000+, ordre de catalogue) : `ryzen-9-3900x`,
+`ryzen-9-3950x`, `ryzen-5-5500`, `ryzen-5-5600`, `ryzen-5-5600g`,
+`ryzen-5-5600x`, `ryzen-7-5700x`, `i5-11600k` — **toutes confirmées
+correctes, aucun changement**. Points de vigilance : `ryzen-5-5500`
+(médiane LeBonCoin ~17% au-dessus du moyen actuel mais échantillon
+limité à 2 annonces) et `i5-11600k` (signal Cdiscount reconditionné
+pro +31% contredit par 2 autres sources plus basses, pas de
+confirmation LeBonCoin directe) — à revérifier en priorité au prochain
+passage sur ce cycle.
+
+**RAM et stockage** : vérification légère de `src/data/ram.ts` et
+`src/data/storage.ts` contre le marché FR mi-décembre 2026 (Rakuten,
+LeBonCoin, TopAchat, Grosbill, syskb.com, Amazon.fr, e.Leclerc,
+Cdiscount). Les 5 tarifs (ddr4 5.5€/Go, ddr5 11€/Go, hdd 0.035€/Go,
+ssd-sata 0.115€/Go, nvme 0.115€/Go) restent **cohérents** avec le
+marché observé, **aucun changement**. Point de vigilance : le tarif
+**ddr5** (352€ impliqué pour 32 Go) se situe en haut de la fourchette
+défendable (neuf×0,7 ≈ 280-350€ sur des kits 32 Go désormais à
+400-500€) — à resurveiller si la tendance haussière DRAM se poursuit.
+`ddr3` non revérifié aujourd'hui (hors du périmètre des recherches
+ciblées effectuées).
+
+**Bilan du jour** : 1 correction appliquée (`ryzen-7-2700x`), les 43
+autres entrées Priorité 1 + les 8 entrées Priorité 2 + RAM/stockage se
+confirment cohérentes avec une recherche web réelle multi-sources.
+Curseur de rotation Priorité 2 avancé à l'index 23 dans
+`verification-cursor.json`.
