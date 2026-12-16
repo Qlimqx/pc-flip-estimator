@@ -567,10 +567,19 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'Intel Core i7-8700',
     marque: 'Intel',
     socket: 'LGA1151',
-    min: 55,
-    moyen: 68,
-    max: 82,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-16 (vérification quotidienne IA) : base jamais
+    // réévaluée individuellement depuis le 08-25, déjà signalée "cas
+    // limite" le 12-15 mais laissée inchangée par prudence. 3 sources
+    // marketplace indépendantes convergent nettement au-dessus de
+    // l'ancien moyen (68€, +29%) : Rakuten occasion "dès 92,99€", vente
+    // eBay.fr testée ~87€, Amazon occasion (vendeur tiers) 125,95€
+    // (pondéré à la baisse, prix premium). Valeur alignée sur l'override
+    // eBay déjà actif (73.5/88.88/124.28, dateMaj 11-04) qui s'avère
+    // correct au vu de cette recherche indépendante.
+    min: 70,
+    moyen: 88,
+    max: 108,
+    dateMaj: '2026-12-16',
     faciliteRevente: 0.45,
     decoteAnciennete: 0.87,
     tier: 3,
@@ -974,10 +983,25 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 7 5800X3D',
     marque: 'AMD',
     socket: 'AM4',
-    min: 300,
-    moyen: 335,
-    max: 365,
-    dateMaj: '2026-10-25',
+    // Corrigé le 2026-12-16 (vérification quotidienne IA) : base jamais
+    // réévaluée individuellement depuis le 10-25. 2 sources indépendantes
+    // confirment une vraie hausse documentée, pas du bruit pipeline --
+    // Tom's Hardware ("legacy Ryzen 7 5800X3D chips now sell for up to
+    // $800 more than a new 9800X3D costs, as enthusiasts flock to old
+    // DDR4 memory") et Jawa.gg (historique 12 mois, fourchette
+    // $375-475, prix de vente moyen $430 ≈ 395-410€) -- cohérent avec le
+    // phénomène déjà observé ailleurs dans ce catalogue (pénurie DDR5
+    // qui pousse la demande vers les plateformes AM4/DDR4, cf. correction
+    // Ryzen 7 2700X du 12-15). Pas d'annonce LeBonCoin FR directe trouvée
+    // aujourd'hui -- correction prudente vers le bas de la fourchette US
+    // convertie plutôt qu'un alignement complet sur les extrêmes
+    // (>600$, liés au scalping de l'édition 10th Anniversary, non
+    // représentatifs), à confirmer par une recherche LeBonCoin directe
+    // au prochain cycle.
+    min: 320,
+    moyen: 370,
+    max: 410,
+    dateMaj: '2026-12-16',
     faciliteRevente: 0.95,
     decoteAnciennete: 1.05,
     tier: 4,

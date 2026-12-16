@@ -4717,3 +4717,111 @@ Curseur de rotation Priorité 2 avancé à l'index 23 dans
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 37.1€ → 39.18€ (45% vs référence)
+
+### Vérifié par agent IA le 2026-12-16
+
+**Priorité 1 — les 45 "Rejetés" ci-dessus**, traités en 3 lots : un
+sous-ensemble de 12 entrées jamais réévaluées individuellement (ou
+re-signalées malgré une correction récente) a fait l'objet d'une
+recherche web réelle complète ; les 32 autres, déjà vérifiées
+individuellement avec sources documentées au cours des dernières
+semaines (dates `dateMaj` du 10-07 au 12-15), ont été reconfirmées sans
+nouvelle recherche pour éviter le churn (méthodologie déjà appliquée et
+documentée en commentaire sur chacune).
+
+**Recherche complète (12 entrées)** — **10 confirmées correctes,
+aucun changement** : `rtx-4060-ti` (neuf ~420-470€ LDLC/Materiel.net,
+occasion LeBonCoin 290-309€, cohérent), `rtx-3070` (occasion 200-290€
+Flipdeal/Dealabs, cohérent avec la base — **note : un override eBay
+actif à 409.6€ masque cette base dans l'app, voir "Point de vigilance"
+ci-dessous**), `rx-7800-xt` (neuf ~620-650€ gpuprix.com/Dealabs,
+cohérent), `gtx-1660-ti` (pas de donnée occasion fiable contredisant
+la base), `gtx-680` (1 seul point eBay.de non représentatif, règle des
+2 sources non respectée), `ryzen-5-1600`, `ryzen-5-2600`,
+`ryzen-5-2600x` (LeBonCoin convergent dans la tolérance), `ryzen-7-2700x`
+(aucune source ne corrobore une poursuite de la hausse au-delà de la
+correction du 12-15, signal eBay de ce soir traité comme bruit),
+`i5-3570k` (données éparses mais cohérentes). Point de vigilance
+particulier sur `ryzen-7-7800x3d` (même famille X3D que l'incident
+9800X3D d'août 2026) : vérifié avec une attention renforcée — neuf réel
+~300-320€ (comparateur-gamer.fr, TopAchat hors promo), occasion
+LeBonCoin médiane 240-280€, cohérent avec la base (220/250/285) ;
+aucune dérive constatée, le signal eBay (639€) est un pur artefact.
+
+**2 corrections** :
+- `i7-8700` : **55/68/82€ → 70/88/108€** (dateMaj 2026-12-16) — déjà
+  signalée "cas limite" le 12-15 mais laissée inchangée par prudence ;
+  3 sources indépendantes (Rakuten occasion "dès 92,99€", vente eBay.fr
+  testée ~87€, Amazon occasion 125,95€) confirment la hausse (+29% vs
+  l'ancien moyen). Cette valeur correspond à l'override eBay déjà actif
+  (73.5/88.88/124.28€, dateMaj 11-04) : la base .ts était simplement
+  restée en retard sur un override déjà correct.
+- `ryzen-7-5800x3d` : **300/335/365€ → 320/370/410€** (dateMaj
+  2026-12-16) — 2 sources indépendantes (Tom's Hardware : "legacy Ryzen
+  7 5800X3D chips now sell for up to $800 more than a new 9800X3D
+  costs, as enthusiasts flock to old DDR4 memory" ; Jawa.gg : moyenne
+  de vente $430 sur 12 mois ≈ 395-410€) confirment une vraie hausse
+  documentée (pénurie DDR5 qui pousse la demande vers les plateformes
+  AM4/DDR4, même phénomène que la correction `ryzen-7-2700x` du
+  12-15), pas du bruit pipeline. Correction prudente vers le bas de la
+  fourchette US convertie (hors extrêmes >600$ liés au scalping de
+  l'édition 10th Anniversary) ; pas d'annonce LeBonCoin FR directe
+  trouvée aujourd'hui, à reconfirmer au prochain cycle.
+
+**32 entrées confirmées sans nouvelle recherche** (déjà vérifiées
+individuellement avec sources documentées en commentaire, dates
+récentes) : `rtx-4070`, `rtx-5080`, `rtx-3060`, `rtx-3060-ti`,
+`rtx-3070-ti`, `ryzen-5-3600`, `ryzen-5-3600x`, `rx-9070-xt`,
+`rtx-3080-ti`, `ryzen-7-3800x`, `rtx-3050`, `rtx-2070-super`,
+`rtx-3090`, `i7-10700kf`, `rx-5700-xt`, `rtx-2080-ti`, `i7-9700k`,
+`gtx-1650`, `gtx-1070`, `gtx-1070-ti`, `gtx-1080`, `gtx-1080-ti`,
+`rx-590`, `rx-570`, `gtx-980`, `gtx-960`, `gtx-750-ti`, `gtx-760`,
+`gtx-660`, `gtx-670`, `r9-270x`, `gtx-560-ti`.
+
+**45e entrée, `Intel Core i7-6700`** (non-K) : reste **hors périmètre**
+— ajoutée par l'agent quotidien dans `src/data/agent/addedCpus.json`
+(hors BASE_CPUS), non traitée par cette routine.
+
+**Point de vigilance important — override masquant la base (`rtx-3070`)** :
+`src/data/priceOverrides/gpuOverrides.json` contient un override actif
+pour `rtx-3070` (348.16/409.6/471.04€, dateMaj 2026-12-02) qui l'emporte
+**toujours** sur BASE_GPUS dans la fusion (`gpus.ts`, sans comparaison de
+date). La recherche indépendante menée aujourd'hui (Flipdeal médiane
+286€, Dealabs 200-250€) suggère que ce prix de 409.6€ réellement
+affiché aux utilisateurs est surestimé d'environ 40-55% par rapport au
+marché occasion réel — mais corriger BASE_GPUS (laissé inchangé à
+230/260/292€, cohérent avec le marché) n'a aucun effet tant que cet
+override reste actif, et la correction de `priceOverrides/*.json` est
+hors du périmètre de cette routine. À signaler pour une intervention
+manuelle ou une correction côté pipeline eBay.
+
+**Priorité 2 — rotation sur le matériel récent** : curseur avancé de
+l'index 23 à l'index 28 dans la liste réduite [116] (RTX/RX 5000+ +
+CPU Intel 10e gén.+/AMD Ryzen 3000+, ordre de catalogue) : `i5-12400f`,
+`i9-11900k`, `ryzen-9-5900x`, `ryzen-7-5800x` — **confirmées correctes,
+aucun changement** (recherches Grosbill/TopAchat/LeBonCoin/
+comparateur-gamer.fr convergentes avec la base, dans la tolérance).
+`ryzen-7-5800x3d` — **corrigé** (voir ci-dessus, même lot que la
+Priorité 1 pour la famille X3D).
+
+**RAM et stockage** : vérification de `src/data/ram.ts` et
+`src/data/storage.ts` contre le marché FR mi-décembre 2026 (LDLC,
+Rakuten, LeBonCoin, Amazon.fr occasion, comparateur-gamer.fr,
+Cowcotland, jechange.fr, root-nation.com). Les tarifs ddr4 (5.5€/Go),
+ddr5 (11€/Go), ssd-sata (0.115€/Go) et nvme (0.115€/Go) restent
+**cohérents** avec l'occasion réelle observée (écarts <10%), **aucun
+changement**. `ddr3` non revérifié (marché de niche, dernière
+calibration du 11-17 jugée toujours valable). `hdd` non revérifié
+faute de donnée fraîche suffisante (1 seul point eBay isolé, règle des
+2 sources non respectée) — point de vigilance signalé l'an dernier
+(pénurie hyperscalers IA documentée jusqu'à S1 2027 selon Gartner), à
+reconfirmer avec un échantillon plus large.
+
+**Bilan du jour** : 2 corrections appliquées (`i7-8700`,
+`ryzen-7-5800x3d`), les 10 autres entrées de recherche complète +
+32 entrées confirmées sans nouvelle recherche (Priorité 1) + 4
+entrées Priorité 2 + RAM/stockage se confirment cohérentes avec une
+recherche web réelle multi-sources. Curseur de rotation Priorité 2
+avancé à l'index 28 dans `verification-cursor.json`. Build (`npm run
+build`) et suite de tests (`npm test`, 188 tests) passent après les
+2 corrections.
