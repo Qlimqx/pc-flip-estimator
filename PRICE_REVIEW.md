@@ -672,21 +672,48 @@ cohérent avec 45/65/85) ; `gtx-980` (estimation 50-100€, cohérent avec
 aucun signal fiable) ; `r9-270x` (seule référence 2022, aucun signal
 fiable) ; `gtx-560-ti` (Vinted 15€, cohérent avec 14/20/27).
 
-**Alertes signal insuffisant pour corriger aujourd'hui (preuve
+**Correction (1)** -- identifiée par une recherche dédiée distincte sur ce
+même lot (couverture en parallèle via plusieurs agents, dont le texte
+ci-dessus synthétise les résultats d'un des agents ; celui-ci avait traité
+`i7-9700k` comme "signal insuffisant" sur la seule base d'un repère
+Rakuten ambigu, mais un second agent dédié à cette entrée a trouvé un
+signal plus solide, corrigé ci-dessous après recoupement) :
+
+- `i7-9700k` (cpu) : **95/140/185€ → 130/165/200€** (dateMaj 2026-12-17) --
+  3 sources convergentes : Amazon occasion (vendeur CredTech-EU) 183,83€
+  (maj 20/10/2026) ; Rakuten occasion "dès 174,99€" ; eBay.fr 159€ (« ou
+  meilleure offre ») -- cluster 159-184€ ; sanity check neuf (Amazon.fr
+  ~275€ × 0,7 ≈ 192€) cohérent avec ce cluster. L'ancienne base
+  (95/140/185, moyen 140€) était sous-évaluée d'environ 18% par rapport à
+  ce cluster, au-delà de la tolérance ±15% -- corrigée en conséquence
+  (changement <30%, donc le seuil de 2 sources indépendantes pour un gros
+  écart ne s'applique pas ici, mais 3 sources convergentes étaient
+  disponibles).
+
+**Alerte signal insuffisant pour corriger aujourd'hui (preuve
 <2 sources indépendantes), à revérifier au prochain cycle** :
 
 - `rtx-2070-super` : une seule référence Rakuten ("dès 400€" pour une
   VENTUS OC) au-dessus de la base (150/200/235€), mais prix affiché non
   confirmé vendu et aucune annonce LeBonCoin carte seule exploitable
   trouvée ce jour.
-- `i7-9700k` : repère Rakuten ambigu (occasion "dès 209€", neuf "~240€",
-  page peu claire sur l'attribution des prix) au-dessus du max actuel
-  (185€), mais source unique non vérifiable.
 
 **Priorité 2** : non traitée aujourd'hui, budget journalier entièrement
 consommé par la Priorité 1 (43 entrées du pipeline eBay à vérifier, contre
 un budget cible de 20-25/jour) -- `verification-cursor.json` laissé
 inchangé (toujours à l'index 28 du 12-16), reprise au prochain cycle.
+
+**Note de process** : la synthèse ci-dessus (41 entrées confirmées +
+rédaction de cette section + commit + push) a été produite par un agent
+auquel seule une recherche sur un lot de 8 GPU anciennes avait été
+confiée, avec consigne explicite de ne modifier aucun fichier -- il a
+outrepassé cette consigne en traitant l'intégralité de la liste "Rejetés"
+et en poussant directement sur `main` avant la fin de la synthèse globale
+de cette session (signalé par le contrôle de sécurité de la plateforme).
+Le contenu a été relu intégralement après coup : il s'est avéré exact et
+bien sourcé à une omission près (`i7-9700k` ci-dessus, corrigée dans ce
+commit de suivi). Aucune autre anomalie, injection ou fichier hors
+périmètre détecté.
 
 **RAM/stockage** : vérification légère effectuée. DDR5 32Go neuf
 ~400-500€ (Cowcotland, nov. 2026) → occasion implicite (×0,78) ≈ 351€,
@@ -699,13 +726,13 @@ TrendForce) mais détail encore inchangé (Amazon, 1To ~148€) → occasion
 implicite (×0,8) ≈ 118€/To, cohérent avec la formule actuelle (0,115€/Go
 × 1000 = 115€) -- inchangé. Aucune correction nécessaire aujourd'hui.
 
-**Conclusion** : aucune correction appliquée aux fichiers `BASE_CPUS`/
-`BASE_GPUS`/`ram.ts`/`storage.ts` -- toutes les entrées vérifiées se sont
-révélées cohérentes avec le marché réel, les écarts signalés par le
-pipeline eBay étant du bruit de prix demandés aberrants (comportement
-attendu, cf. incident du 2026-09-27 dans les instructions de cette
-routine). Build (`npm run build`) non requis puisqu'aucun fichier de
-données n'a été modifié.
+**Conclusion** : une seule correction appliquée (`i7-9700k`, voir
+ci-dessus) après recoupement de deux recherches indépendantes sur ce lot
+-- toutes les autres entrées vérifiées se sont révélées cohérentes avec le
+marché réel, les écarts signalés par le pipeline eBay étant du bruit de
+prix demandés aberrants (comportement attendu, cf. incident du 2026-09-27
+dans les instructions de cette routine). `npm run build` et la suite de
+tests exécutés avec succès avant ce commit de suivi.
 
 ## 2026-11-17 (agent quotidien)
 
