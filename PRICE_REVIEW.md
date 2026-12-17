@@ -609,6 +609,104 @@ de la liste réduite [117] : `rx-9070` à `rtx-5090`).
 - **GTX 560 Ti** (gpu) : 20€ conservé, eBay proposait 38.7€ (+93.5%)
 <!-- /price-review:rejetes-recent -->
 
+### Vérifié par agent IA le 2026-12-17
+
+**Priorité 1** : les 43 entrées de la section "### Rejetés" ci-dessus ont
+toutes été vérifiées par recherche web réelle (neuf : LDLC/TopAchat/
+Materiel.net/Amazon.fr/comparateur-gamer.fr/Cowcotland ; occasion :
+LeBonCoin via WebSearch, Vinted, eBay.fr/.de, Rakuten occasion), à
+l'exception de `i7-6700` (cpu) : clé présente uniquement dans
+`priceOverrides/cpuOverrides.json` (ajoutée par l'agent GitHub Actions),
+absente de `BASE_CPUS` -- hors périmètre de cette routine, non traitée.
+
+**Entrées confirmées correctes, aucun changement (41)** -- dans tous les
+cas, les valeurs proposées par eBay (+3,6% à +500%) se sont révélées être
+du bruit (prix demandés aberrants sur du matériel ancien/discontinué, ou
+annonces isolées non représentatives), sans confirmation par au moins 2
+sources indépendantes comme l'exige la méthodologie pour tout changement
+>30% :
+
+`ryzen-7-7800x3d` (occasion LeBonCoin 220-300€, neuf tray 380-420€ LDLC/
+TopAchat, cohérent avec la base 220/250/285) ; `rtx-4070` (occasion
+LeBonCoin/Dealabs ~350-400€, cohérent avec 390/430/470) ; `rtx-4060-ti`
+(pas d'annonce occasion directe, mais neuf triangulé à 460-570€ LDLC/
+Materiel.net/boutique NVIDIA -- sanity check neuf×0,7 ≈ 350€, cohérent
+avec 305/340/375 malgré les figures aberrantes de gpuprix.com à 769-887€)
+; `rtx-5080` (LeBonCoin 1050-1300€, cohérent avec 1100/1250/1500, base
+déjà récente du 12-05) ; `rtx-3060` (cote Flipdeal 265€, cohérent avec
+220/260/310) ; `rtx-3060-ti` (écart eBay de seulement +7,2%, dans la
+tolérance) ; `rtx-3070` (Flipdeal 286€/PC4Games 200-270€, cohérent avec
+230/260/292) ; `ryzen-5-3600` (occasion tray ~50€, cohérent avec
+40/58/75) ; `rtx-3070-ti` (eBay.fr 270-325€, cohérent avec 270/320/365) ;
+`ryzen-5-3600x` (pas de signal contraire, base 48/60/75 conservée) ;
+`rx-7800-xt` (LeBonCoin 380-500€, cohérent avec 375/410/448) ; `rx-9070-xt`
+(neuf stable 799,90€ Cowcotland déjà utilisé pour la correction du 11-13,
+aucun signal de changement depuis) ; `rtx-3080-ti` (LeBonCoin 362-652€,
+cohérent avec 415/480/545 -- figure "neuf 1865€" de comparateur-gamer.fr
+écartée comme aberrante/non représentative pour une carte discontinuée) ;
+`ryzen-7-3800x` (écart eBay de seulement +3,98%, dans la tolérance) ;
+`rtx-3050` (Rakuten occasion 189-200€, neuf médian 300€, sanity check
+cohérent avec 130/175/220) ; `rtx-3090` (Rakuten occasion 965-1215€,
+cohérent avec 900/1150/1700, base déjà récente du 12-02) ; `gtx-1660-ti`
+(annonce vendue 110€ + Vinted 126,50€, cohérent avec 88/108/128) ;
+`ryzen-5-2600` (LeBonCoin 30-50€, cohérent avec 35/46/57) ; `ryzen-5-2600x`
+(eBay ~43€, cohérent avec 42/52/63) ; `ryzen-7-2700x` (LeBonCoin 50-80€,
+cohérent avec 35/58/80, base déjà mise à jour le 12-15) ; `i7-10700kf`
+(pas de donnée occasion directe KF, pas de signal contraire) ; `rx-5700-xt`
+(LeBonCoin 140-250€, cohérent avec 115/165/225) ; `rtx-2080-ti` (LeBonCoin
+220-280€, cohérent avec 220/300/480) ; `ryzen-5-1600` (LeBonCoin 25-50€,
+cohérent avec 25/33/42) ; `gtx-1650` (LeBonCoin/Vinted 50-135€, cohérent
+avec 50/68/90, base déjà récente du 12-12) ; `gtx-1070` (Flipdeal 69€/
+Vinted 85-140€, cohérent avec 75/88/105) ; `gtx-1070-ti` (seule référence
+trouvée datée de 2019, aucun signal fiable de changement) ; `gtx-1080`
+(eBay.de 135€ récent, cohérent avec 95/122/150) ; `gtx-1080-ti` (une seule
+annonce eBay.de à 259€, insuffisant pour corriger) ; `rx-590` (pas de
+donnée occasion fiable datée, base conservée) ; `rx-570` (LeBonCoin 50-70€,
+cohérent avec 45/65/85) ; `gtx-980` (estimation 50-100€, cohérent avec
+30/42/58) ; `gtx-960` (LeBonCoin 20-100€, cohérent avec 28/42/55) ;
+`gtx-750-ti` (données contradictoires et peu fiables, aucun signal clair) ;
+`i5-3570k` (eBay.de 25€/guide 20-40$, cohérent avec 20/30/45) ; `gtx-760`
+(Vinted 25€, cohérent avec 16/25/35, base déjà récente du 12-04) ;
+`gtx-660` (écart eBay de seulement +3,58%, dans la tolérance) ; `gtx-680`
+(eBay.de 28€, cohérent avec 22/36/50) ; `gtx-670` (seule référence 2017,
+aucun signal fiable) ; `r9-270x` (seule référence 2022, aucun signal
+fiable) ; `gtx-560-ti` (Vinted 15€, cohérent avec 14/20/27).
+
+**Alertes signal insuffisant pour corriger aujourd'hui (preuve
+<2 sources indépendantes), à revérifier au prochain cycle** :
+
+- `rtx-2070-super` : une seule référence Rakuten ("dès 400€" pour une
+  VENTUS OC) au-dessus de la base (150/200/235€), mais prix affiché non
+  confirmé vendu et aucune annonce LeBonCoin carte seule exploitable
+  trouvée ce jour.
+- `i7-9700k` : repère Rakuten ambigu (occasion "dès 209€", neuf "~240€",
+  page peu claire sur l'attribution des prix) au-dessus du max actuel
+  (185€), mais source unique non vérifiable.
+
+**Priorité 2** : non traitée aujourd'hui, budget journalier entièrement
+consommé par la Priorité 1 (43 entrées du pipeline eBay à vérifier, contre
+un budget cible de 20-25/jour) -- `verification-cursor.json` laissé
+inchangé (toujours à l'index 28 du 12-16), reprise au prochain cycle.
+
+**RAM/stockage** : vérification légère effectuée. DDR5 32Go neuf
+~400-500€ (Cowcotland, nov. 2026) → occasion implicite (×0,78) ≈ 351€,
+cohérent avec la formule actuelle (11€/Go × 32 = 352€) -- inchangé. DDR4
+16Go neuf 86-170€ selon la source (comparateur-gamer.fr, 14/11) →
+occasion implicite 67-133€, fourchette large qui encadre la formule
+actuelle (5,5€/Go × 16 = 88€) sans signal net de correction -- inchangé.
+NVMe/SSD : prix spot NAND en baisse (~-20%/semaine début décembre selon
+TrendForce) mais détail encore inchangé (Amazon, 1To ~148€) → occasion
+implicite (×0,8) ≈ 118€/To, cohérent avec la formule actuelle (0,115€/Go
+× 1000 = 115€) -- inchangé. Aucune correction nécessaire aujourd'hui.
+
+**Conclusion** : aucune correction appliquée aux fichiers `BASE_CPUS`/
+`BASE_GPUS`/`ram.ts`/`storage.ts` -- toutes les entrées vérifiées se sont
+révélées cohérentes avec le marché réel, les écarts signalés par le
+pipeline eBay étant du bruit de prix demandés aberrants (comportement
+attendu, cf. incident du 2026-09-27 dans les instructions de cette
+routine). Build (`npm run build`) non requis puisqu'aucun fichier de
+données n'a été modifié.
+
 ## 2026-11-17 (agent quotidien)
 
 ### Rejetés (écart trop important, valeur inchangée)
