@@ -6,12 +6,12 @@
   },
   "nvme": {
     "prixParGo": 0.17,
-    "dateMaj": "2026-12-16",
+    "dateMaj": "2026-12-17",
     "sampleCount": 42
   },
   "ssd": {
-    "prixParGo": 0.162,
-    "dateMaj": "2026-12-16",
-    "sampleCount": 53
+    "prixParGo": 0.159,
+    "dateMaj": "2026-12-17",
+    "sampleCount": 54
   }
 }
