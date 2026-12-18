@@ -141,8 +141,18 @@ export const RAM_TYPE_PRICING: Record<RamType, RamTypePricing> = {
     decoteAnciennete: 1.0,
   },
   ddr5: {
-    prixParGo: 11,
-    plancher: 80,
+    // Corrigé le 2026-12-18 (vérification quotidienne IA) : dernière
+    // vérification du 10-28 (~51 jours), note explicite "à reconfirmer dans
+    // 1-2 semaines". LeBonCoin kits 32Go DDR5-6000 occasion : majorité
+    // 380-500€ (plusieurs annonces indépendantes), soit ~12-15,6€/Go.
+    // Neuf (comparateur-gamer.fr) : médiane 32Go passée de 639€ (18/10) à
+    // 700€ sur 30j (bas 450€) ; sanity check neuf×0,7 ≈ 490€ (15,3€/Go),
+    // cohérent avec le haut de la fourchette occasion observée. TrendForce
+    // prévoit encore +13-18% sur la DRAM PC au T4 2026. prixParGo relevé de
+    // 11 à 13€/Go (prudent, sous la fourchette brute 12-15,6€/Go) et le
+    // plancher de 80 à 90€.
+    prixParGo: 13,
+    plancher: 90,
     faciliteRevente: 0.85,
     decoteAnciennete: 1.1,
   },

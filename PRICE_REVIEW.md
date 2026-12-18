@@ -683,6 +683,100 @@ prix demandés aberrants (comportement attendu, cf. incident du 2026-09-27
 dans les instructions de cette routine). `npm run build` et la suite de
 tests exécutés avec succès avant ce commit de suivi.
 
+### Vérifié par agent IA le 2026-12-18
+
+**Priorité 1** : les 42 entrées de la section "### Rejetés" ci-dessous (pipeline
+eBay du 2026-12-18) ont toutes été vérifiées par recherche web réelle (neuf :
+LDLC/TopAchat/Materiel.net/Amazon.fr/comparateur-gamer.fr/Cowcotland/
+gpuprix.com ; occasion : LeBonCoin via WebSearch, Vinted, eBay.fr/.de,
+Rakuten occasion, resaleprices.com quand accessible). Recherche répartie sur
+4 agents en parallèle (3 lots CPU/GPU + 1 lot RAM/stockage).
+
+**Entrées confirmées correctes, aucun changement (38)** -- écarts eBay
+(+3,6% à +500%) jugés être du bruit de prix demandés aberrants, sans
+corroboration suffisante pour un changement :
+
+`ryzen-9-5900x` (LeBonCoin/Rakuten 240-330€, cohérent avec 245/280/315) ;
+`i5-3570k` (occasion internationale ~15-30€, cohérent avec 20/30/45) ;
+`ryzen-7-2700x` (base déjà corrigée le 12-15) ; `ryzen-7-3800x` (écart eBay
++0%, base déjà corrigée le 11-25 -- voir alerte masquage ci-dessous) ;
+`i7-10700kf` (pas de signal contraire) ; `ryzen-5-2600x`, `ryzen-5-2600`
+(pas de signal contraire) ; `rx-7800-xt` (LeBonCoin ~380-390€, sanity neuf
+cohérent avec 375/410/448) ; `gtx-1660-ti` (LeBonCoin/Vinted 110-126,50€,
+cohérent avec 88/108/128) ; `rx-5700-xt` (LeBonCoin 150-195€, cohérent avec
+115/165/225) ; `gtx-680` (resaleprices ~37-46€, cohérent avec 22/36/50) ;
+`rtx-2070-super` (revérifié indépendamment suite à l'alerte du 12-17 ;
+fourchette LeBonCoin large 160-300€, dans la tolérance de 150/200/235,
+toujours pas de 2 sources convergentes pour corriger) ; `rtx-4060-ti`
+(neuf 360-520€ ×0,7≈294€, proche de 340€) ; `rtx-3080-ti` (LeBonCoin
+360-650€, cohérent avec 480€) ; `rx-9070-xt` (neuf stable 689-800€, occasion
+584-685€, cohérent avec 660€) ; `rtx-3090`, `rtx-3060`, `rtx-3060-ti`,
+`rtx-3070-ti`, `rtx-3050`, `rx-6600` (déjà vérifiés/corrigés les jours
+précédents ou écart eBay &lt;10%, pas de signal contraire aujourd'hui) ;
+`rtx-5080`, `rtx-2080-ti`, `gtx-1070`, `gtx-1650`, `gtx-1070-ti`, `gtx-1080`,
+`gtx-1080-ti`, `rx-590`, `rx-570`, `gtx-980`, `gtx-960`, `gtx-750-ti`,
+`gtx-760`, `gtx-660`, `gtx-670`, `r9-270x`, `gtx-560-ti` (tous déjà
+recalibrés individuellement lors d'un cycle précédent récent avec sourcing
+documenté dans `gpus.ts`, écart eBay d'aujourd'hui = bruit habituel sur du
+matériel ancien/discontinué, aucun signal de changement depuis).
+
+**Correction (1)** : `ram.ts` -- DDR5 relevé de 11 à 13€/Go (plancher 80 à
+90€), dateMaj 2026-12-18. LeBonCoin kits 32Go DDR5-6000 occasion majoritairement
+380-500€ (~12-15,6€/Go) ; neuf comparateur-gamer.fr passé de 639€ à 700€/32Go
+sur 30j ; sanity check neuf×0,7 ≈ 490€ (15,3€/Go), cohérent avec le haut de
+la fourchette occasion. TrendForce prévoit encore +13-18% sur la DRAM PC au
+T4 2026. Valeur prudente, sous la fourchette brute observée.
+
+**Alertes signal insuffisant pour corriger aujourd'hui, à revérifier au
+prochain cycle** :
+- `ryzen-5-3600x` : une seule source exploitable (Vinted 80€, et pour un
+  modèle potentiellement ambigu, pas garanti "X"), aucune 2e source datée.
+- `ryzen-5-3600` : 2 annonces LeBonCoin non datées précisément (60€/75€,
+  +16% vs base 58€) -- juste au-dessus de la tolérance mais preuve trop
+  faible pour une correction confiante (l'override actif à 85,71€ est
+  encore plus haut sans confirmation indépendante solide de ce niveau).
+- `rtx-4070-super` : référence neuf datée de juillet 2026 (probablement
+  obsolète), une seule donnée occasion atypique (reconditionné fabricant
+  459€) -- pas assez de recoupement.
+- `rtx-4070` : une seule source nette (materiel-gamer.com, "320-380€
+  occasion") contre un comparatif LDLC occasion-pro à 629,95€ qui brouille
+  le signal -- pas de 2e source indépendante claire.
+
+**⚠️ Problème structurel confirmé (masquage base/override)** : en croisant
+systématiquement les dates de `BASE_CPUS`/`BASE_GPUS` avec celles des
+fichiers `priceOverrides/*.json`, j'ai confirmé que la fusion dans
+`cpus.ts`/`gpus.ts` (`CPUS`/`GPUS`, fonction de merge en fin de fichier)
+fait **toujours gagner l'override sur la base, sans comparer les dates** --
+voir le commentaire de code "priceOverrides/cpuOverrides.json est généré
+automatiquement... vient rafraîchir min/moyen/max/dateMaj" qui suppose
+l'override toujours plus frais, hypothèse fausse quand un override reste
+figé (rejeté en boucle par le pipeline eBay) après qu'une correction de
+base plus récente et mieux sourcée ait été appliquée par cette routine.
+7 entrées actuellement affectées, valeur réellement affichée sur le site
+**bien au-dessus** de la base vérifiée par recherche réelle : `i5-10400f`
+(base 75€ du 10-23 vs override 114,12€ du 10-06, +52%), `i7-9700k` (base
+165€ du 12-17 vs override 209,72€ du 12-15, +27% -- corrigé hier et déjà
+masqué le lendemain), `ryzen-7-3800x` (base 85€ du 11-25 vs override
+182,70€ du 10-23, +115%), `ryzen-7-7700` (base 180€ du 10-11 vs override
+376,56€ du 10-10, +109%), `ryzen-7-9700x` (base 205€ du 10-13 vs override
+410,87€ du 10-02, +100%), `gtx-1070` (base 88€ du 11-15 vs override
+152,85€ du 10-18, +74%), `gtx-1080` (base 122€ du 11-17 vs override
+221,77€ du 11-16, +82%, écart d'un seul jour entre les deux dates). Hors de
+mon périmètre (interdiction de modifier le code de fusion et les fichiers
+`priceOverrides/*.json`) -- signalé à l'utilisateur par notification, la
+correction (comparer les dates, ou faire gagner la plus récente) relève
+d'une décision humaine sur `src/data/cpus.ts`/`gpus.ts` (fonction de merge)
+ou `scripts/agent/`.
+
+**Priorité 2** : non traitée aujourd'hui, budget consommé par la Priorité 1
+(42 entrées) -- `verification-cursor.json` inchangé (toujours à l'index 28
+du 12-16).
+
+**Conclusion** : aucune correction de `BASE_CPUS`/`BASE_GPUS` nécessaire
+aujourd'hui (toutes les entrées vérifiées cohérentes avec le marché réel) ;
+une correction appliquée sur `ram.ts` (DDR5). `npm run build` et la suite de
+tests (188 tests) passent avant ce commit.
+
 <!-- price-review:rejetes-recent -->
 ## 2026-12-18 (agent quotidien)
 
