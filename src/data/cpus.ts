@@ -300,10 +300,16 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 5 2600X',
     marque: 'AMD',
     socket: 'AM4',
-    min: 42,
-    moyen: 52,
-    max: 63,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-19 (vérification quotidienne IA) : base figée
+    // depuis le 08-25, le pipeline eBay a rejeté 90€ (+24.21% vs override
+    // 72.46€, jamais confronté à la base elle-même). 2 sources indépendantes
+    // du CPU seul : LeBonCoin (annonce "parfait état" 40€), eBay.fr (annonce
+    // occasion ~43.27€). min ramené de 42 à 38€, moyen de 52 à 48€, max
+    // inchangé (63 -> 60, écart mineur, dans la tolérance).
+    min: 38,
+    moyen: 48,
+    max: 60,
+    dateMaj: '2026-12-19',
     faciliteRevente: 0.55,
     decoteAnciennete: 0.9,
     tier: 2,

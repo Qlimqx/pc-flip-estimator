@@ -1069,10 +1069,20 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RX 6600',
     marque: 'AMD',
     vramGo: 8,
-    min: 155,
-    moyen: 185,
-    max: 215,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-19 (vérification quotidienne IA) : base figée
+    // depuis le 08-24, jamais réévaluée alors que l'override eBay (effectif
+    // 275.95€, 6 échantillons, maj 12-17) s'en est nettement écarté. Prix
+    // neuf actuel (comparateur-gamer.fr/Amazon.fr, 460-612€) implique via le
+    // ratio 0.7 une occasion ~322-428€, cohérent en direction avec
+    // l'override mais sans annonce LeBonCoin peer-to-peer directe trouvée ce
+    // jour (confiance modérée) -- correction prudente sous le niveau de
+    // l'override plutôt qu'un alignement complet. moyen relevé de 185 à
+    // 235€ (min 155->210, max 215->270), à reconfirmer via une recherche
+    // LeBonCoin directe au prochain passage sur ce composant.
+    min: 210,
+    moyen: 235,
+    max: 270,
+    dateMaj: '2026-12-19',
     faciliteRevente: 0.68,
     decoteAnciennete: 0.97,
     tier: 3,
@@ -1503,10 +1513,19 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 4070',
     marque: 'NVIDIA',
     vramGo: 12,
-    min: 390,
-    moyen: 430,
-    max: 470,
-    dateMaj: '2026-10-19',
+    // Corrigé le 2026-12-19 (vérification quotidienne IA) : base figée
+    // depuis le 10-19, le pipeline eBay a rejeté 912.55€ (outlier, non
+    // corroboré). 2 sources indépendantes trouvent un marché d'occasion
+    // nettement au-dessus de l'ancienne base (carte discontinuée, pénurie
+    // GDDR6/VRAM) : LDLC occasion (RTX 4070 Windforce OC, "dernier prix"
+    // 629.95€) et Rakuten.fr marketplace occasion (MSI Ventus 2X 12G OC dès
+    // 499.99€, Founders Edition dès 540€). min relevé de 390 à 420€, moyen
+    // de 430 à 510€ (prudent, sous le milieu 500-630 observé), max de 470 à
+    // 620€ (sous le prix LDLC canal garanti, qui inclut une prime logique).
+    min: 420,
+    moyen: 510,
+    max: 620,
+    dateMaj: '2026-12-19',
     faciliteRevente: 0.88,
     decoteAnciennete: 1.03,
     tier: 5,

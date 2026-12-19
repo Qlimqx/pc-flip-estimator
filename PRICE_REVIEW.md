@@ -4769,6 +4769,97 @@ recherche web réelle multi-sources. Curseur de rotation Priorité 2
 avancé à l'index 28 dans `verification-cursor.json`. Build (`npm run
 build`) et suite de tests (`npm test`, 188 tests) passent après les
 2 corrections.
+
+### Vérifié par agent IA le 2026-12-19
+
+**Priorité 1** : la section "### Rejetés" la plus récente ("##
+2026-12-18 (agent quotidien)" ci-dessous) listait 44 entrées, un
+volume inhabituellement élevé (vs ~25-45 les jours précédents). Les 44
+ont été traitées via 6 agents de recherche web indépendants en
+parallèle (LeBonCoin via WebSearch, eBay.fr/.de, Amazon.fr occasion,
+LDLC/TopAchat/Materiel.net/Rue du Commerce/Grosbill pour le neuf),
+chacun avec sanity-check neuf×0,7 vs occasion directe. **1 entrée
+(`Intel Core i7-6700` non-K) reste hors périmètre** : elle vit dans
+`src/data/agent/addedCpus.json` (ajoutée par l'autre automatisme,
+hors `BASE_CPUS`), non traitée par cette routine — comme déjà noté le
+12-16 pour la même entrée.
+
+**3 corrections appliquées** (comparaison faite contre `BASE_CPUS`/
+`BASE_GPUS`, pas contre l'override effectif quand il existe — c'est la
+base qui est du ressort de cette routine) :
+
+- `rtx-4070` (gpu) : **390/430/470€ → 420/510/620€** (dateMaj
+  2026-12-19) — carte discontinuée, pénurie GDDR6/VRAM confirmée ; 2
+  sources indépendantes situent l'occasion nettement au-dessus de
+  l'ancienne base : LDLC occasion (RTX 4070 Windforce OC, "dernier
+  prix" 629,95€) et Rakuten.fr marketplace occasion (MSI Ventus 2X 12G
+  OC dès 499,99€, Founders Edition dès 540€). Base figée depuis le
+  10-19, jamais réévaluée individuellement.
+- `rx-6600` (gpu) : **155/185/215€ → 210/235/270€** (dateMaj
+  2026-12-19) — base figée depuis le 08-24, très en retard sur
+  l'override eBay déjà actif (275,95€ effectif, 6 échantillons, maj
+  12-17). Prix neuf actuel (comparateur-gamer.fr/Amazon.fr, 460-612€)
+  implique via le ratio 0,7 une occasion ~322-428€, cohérent en
+  direction avec l'override mais sans annonce LeBonCoin peer-to-peer
+  directe trouvée aujourd'hui (confiance modérée) — correction prudente
+  sous le niveau de l'override, à reconfirmer au prochain cycle avec
+  une recherche LeBonCoin directe.
+- `AMD Ryzen 5 2600X` (cpu, `ryzen-5-2600x`) : **42/52/63€ →
+  38/48/60€** (dateMaj 2026-12-19) — 2 sources indépendantes (LeBonCoin
+  "parfait état" 40€, eBay.fr ~43,27€) situent le marché légèrement
+  sous l'ancienne base (écart mineur, sous le seuil de churn habituel
+  mais appliqué par souci de cohérence avec les sources trouvées).
+
+**40 entrées confirmées correctes, aucun changement** (BASE déjà
+cohérente avec le marché réel trouvé, écart <15% ou dans la logique
+"prix de rachat toujours sous le prix de vente privée" pour les GPU
+très anciens) : `ryzen-9-5900x`, `ryzen-5-3600`, `ryzen-5-3600x`,
+`ryzen-7-3800x`, `ryzen-5-2600`, `ryzen-7-2700x`, `i7-10700kf`,
+`i5-3570k`, `rtx-4070-super`, `rtx-4060-ti`, `rtx-5080`, `rtx-3080-ti`,
+`rtx-3090`, `rtx-3060`, `rtx-3060-ti`, `rtx-3070`, `rtx-3070-ti`,
+`rx-7800-xt`, `rx-9070-xt`, `rtx-3050`, `rtx-2070-super`,
+`gtx-1660-ti`, `rx-5700-xt`, `rtx-2080-ti`, `gtx-1070`, `gtx-1650`,
+`gtx-1070-ti`, `gtx-1080`, `gtx-1080-ti`, `rx-590`, `rx-570`, `gtx-980`,
+`gtx-960`, `gtx-750-ti`, `gtx-760`, `gtx-660`, `gtx-670`, `gtx-680`,
+`r9-270x`, `gtx-560-ti`. Dans tous les cas, les valeurs eBay "rejetées"
+par le pipeline (écarts de +3,6% à +500%) se sont révélées non
+corroborées par la recherche indépendante (bundles, annonces neuves/
+pro mal filtrées, variantes haut de gamme, ou cartes modifiées
+22Go VRAM pour `rtx-2080-ti`) — le rejet automatique à 60% a bien
+fonctionné dans tous les cas examinés.
+
+**Point de vigilance (hors périmètre, overrides potentiellement
+surévalués par rapport au marché réel observé aujourd'hui, à
+signaler pour le pipeline eBay/une intervention manuelle, non touché
+par cette routine)** : `rtx-3060-ti` (override effectif 424,9€ vs
+marché pair-à-pair ~190-250€ trouvé), `rtx-3070` (override 409,6€ vs
+~250-350€ trouvé, déjà signalé le 12-16), `gtx-1070` (override 152,85€
+vs ~72-100€ trouvé, déjà en partie signalé).
+
+**Priorité 2 (rotation matériel récent)** : **non traitée aujourd'hui**
+— la Priorité 1 (44 entrées, volume inhabituel) a consommé l'intégralité
+du budget journalier habituel (~20-25 entrées). `verification-cursor.json`
+laissé inchangé (`lastIndex: 28`, 2026-12-16) : aucun composant de la
+liste réduite Priorité 2 n'a été traité aujourd'hui, le curseur ne doit
+donc pas avancer.
+
+**RAM et stockage** : vérification rapide (quelques recherches web)
+contre le marché FR mi-décembre 2026. DDR5 (relevé hier à 13€/Go)
+reste cohérent avec les kits 32Go observés aujourd'hui dans la
+fourchette 400-500€+ (plusieurs sources, Samsung +20% sur le prix
+contractuel DRAM au T4 2026). NAND/SSD : le spot NAND a commencé à
+baisser début décembre (TrendForce, -20% sur une semaine début
+décembre) mais cette baisse ne s'est pas encore répercutée sur les prix
+de détail SSD/NVMe selon les sources consultées — `ddr4`, `ddr5`,
+`ssd`, `nvme`, `hdd` laissés **inchangés**, aucune divergence >20%
+détectée.
+
+**Bilan du jour** : 3 corrections appliquées (`rtx-4070`, `rx-6600`,
+`ryzen-5-2600x`), 40 entrées confirmées sans changement, 1 entrée hors
+périmètre (`i7-6700`). Priorité 2 non traitée (budget consommé par une
+Priorité 1 exceptionnellement large). RAM/stockage vérifiés rapidement,
+inchangés. Build (`npm run build`) et suite de tests (`npm test`, 188
+tests) passent après les 3 corrections.
 ## 2026-12-17 (agent quotidien)
 
 ### Rejetés (écart trop important, valeur inchangée)
