@@ -1,17 +1,17 @@
 {
   "hdd": {
-    "prixParGo": 0.037,
-    "dateMaj": "2026-12-18",
-    "sampleCount": 33
+    "prixParGo": 0.033,
+    "dateMaj": "2026-12-19",
+    "sampleCount": 29
   },
   "nvme": {
-    "prixParGo": 0.149,
-    "dateMaj": "2026-12-18",
-    "sampleCount": 38
+    "prixParGo": 0.17,
+    "dateMaj": "2026-12-19",
+    "sampleCount": 42
   },
   "ssd": {
     "prixParGo": 0.157,
-    "dateMaj": "2026-12-18",
-    "sampleCount": 58
+    "dateMaj": "2026-12-19",
+    "sampleCount": 60
   }
 }
