@@ -939,10 +939,15 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 2060 Super',
     marque: 'NVIDIA',
     vramGo: 8,
-    min: 130,
-    moyen: 160,
-    max: 190,
-    dateMaj: '2026-10-25',
+    // Corrigé le 2026-12-20 (vérification quotidienne IA) : 3 sources
+    // convergent au-dessus de l'ancien moyen (160€) : LeBonCoin (carte seule
+    // 180€, Ventus 12G OC 189€) et resaleprices.com (moyenne ~173€, 98
+    // annonces). min relevé de 130 à 140€, moyen de 160 à 175€, max de 190 à
+    // 205€.
+    min: 140,
+    moyen: 175,
+    max: 205,
+    dateMaj: '2026-12-20',
     faciliteRevente: 0.65,
     decoteAnciennete: 0.93,
     tier: 3,
@@ -1199,10 +1204,17 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 3070',
     marque: 'NVIDIA',
     vramGo: 8,
-    min: 230,
-    moyen: 260,
-    max: 292,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-20 (vérification quotidienne IA) : base figée depuis
+    // le 08-24 (~4 mois). 3 sources indépendantes convergent nettement
+    // au-dessus de l'ancien moyen (260€) : xyrotek.com (cote LeBonCoin FR du
+    // 11/11/2026, médiane 310€, fourchette centrale 300-335€ sur 15
+    // annonces), pcprice.watch (médiane ventes conclues eBay ~290€) et
+    // resaleprices.com (moyenne ~297€, 296 annonces, maj 01/12/2026). min
+    // relevé de 230 à 260€, moyen de 260 à 295€, max de 292 à 330€.
+    min: 260,
+    moyen: 295,
+    max: 330,
+    dateMaj: '2026-12-20',
     faciliteRevente: 0.78,
     decoteAnciennete: 0.98,
     tier: 4,
@@ -1500,10 +1512,20 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RX 7800 XT',
     marque: 'AMD',
     vramGo: 16,
-    min: 375,
-    moyen: 410,
-    max: 448,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-20 (vérification quotidienne IA) : base figée depuis
+    // le 08-24 (~4 mois). Carte quasi introuvable en neuf depuis l'été 2025
+    // (derniers prix neuf connus 520-600€), la rareté a tiré l'occasion
+    // nettement à la hausse -- 3 sources indépendantes : flipdeal.fr
+    // (médiane LeBonCoin 580€, Vinted 630€, déc. 2026), racingtech.fr
+    // (médiane 550€ sur 77 annonces/30j, fourchette centrale 490-650€) et
+    // pcprice.watch (médiane ventes conclues eBay ~499€ sur 77 ventes/90j).
+    // moyen porté à 510€ (prudent, entre la médiane ventes conclues et les
+    // demandées FR, sous le bas de la fourchette neuf 520€) plutôt qu'aligné
+    // sur le haut de fourchette. min relevé de 375 à 440€, max de 448 à 590€.
+    min: 440,
+    moyen: 510,
+    max: 590,
+    dateMaj: '2026-12-20',
     faciliteRevente: 0.72,
     decoteAnciennete: 1.0,
     tier: 4,

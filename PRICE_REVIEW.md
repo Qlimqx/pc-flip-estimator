@@ -5111,3 +5111,24 @@ tests) passent après les 3 corrections.
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 39.18€ → 39.18€ (45% vs référence)
+
+
+### Vérifié par agent IA le 2026-12-20
+
+Vérification manuelle (recherche web réelle, multi-sources, 4 agents en parallèle) de 20 entrées selon la méthodologie habituelle : priorité absolue aux fiches les plus anciennes (dateMaj 2026-08-24/25, ~4 mois sans vérification) parmi les "Rejetés" eBay listés ci-dessus et les fiches d'octobre 2026 flaggées par le même pipeline, puis rotation `verification-cursor.json` sur le matériel récent (index 28 → 34).
+
+**Confirmées correctes (aucun changement, valeur déjà cohérente avec le marché -- les rejets eBay correspondants restent du bruit connu, contamination bundle/variante) :**
+rtx-4060-ti, gtx-1660-ti, gtx-1660, ryzen-5-2600, i5-3570k, ryzen-5-3600x, ryzen-5-3600, ryzen-9-5950x, rtx-3080-ti, rx-5700-xt, gtx-960, rtx-2080, i5-13400f, i5-12600k, i7-12700k, i9-12900k, i9-12900ks
+
+**Corrigées :**
+- **rtx-3070** (gpu) : moyen 260€ → 295€ (min 230→260, max 292→330). Base figée depuis le 08-24. Sources : xyrotek.com (cote LeBonCoin FR du 11/11/2026, médiane 310€), pcprice.watch (médiane ventes conclues eBay ~290€), resaleprices.com (moyenne ~297€, 296 annonces, maj 01/12/2026).
+- **rx-7800-xt** (gpu) : moyen 410€ → 510€ (min 375→440, max 448→590). Base figée depuis le 08-24 ; carte quasi introuvable en neuf depuis l'été 2025, rareté tirant l'occasion à la hausse. Sources : flipdeal.fr (médiane LeBonCoin 580€, Vinted 630€), racingtech.fr (médiane 550€/77 annonces/30j), pcprice.watch (médiane ventes conclues eBay ~499€/77 ventes/90j).
+- **rtx-2060-super** (gpu) : moyen 160€ → 175€ (min 130→140, max 190→205). Sources : LeBonCoin (carte seule 180€, Ventus 12G OC 189€), resaleprices.com (moyenne ~173€, 98 annonces).
+
+**Signal insuffisant pour corriger aujourd'hui (à revérifier) :** ryzen-9-5950x (moyen 280€ ~15% au-dessus de la médiane eBay.de observée ~243€, mais aucune source LeBonCoin FR directe, confiance modérée), rx-5700-xt (signal ~10-18% sous la base mais non confirmé par 2 sources fortes), i5-13400f/i7-12700k/i9-12900k (signaux neuf dispersés ou contradictoires selon la source, aucune annonce occasion directe exploitable).
+
+**RAM/stockage (point C) :** vérification légère effectuée (ddr4, ssd SATA). ddr4 cohérent (LeBonCoin/Rakuten ~60-95€ pour 16Go, médiane ~80-88€, vs formule actuelle 5,5€/Go = 88€). ssd cohérent (Amazon occasion SATA 1To 107€ vs implicite actuel 115€, écart ~7%). ddr5 non re-vérifié (dernière vérif 2026-12-18, trop récente). nvme : aucune donnée occasion directe trouvée aujourd'hui, inchangé par défaut. hdd non vérifié aujourd'hui (hors périmètre de la vérification légère du jour). Aucune modification.
+
+**Priorité 1 restante, non retraitée aujourd'hui au-delà des fiches ci-dessus (ryzen-5-3600 et ryzen-5-3600x ont déjà été vérifiées ci-dessus) :** RX 7600, RTX 5080, RTX 3060, RTX 3060 Ti, RTX 3070 Ti, RX 9070 XT, RTX 3050, AMD Ryzen 7 3800X, RTX 2060, RTX 3090, RTX 2070 Super, AMD Ryzen 5 2600X, AMD Ryzen 7 2700X, Intel Core i7-10700KF, RTX 2080 Ti, GTX 1650, GTX 1070, GTX 1070 Ti, GTX 1080, GTX 1080 Ti, RX 590, RX 570, GTX 980, Intel Core i7-6700 (composant ajouté par l'agent, hors BASE_CPUS), GTX 750 Ti, GTX 760, GTX 660, GTX 670, R9 270X, GTX 560 Ti -- la plupart ont une `dateMaj` récente (novembre/décembre 2026, déjà vérifiées lors de cycles précédents), les rejets eBay répétés sur ces entrées sont un bruit connu (contamination bundle/variante) déjà documenté. À reprendre en priorité si une fiche reste rejetée avec une `dateMaj` ancienne lors d'un prochain cycle.
+
+`npm run build` et `npm test` (188 tests) passent après les 3 corrections.
