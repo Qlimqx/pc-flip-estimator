@@ -3,7 +3,7 @@
     "min": 26.7,
     "moyen": 34.9,
     "max": 56.99,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 6,
     "rawCount": 6
   },
@@ -11,7 +11,7 @@
     "min": 52.7,
     "moyen": 65,
     "max": 83.9,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 5,
     "rawCount": 7
   },
@@ -19,7 +19,7 @@
     "min": 5.1,
     "moyen": 6,
     "max": 6.9,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 13,
     "rawCount": 32
   },
@@ -27,7 +27,7 @@
     "min": 9.18,
     "moyen": 10.8,
     "max": 12.42,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 20,
     "rawCount": 50
   },
@@ -35,7 +35,7 @@
     "min": 9.18,
     "moyen": 10.8,
     "max": 12.42,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 15,
     "rawCount": 47
   },
@@ -43,7 +43,7 @@
     "min": 16.11,
     "moyen": 18.95,
     "max": 21.79,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 16,
     "rawCount": 48
   },
@@ -51,7 +51,7 @@
     "min": 26.7,
     "moyen": 41.28,
     "max": 42.59,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 7,
     "rawCount": 12
   },
@@ -75,7 +75,7 @@
     "min": 18.27,
     "moyen": 21.5,
     "max": 24.73,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 10,
     "rawCount": 16
   },
@@ -83,7 +83,7 @@
     "min": 22.05,
     "moyen": 25.94,
     "max": 29.83,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 28
   },
@@ -91,47 +91,47 @@
     "min": 27.91,
     "moyen": 32.84,
     "max": 37.77,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 9,
-    "rawCount": 25
+    "rawCount": 26
   },
   "i5-6500": {
-    "min": 20.03,
-    "moyen": 23.57,
-    "max": 27.11,
-    "dateMaj": "2026-12-19",
+    "min": 21.73,
+    "moyen": 25.57,
+    "max": 29.41,
+    "dateMaj": "2026-12-20",
     "sampleCount": 26,
-    "rawCount": 49
+    "rawCount": 48
   },
   "i5-6600k": {
     "min": 24,
     "moyen": 36.26,
     "max": 52.7,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 10,
     "rawCount": 17
   },
   "i5-7500": {
-    "min": 51.36,
-    "moyen": 60.42,
-    "max": 69.48,
-    "dateMaj": "2026-12-19",
+    "min": 50.32,
+    "moyen": 59.2,
+    "max": 68.08,
+    "dateMaj": "2026-12-20",
     "sampleCount": 12,
-    "rawCount": 31
+    "rawCount": 30
   },
   "i5-7600k": {
     "min": 43.83,
     "moyen": 51.56,
     "max": 59.29,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 9,
-    "rawCount": 15
+    "rawCount": 14
   },
   "i5-8400": {
     "min": 42.3,
     "moyen": 48.85,
     "max": 85.49,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 6,
     "rawCount": 13
   },
@@ -139,7 +139,7 @@
     "min": 33.98,
     "moyen": 38.55,
     "max": 56.71,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 10,
     "rawCount": 20
   },
@@ -147,7 +147,7 @@
     "min": 47.5,
     "moyen": 54.58,
     "max": 65,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 6,
     "rawCount": 7
   },
@@ -155,7 +155,7 @@
     "min": 54.78,
     "moyen": 69.35,
     "max": 80.56,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 8
   },
@@ -163,7 +163,7 @@
     "min": 63.23,
     "moyen": 74.39,
     "max": 85.55,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 9,
     "rawCount": 14
   },
@@ -176,10 +176,10 @@
     "rawCount": 5
   },
   "i7-3770k": {
-    "min": 57.12,
+    "min": 47.24,
     "moyen": 73.14,
     "max": 92.22,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 5,
     "rawCount": 6
   },
@@ -195,7 +195,7 @@
     "min": 70.54,
     "moyen": 72.47,
     "max": 128.49,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 5,
     "rawCount": 6
   },
@@ -219,7 +219,7 @@
     "min": 103.57,
     "moyen": 109.19,
     "max": 224.42,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 5,
     "rawCount": 16
   },
@@ -235,15 +235,15 @@
     "min": 218.78,
     "moyen": 257.39,
     "max": 296,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 5,
     "rawCount": 8
   },
   "i9-9900k": {
     "min": 231.59,
-    "moyen": 360.74,
+    "moyen": 362.29,
     "max": 507.51,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 6,
     "rawCount": 6
   },
@@ -251,7 +251,7 @@
     "min": 31.9,
     "moyen": 31.9,
     "max": 47.5,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 5,
     "rawCount": 9
   },
@@ -259,7 +259,7 @@
     "min": 42.32,
     "moyen": 48.25,
     "max": 73.5,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 6,
     "rawCount": 11
   },
@@ -267,7 +267,7 @@
     "min": 31.9,
     "moyen": 47.5,
     "max": 67.26,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 10
   },
@@ -299,7 +299,7 @@
     "min": 68.3,
     "moyen": 92.53,
     "max": 105.59,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 5
   },
@@ -307,7 +307,7 @@
     "min": 103.66,
     "moyen": 120.3,
     "max": 146.3,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 5
   },
@@ -323,7 +323,7 @@
     "min": 93.26,
     "moyen": 116.95,
     "max": 204.53,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 8,
     "rawCount": 8
   },
@@ -339,7 +339,7 @@
     "min": 152.39,
     "moyen": 179.95,
     "max": 198.3,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 5
   },
@@ -379,7 +379,7 @@
     "min": 151.4,
     "moyen": 174.55,
     "max": 180,
-    "dateMaj": "2026-12-19",
+    "dateMaj": "2026-12-20",
     "sampleCount": 4,
     "rawCount": 7
   },
