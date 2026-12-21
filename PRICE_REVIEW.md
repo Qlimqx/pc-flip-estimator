@@ -8,6 +8,126 @@ coup d'œil avant de faire confiance au chiffre pour une décision d'achat.
 
 *Les sections de plus de 30 jours sont archivées dans `docs/price-review-archive/AAAA-MM.md`.*
 
+### Vérifié par agent IA le 2026-12-21
+
+**Note préalable (incohérence relevée dans le rapport du pipeline)** : le
+rapport agent du jour (`agent-data/reports/2026-12-21.md`, section
+"Avertissements"/"Rejetés") affiche pour plusieurs entrées (ex. `RTX 2080` :
+"290.86€ conservé... +25.04%") une valeur et un écart calculés contre le
+prix **effectif** (base + override déjà appliqué), alors que le rapport JSON
+authoritatif (`agent-data/reports/2026-12-21.json`, `manualReview`) et la
+vraie décision de rejet (`scripts/agent/lib/verify.mjs`, `decidePrice`)
+utilisent bien `entry.baseMoyen` (ex. `RTX 2080` : 185€ -> 363.7€, +97%,
+rejeté). Cause identifiée : `scripts/agent/run.mjs` ligne ~458 construit le
+texte Markdown de la section "Rejetés" avec `effective` au lieu de
+`entry.baseMoyen`/`decision.reason` -- bug d'affichage uniquement (la vraie
+décision protège bien la base), mais qui rend le Markdown trompeur pour un
+lecteur humain. J'ai donc travaillé Priorité 1 à partir du JSON (fiable),
+pas du Markdown affiché plus haut dans ce fichier. Hors de mon périmètre de
+correction (code du pipeline) -- signalé à l'utilisateur.
+
+**Priorité 1** : les 44 entrées BASE_CPUS/BASE_GPUS de la section "Rejetés"
+du jour (hors `ram:ddr3` et `cpu:i7-6700`, ce dernier étant un composant
+ajouté par l'agent lui-même via `addedCpus.json`, hors périmètre) ont toutes
+été vérifiées par recherche web réelle, réparties sur 4 agents en parallèle
+(LeBonCoin via WebSearch, Vinted, eBay.fr/.de, Rakuten/touslesprix.com
+occasion, LDLC/Cowcotland/comparateur-gamer.fr/gpuprix.com pour le neuf et
+la presse tech pour le contexte pénurie mémoire).
+
+**Entrées confirmées correctes, aucun changement (39)** -- écart eBay
+(souvent 1,7x-5x la base) jugé être un artefact de prix demandés
+aberrants/mauvais classement (bundle, variante supérieure, scalper), sans
+corroboration indépendante suffisante : `rx-550`, `gtx-680`, `rtx-4060-ti`,
+`rtx-5080`, `rtx-3060`, `rtx-3060-ti`, `rtx-3070`, `rtx-3070-ti`,
+`rx-7800-xt`, `rx-9070-xt`, `ryzen-7-3800x`, `rtx-3050`, `rx-7600`,
+`rtx-3090`, `rtx-2070-super`, `gtx-1660-ti`, `rtx-2080`, `ryzen-5-2600`,
+`ryzen-5-2600x`, `ryzen-7-2700x`, `i7-10700kf`, `gtx-1660`, `rx-5700-xt`,
+`rtx-2080-ti`, `ryzen-5-1600`, `gtx-1070`, `gtx-1080`, `gtx-1080-ti`,
+`rx-590`, `rx-570`, `gtx-980`, `gtx-960`, `gtx-750-ti`, `i5-3570k`,
+`gtx-760`, `gtx-670`, `gtx-660`, `r9-270x`, `gtx-560-ti`.
+
+**Corrections rejetées malgré un verdict CORRIGE d'un agent de recherche
+(2)** -- en croisant avec l'historique déjà documenté dans `gpus.ts`,
+j'ai rejeté 2 des 7 corrections initialement proposées car elles
+auraient réintroduit une erreur déjà identifiée et corrigée lors de
+cycles précédents :
+- `gtx-1650` : correction proposée [75,105,140] basée sur LeBonCoin Asus
+  TUF 135€ + Mon7up 110€ + Cdiscount reconditionné 118-190€ -- mais le
+  commentaire du 2026-12-04 dans `gpus.ts` documente explicitement que
+  l'annonce Asus TUF 135€ est un outlier premium non représentatif (3
+  sources indépendantes resaleprices.com/jawa.gg/bestvaluegpu.com situent
+  le marché réel à 65-85€), et celui du 12-12 confirme une médiane réelle
+  65-79€ "hors ASUS TUF premium à 135€". Cdiscount reconditionné est un
+  prix pro/reconditionné, pas occasion pair-à-pair. Valeur actuelle
+  [50,68,90] maintenue.
+- `gtx-1070-ti` : correction proposée [100,130,165] basée sur 2 annonces
+  Rakuten/touslesprix.com (150€ chacune) -- mais cela inverserait la
+  hiérarchie de prix déjà établie et documentée (commentaire du 11-15,
+  "1070 (88) < 1070 Ti (98) < 1080 (122)") : 130€ dépasserait le 1080
+  (122€ confirmé stable aujourd'hui), ce qui est incohérent (le 1070 Ti est
+  une carte inférieure au 1080). Source Rakuten/touslesprix.com non datée,
+  jugée insuffisamment fiable pour casser cette cohérence. Valeur actuelle
+  [85,98,118] maintenue.
+
+**Corrections appliquées (3)** :
+- `ryzen-5-3600` (cpu) : 40/58/75€ -> 50/78/100€ (dateMaj 2026-12-21).
+  Sources : LeBonCoin annonces directes 75€ et 100€ (convergentes avec le
+  prix eBay 97,92€, qui n'était donc pas un artefact ici) ; presse tech
+  (Notebookcheck, TechRadar, PCGamer, TechSpot, Heise) documentant la
+  hausse des CPU AM4/DDR4 fin 2026 (demande reportée depuis la pénurie
+  DDR5).
+- `ryzen-5-3600x` (cpu) : 48/60/75€ -> 58/85/110€ (dateMaj 2026-12-21).
+  Sources : Vinted 80€ "très bon état" ; même dynamique macro que le 3600
+  (SKU jumeau).
+- `rtx-3080-ti` (gpu) : 415/480/545€ -> 450/560/680€ (dateMaj 2026-12-21).
+  Sources : LeBonCoin cluster 400-650€ ; eBay.de pro 590€ ; presse FR/UK
+  (Clubic, Fnac, Cowcotland, Notebookcheck/CeX) confirmant une pénurie
+  GDDR/DRAM ayant fait grimper les GPU courant 2026. Hiérarchie vérifiée :
+  reste au-dessus du RTX 3080 (430€, confirmé stable le même jour).
+
+**RAM/stockage** : vérification légère (quelques requêtes web). Contexte
+confirmé par la presse (Tom's Hardware : +221,5% sur un an pour un SSD
+grand public ; TrendForce : hausses contractuelles NAND +85-90% T1 2026,
+léger reflux spot début décembre mais pas encore répercuté en boutique).
+Le pipeline eBay a mesuré aujourd'hui ssd +37% et nvme +55% vs base
+(0,115€/Go), cohérent avec ce contexte, et ma recherche ponctuelle
+(Rakuten occasion NVMe 1To 109€, eBay.fr 182,90€) ne contredit pas ces
+niveaux -- mais je n'ai pas trouvé de données LeBonCoin occasion propres
+(pair-à-pair) pour corroborer avec la rigueur à 2 sources exigée pour un
+changement >20-30% de la formule de base. `ddr4` mesuré en baisse (-13%,
+4,77€/Go) par le pipeline, dans la tolérance, non recoupé indépendamment.
+`ddr3` rejeté par le pipeline (+128%), cohérent avec le bruit habituel sur
+un composant de niche à faible liquidité. **Aucune formule modifiée
+aujourd'hui** (`ram.ts`/`storage.ts` inchangés) -- à revérifier avec un
+échantillon LeBonCoin direct dès que possible, le signal macro est fort.
+
+**⚠️ Bug confirmé toujours présent (masquage base/override sans
+comparaison de date)** : déjà identifié et documenté le 2026-12-18
+ci-dessous. Revérifié aujourd'hui dans le code (`src/data/cpus.ts` ligne
+~1580, `src/data/gpus.ts` ligne ~1913 : `CPUS`/`GPUS` appliquent
+l'override dès qu'il existe, sans comparer `override.dateMaj` à
+`baseDateMaj`) et dans les données : au moins 6 entrées affichent encore
+sur le site une valeur d'override strictement **plus ancienne** que la
+base déjà corrigée, et donc masquent une correction plus récente et mieux
+sourcée : `i5-10400f` (base 75€ du 10-23 vs override 114,12€ du 10-06,
++52%), `ryzen-7-3800x` (base 85€ du 11-25 vs override 182,70€ du 10-23,
++115%), `ryzen-7-7700` (base 180€ du 10-11 vs override 376,56€ du 10-10,
++109%), `ryzen-7-9700x` (base 205€ du 10-13 vs override 410,87€ du 10-02,
++100%), `gtx-1070` (base 88€ du 11-15 vs override 152,85€ du 10-18,
++74%), `gtx-1080` (base 122€ du 11-17 vs override 221,77€ du 11-16,
++82%). Toujours hors de mon périmètre (fonction de fusion dans
+`cpus.ts`/`gpus.ts`, ou logique du pipeline dans `scripts/agent/`) --
+re-signalé à l'utilisateur par notification, 3 jours après le premier
+signalement, sans correction constatée depuis.
+
+**Priorité 2** : non traitée aujourd'hui, budget entièrement consommé par
+la Priorité 1 (44 entrées) -- `verification-cursor.json` inchangé (toujours
+à l'index 34 du 12-20).
+
+**Conclusion** : 3 corrections appliquées sur `BASE_CPUS`/`BASE_GPUS`
+(`ryzen-5-3600`, `ryzen-5-3600x`, `rtx-3080-ti`). `npm run build` et la
+suite de tests (188 tests) passent avant ce commit.
+
 ### Vérifié par agent IA le 2026-11-13
 
 **Note préalable** : au démarrage de cette session, deux commits

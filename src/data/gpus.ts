@@ -1305,10 +1305,15 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 3080 Ti',
     marque: 'NVIDIA',
     vramGo: 12,
-    min: 415,
-    moyen: 480,
-    max: 545,
-    dateMaj: '2026-10-07',
+    // Corrigé le 2026-12-21 : base figée depuis le 10-07. LeBonCoin (cartes
+    // seules demandées, cluster 400-650€) + eBay.de pro (590€) + presse
+    // FR/UK (Clubic, Fnac, Cowcotland, Notebookcheck/CeX) confirmant une
+    // pénurie GDDR/DRAM ayant fait grimper les GPU courant 2026 -- hausse
+    // réelle mais nettement en-deçà du prix eBay rejeté (889€, outlier).
+    min: 450,
+    moyen: 560,
+    max: 680,
+    dateMaj: '2026-12-21',
     faciliteRevente: 0.7,
     decoteAnciennete: 0.98,
     tier: 4,

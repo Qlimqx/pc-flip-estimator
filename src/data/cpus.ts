@@ -608,10 +608,13 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 5 3600X',
     marque: 'AMD',
     socket: 'AM4',
-    min: 48,
-    moyen: 60,
-    max: 75,
-    dateMaj: '2026-10-07',
+    // Corrigé le 2026-12-21 : annonce Vinted "très bon état" à 80€, cohérente
+    // avec la même dynamique de hausse AM4/DDR4 que le 3600 (demande
+    // soutenue par la pénurie DDR5, presse convergente).
+    min: 58,
+    moyen: 85,
+    max: 110,
+    dateMaj: '2026-12-21',
     faciliteRevente: 0.72,
     decoteAnciennete: 0.95,
     tier: 2,
@@ -755,10 +758,15 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 5 3600',
     marque: 'AMD',
     socket: 'AM4',
-    min: 40,
-    moyen: 58,
-    max: 75,
-    dateMaj: '2026-10-08',
+    // Corrigé le 2026-12-21 : annonces LeBonCoin directes à 75€ et 100€
+    // (convergentes avec le prix eBay 97,92€ rejeté à tort comme aberrant),
+    // corroborées par la presse (Notebookcheck, TechRadar, PCGamer,
+    // TechSpot, Heise) sur la hausse des CPU AM4/DDR4 fin 2026 (demande
+    // reportée depuis la pénurie DDR5).
+    min: 50,
+    moyen: 78,
+    max: 100,
+    dateMaj: '2026-12-21',
     faciliteRevente: 0.75,
     decoteAnciennete: 0.95,
     tier: 2,
