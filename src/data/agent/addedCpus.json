@@ -233,5 +233,73 @@
       "annoncesVues": 6,
       "vendeursDistincts": 5
     }
+  },
+  {
+    "id": "i5-7400",
+    "nom": "Intel Core i5-7400",
+    "marque": "Intel",
+    "min": 61.68,
+    "moyen": 72.56,
+    "max": 83.44,
+    "dateMaj": "2026-12-22",
+    "faciliteRevente": 0.35,
+    "decoteAnciennete": 0.8,
+    "tier": 2,
+    "socket": "LGA1151",
+    "agent": {
+      "ajouteLe": "2026-12-22",
+      "confiance": "moyenne",
+      "sources": [
+        "eBay Browse FR (annonces d'occasion, prix demandés)",
+        "en.wikipedia.org"
+      ],
+      "prixEstimeDepuisNeuf": false,
+      "prixSaisiParDemandeur": false,
+      "attributsEstimes": [
+        "tier",
+        "faciliteRevente",
+        "decoteAnciennete",
+        "socket"
+      ],
+      "voisinReference": "i7-4790k",
+      "echantillons": 17,
+      "prixNeufIndicatif": null,
+      "annoncesVues": 9,
+      "vendeursDistincts": 4
+    }
+  },
+  {
+    "id": "i3-4150",
+    "nom": "Intel Core i3-4150",
+    "marque": "Intel",
+    "min": 8.07,
+    "moyen": 9.49,
+    "max": 10.91,
+    "dateMaj": "2026-12-22",
+    "faciliteRevente": 0.2,
+    "decoteAnciennete": 0.65,
+    "tier": 1,
+    "socket": "LGA1150",
+    "agent": {
+      "ajouteLe": "2026-12-22",
+      "confiance": "moyenne",
+      "sources": [
+        "eBay Browse FR (annonces d'occasion, prix demandés)",
+        "en.wikipedia.org"
+      ],
+      "prixEstimeDepuisNeuf": false,
+      "prixSaisiParDemandeur": false,
+      "attributsEstimes": [
+        "tier",
+        "faciliteRevente",
+        "decoteAnciennete",
+        "socket"
+      ],
+      "voisinReference": "i3-4160",
+      "echantillons": 21,
+      "prixNeufIndicatif": null,
+      "annoncesVues": 7,
+      "vendeursDistincts": 6
+    }
   }
 ]
