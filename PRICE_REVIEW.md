@@ -8,6 +8,116 @@ coup d'œil avant de faire confiance au chiffre pour une décision d'achat.
 
 *Les sections de plus de 30 jours sont archivées dans `docs/price-review-archive/AAAA-MM.md`.*
 
+### Vérifié par agent IA le 2026-12-22
+
+**Priorité 1** : la section "### Rejetés" du jour (`## 2026-12-22 (agent quotidien)`,
+recoupée avec le JSON authoritatif `agent-data/reports/2026-12-22.json` ->
+`manualReview`, qui utilise bien `baseMoyen` contrairement au Markdown
+affiché plus haut -- voir le bug de masquage documenté plus bas) contient
+59 entrées : 57 `BASE_CPUS`/`BASE_GPUS` + `ram:ddr3` + `stockage:nvme`,
+moins `cpu:i7-6700` (composant ajouté par l'agent via `addedCpus.json`,
+hors `BASE_CPUS`, donc hors périmètre -- comme déjà noté le 12-21).
+
+**Entrées déjà vérifiées hier (2026-12-21) par recherche web réelle, base
+`BASE_CPUS`/`BASE_GPUS` strictement inchangée depuis (`git diff` vide sur
+`cpus.ts`/`gpus.ts` entre le commit du 12-21 et aujourd'hui) -> verdict
+reconduit tel quel, aucune nouvelle recherche (pas de raison de penser que
+le marché a bougé en 24h sur du matériel déjà jugé "bruit eBay, pas de
+signal réel") (40)** : `rtx-4060-ti`, `rtx-5080`, `rtx-3060`, `rtx-3060-ti`,
+`ryzen-5-3600`, `rtx-3070-ti`, `rx-7800-xt`, `rx-9070-xt`, `ryzen-7-3800x`,
+`rtx-3050`, `rx-7600`, `rtx-3090`, `rtx-2070-super`, `gtx-1660-ti`,
+`ryzen-5-2600`, `ryzen-5-2600x`, `ryzen-7-2700x`, `i7-10700kf`, `gtx-1660`,
+`rx-5700-xt`, `rtx-2080-ti`, `ryzen-5-1600`, `gtx-1650`, `gtx-1070`,
+`gtx-1070-ti`, `gtx-1080`, `gtx-1080-ti`, `rx-590`, `rx-570`, `gtx-980`,
+`gtx-960`, `rx-550`, `gtx-750-ti`, `i5-3570k`, `gtx-760`, `gtx-660`,
+`gtx-670`, `gtx-680`, `r9-270x`, `gtx-560-ti`.
+
+**Entrées fraîchement vérifiées aujourd'hui par recherche web réelle (16,
+réparties sur 4 agents en parallèle -- LeBonCoin via WebSearch, Vinted,
+eBay.fr/.de, forums spécialisés pour l'occasion ; LDLC/TopAchat/Grosbill/
+PriceSpy/Geizhals/comparateurs pour le neuf)** :
+
+- **Confirmées correctes, aucun changement (15)** : `ryzen-7-9800x3d`
+  (occasion LeBonCoin 340-400€, cohérent avec [310,355,400] malgré la
+  volatilité post-incident d'août -- surveillé en priorité du fait de
+  l'historique), `ryzen-7-9700x` (cluster LeBonCoin 179-230€, centre
+  ~205€, colle exactement à la base -- l'override eBay à 410,87€ reste un
+  artefact, voir bug de masquage ci-dessous), `ryzen-7-7700x`,
+  `ryzen-7-7700` (neuf×0,7 et cluster occasion encadrent la base à
+  ±15-20%), `ryzen-7-7800x3d`, `ryzen-7-5700x`, `ryzen-9-3900x` (LeBonCoin
+  FR moyenne ~173€ quasi identique à la base 172€ ; signal eBay.de plus
+  bas noté mais marché étranger secondaire, insuffisant seul), `i5-9400f`,
+  `i9-9900k`, `i7-2600k` (vérifié il y a 2 semaines avec 3 sources eBay,
+  revérification légère sans signal de changement), `gtx-570` (LeBonCoin
+  FR dans la fourchette actuelle ; un seul signal US isolé (resaleprices.com)
+  suggère un niveau plus haut, insuffisant pour corroborer seul -- à
+  resurveiller), `gtx-980-ti`, `gtx-1660-super`, `rx-580`.
+- **Examinée mais non corrigée (1)** : `rtx-2060` -- recherche du jour
+  (LeBonCoin + eBay.fr/.de) pointe vers un cluster un peu plus bas
+  (~130-135€) que la moyenne actuelle (155€), soit environ -13 à -16%,
+  à la limite de la tolérance ~15% retenue pour éviter le churn sur un
+  écart marginal ; aucun changement appliqué.
+- **Corrigée (1)** : `vega-56` (gpu) : 52/68/**84**€ -> 70/90/**125**€
+  (dateMaj 2026-12-22). Base figée depuis le 08-25 (4 mois), restée sous
+  le marché. 4 sources indépendantes convergentes pour la carte seule en
+  bon/très bon état : LeBonCoin ~80€ et ~99€ (Bayonne), Vinted (MSI Air
+  Boost 8G OC, "très bon état") 99€, eBay.de ~90€ et ~78€, consensus forum
+  Cowcotland "entre 80 et 100€" (MSI Air Boost). Une annonce LeBonCoin à
+  275€ écartée (outlier/possible bundle). Écart de +32% à la base,
+  justifiant la correction avec 4 sources (> seuil de 2 exigé au-delà de
+  30%).
+
+**RAM/stockage** : vérification légère (quelques requêtes web) ciblée sur
+`ddr4`, `ssd` et `nvme` (seuls flagués aujourd'hui par le pipeline ;
+`ddr3`/`ddr5`/`hdd` déjà revérifiés récemment -- 12-17/12-18). DDR4 16Go
+occasion LeBonCoin repéré à 95-100€, cohérent avec l'implicite actuel
+(16×5,5€/Go = 88€, écart ~8-14%, dans la tolérance) -> inchangé. NVMe 1To
+occasion (LeBonCoin/Rakuten) repéré à 100-115€, quasiment identique à
+l'implicite actuel (1000×0,115€/Go = 115€) -> inchangé, le rejet eBay du
+jour (+98%) est un artefact de prix demandés déjà documenté plusieurs fois
+dans `storage.ts`. SSD SATA : signal plus bruité (quelques annonces
+LeBonCoin "neuf" à 90-100€ pour du bas de gamme, en dessous de l'implicite
+occasion actuel de 115€, ce qui interrogerait sur le piège "occasion >=
+neuf" déjà corrigé plusieurs fois dans ce fichier) mais échantillon trop
+limité et non daté avec certitude pour justifier un changement sans
+corroboration supplémentaire -- **aucune formule RAM/stockage modifiée
+aujourd'hui**, à rapprocher d'un relevé LeBonCoin SSD SATA plus propre au
+prochain cycle.
+
+**⚠️ Bug de masquage base/override toujours présent, non corrigé après 2
+signalements précédents (2026-12-18, 2026-12-21)** : revérifié dans le code
+aujourd'hui (`src/data/cpus.ts` ligne 1580-1584, `CPUS = [...BASE_CPUS,
+...AGENT_CPUS].map(...)` applique `override` dès qu'il existe, sans
+comparer `override.dateMaj` à la date de la base -- même logique en
+l'état dans `gpus.ts`). Recensement complet aujourd'hui (script Node sur
+les deux fichiers de prix) : **12 composants** affichent actuellement sur
+le site une valeur d'override strictement plus ancienne que leur base déjà
+corrigée depuis, masquant une correction plus récente et mieux sourcée :
+CPU -- `i5-10400f` (base 2026-10-23 vs override 2026-10-06, 114,12€),
+`i7-4770k` (base 10-23 vs override 10-05, 46,45€), `ryzen-5-2600x` (base
+2026-12-19 vs override 2026-11-13, 72,46€), `ryzen-5-3600` (base 12-21 vs
+override 12-13, 85,71€), `ryzen-7-3800x` (base 11-25 vs override 10-23,
+182,7€), `ryzen-7-7700` (base 10-11 vs override 10-10, 376,56€),
+`ryzen-7-9700x` (base 10-13 vs override 10-02, 410,87€) ; GPU --
+`gtx-1070` (base 11-15 vs override 10-18, 152,85€), `gtx-1080` (base
+11-17 vs override 11-16, 221,77€), `rtx-2060-super` (base 12-20 vs
+override 12-04, 186,35€), `rtx-3060` (base 11-17 vs override 09-30,
+297,1€), `rtx-4090` (base 11-11 vs override 10-14, 2503,3€). Toujours hors
+de mon périmètre (fonction de fusion dans `cpus.ts`/`gpus.ts`, "moteur de
+calcul" et non donnée de prix) -- re-signalé par notification à
+l'utilisateur, 4 jours après le premier signalement, toujours sans
+correction constatée.
+
+**Priorité 2** : non traitée aujourd'hui, budget consacré en quasi-totalité
+à la Priorité 1 (59 entrées, dont 16 fraîchement recherchées) --
+`verification-cursor.json` inchangé (toujours à l'index 34 depuis le
+2026-12-20).
+
+**Conclusion** : 1 correction appliquée sur `BASE_GPUS` (`vega-56`).
+Aucune formule `ram.ts`/`storage.ts` modifiée. `npm install` (dépendances
+absentes au démarrage du conteneur), `npm run build` et la suite de tests
+(188 tests, 14 fichiers) passent avant ce commit.
+
 ### Vérifié par agent IA le 2026-12-21
 
 **Note préalable (incohérence relevée dans le rapport du pipeline)** : le

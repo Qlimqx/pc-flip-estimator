@@ -509,10 +509,16 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'Radeon Vega 56',
     marque: 'AMD',
     vramGo: 8,
-    min: 52,
-    moyen: 68,
-    max: 84,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-22 (vérification quotidienne IA) : base figée depuis
+    // le 08-25, restée sous le marché. 4 sources indépendantes convergentes
+    // pour la carte seule en bon/très bon état : LeBonCoin ~80€ et ~99€
+    // (Bayonne), Vinted (MSI Air Boost 8G OC, "très bon état") 99€, eBay.de
+    // ~90€ et ~78€, consensus forum Cowcotland "entre 80 et 100€" (MSI Air
+    // Boost). Une annonce LeBonCoin à 275€ écartée (outlier/possible bundle).
+    min: 70,
+    moyen: 90,
+    max: 125,
+    dateMaj: '2026-12-22',
     faciliteRevente: 0.35,
     decoteAnciennete: 0.82,
     tier: 2,
