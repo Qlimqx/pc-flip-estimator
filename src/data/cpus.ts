@@ -1160,10 +1160,15 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'Intel Core i5-13500',
     marque: 'Intel',
     socket: 'LGA1700',
-    min: 175,
-    moyen: 200,
-    max: 225,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-23 (vérification quotidienne IA) : base figée depuis
+    // le 08-25 (4 mois). Neuf introuvable chez LDLC/Materiel.net/TopAchat
+    // (fiches retirées depuis des années, sanity check neuf×0,7 inexploitable).
+    // 3 annonces LeBonCoin convergentes pour le CPU seul : 160€, 170€, 175€
+    // (moyenne ~168€), nettement sous l'ancien moyen (200€, -16%).
+    min: 150,
+    moyen: 170,
+    max: 195,
+    dateMaj: '2026-12-23',
     faciliteRevente: 0.72,
     decoteAnciennete: 1.0,
     tier: 4,
@@ -1273,14 +1278,23 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 9 7900X3D',
     marque: 'AMD',
     socket: 'AM5',
-    // Corrigé le 2026-10-30 : neuf confirmé 569,95€ (LDLC et Materiel.net,
-    // concordants), mais annonces LeBonCoin CPU seul (hors bundle) à 200€ et
-    // 300€ -- le ratio neuf×0,7 (~400€) ne colle pas, dépréciation accélérée
-    // typique d'un flagship X3D 2023 concurrencé par la génération 9000X3D.
-    min: 220,
-    moyen: 265,
-    max: 310,
-    dateMaj: '2026-10-30',
+    // Corrigé le 2026-12-23 (vérification quotidienne IA) : le neuf a
+    // nettement baissé depuis le 10-30 (569,95€ -> ~505-525€ actuellement,
+    // comparateur-gamer.fr 09/11 + Powerplanet, 2 sources indépendantes
+    // concordantes), ce qui rend l'ancienne logique "neuf×0,7 ne colle pas"
+    // obsolète : neuf×0,7 implique maintenant ~355-370€ d'occasion, bien
+    // au-dessus de l'ancien moyen (265€, -26 à -30% d'écart). Aucune annonce
+    // LeBonCoin peer-to-peer exploitable trouvée (une seule, vendeur pro à
+    // 803€, écartée comme outlier) ; plusieurs annonces eBay.de (vendeurs
+    // pro/stock, donc une marge au-dessus du pair-à-pair) convergent à
+    // 399-459€, cohérentes avec le haut du sanity check une fois la marge
+    // pro retirée. min/moyen/max relevés prudemment vers le bas de cette
+    // fourchette (pas le cluster eBay pro) faute de confirmation LeBonCoin
+    // directe -- à reconfirmer dès qu'une annonce particulier apparaît.
+    min: 300,
+    moyen: 355,
+    max: 410,
+    dateMaj: '2026-12-23',
     faciliteRevente: 0.75,
     decoteAnciennete: 1.05,
     tier: 5,

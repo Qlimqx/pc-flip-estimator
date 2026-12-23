@@ -8,6 +8,129 @@ coup d'œil avant de faire confiance au chiffre pour une décision d'achat.
 
 *Les sections de plus de 30 jours sont archivées dans `docs/price-review-archive/AAAA-MM.md`.*
 
+### Vérifié par agent IA le 2026-12-23
+
+**Priorité 1** : la section "### Rejetés" du jour (recoupée avec le JSON
+authoritatif `agent-data/reports/2026-12-23.json` -> `manualReview`, filtré
+sur `kind: "prix-rejete"`) contient 61 entrées : 58 `BASE_CPUS`/`BASE_GPUS`
++ `ram:ddr3` + `stockage:nvme` (traités en RAM/stockage plus bas), moins
+`cpu:i7-6700` (composant ajouté par l'agent, hors `BASE_CPUS`).
+
+**Entrées déjà vérifiées les 12-20/12-21/12-22 par recherche web réelle,
+base `BASE_CPUS`/`BASE_GPUS` strictement inchangée depuis -> verdict
+reconduit tel quel, aucune nouvelle recherche (55)** : `ryzen-7-9800x3d`,
+`ryzen-7-7800x3d`, `ryzen-7-5700x`, `rtx-4060-ti`, `rtx-5080`,
+`ryzen-7-9700x`, `rtx-3060`, `ryzen-7-7700x`, `ryzen-7-7700`, `rtx-3060-ti`,
+`ryzen-5-3600`, `rtx-3070-ti`, `rx-7800-xt`, `rx-9070-xt`, `ryzen-7-3800x`,
+`rtx-3050`, `rx-7600`, `ryzen-9-3900x`, `rtx-2060`, `rtx-3090`,
+`rtx-2070-super`, `gtx-1660-ti`, `ryzen-5-2600`, `ryzen-5-2600x`,
+`ryzen-7-2700x`, `i5-9400f`, `i7-10700kf`, `gtx-1660`, `rx-5700-xt`,
+`rtx-2080-ti`, `ryzen-5-1600`, `i9-9900k`, `gtx-1650`, `gtx-1070`,
+`gtx-1070-ti`, `gtx-1080`, `gtx-1080-ti`, `rx-580`, `rx-590`, `vega-56`,
+`rx-570`, `gtx-980`, `gtx-980-ti`, `gtx-960`, `rx-550`, `gtx-750-ti`,
+`i7-2600k`, `i5-3570k`, `gtx-760`, `gtx-660`, `gtx-670`, `gtx-680`,
+`r9-270x`, `gtx-560-ti`, `gtx-570`.
+
+**Entrées fraîchement vérifiées aujourd'hui par recherche web réelle (3,
+nouvellement apparues dans la liste "Rejetés" -- 2 agents en parallèle,
+LeBonCoin/Vinted/eBay.fr/eBay.de pour l'occasion, LDLC/Materiel.net/
+comparateur-gamer.fr pour le neuf)** :
+
+- **Confirmées correctes, aucun changement (2)** : `i9-10900k` (le flag
+  eBay à 513,1€/+128% ne trouve aucune corroboration -- CPU comparables
+  LeBonCoin (i9-10850K, i9-9900K) à 240-250€ et cluster eBay principal
+  270-350€, cohérents avec la base [190,225,260] ; l'annonce isolée à
+  ~495€ est une "or best offer" non vendue, artefact de scalper) ;
+  `ryzen-9-5950x` (flag eBay à 448,81€/+60% et signal "base trop haute"
+  d'il y a 3 jours se neutralisent tous les deux -- LeBonCoin 300€, ventes
+  eBay.de conclues 285,86€/332,50€, neuf résiduel ×0,7 ≈ 226-242€ comme
+  plancher tray/OEM seulement -- la base [250,280,315] reste défendable,
+  mais 4 mois sans vérification, à revérifier sous peu plutôt que
+  d'attendre le cycle normal).
+- **`rtx-2060-super`** : base déjà correcte à 175€ (corrigée le 12-20),
+  confirmé par le JSON authoritatif qui utilise bien `baseMoyen`=175 comme
+  référence de l'écart -- le flag eBay (+84%) est du bruit habituel.
+
+**RAM/stockage (point C)** : vérification légère (quelques requêtes web)
+ciblée sur `ddr4` et `ssd` (les plus anciens non revérifiés, 6-7 semaines).
+DDR4 16Go : annonces LeBonCoin indexées 90-100€ (certaines "neuf"), sticks
+occasion isolés 40-80€ selon modèle -- cohérent avec l'implicite actuel
+(16×5,5€/Go = 88€, dans la tolérance) -> inchangé. SSD SATA : signal
+contradictoire et non daté (500Go occasion particulier 35-45€ vs 1To
+neuf d'entrée de gamme 90-100€, mélange neuf/occasion dans les résultats
+indexés) -- échantillon insuffisant pour justifier un changement sans un
+relevé LeBonCoin plus propre, risque du piège "occasion proche du neuf"
+déjà documenté plusieurs fois -- inchangé. `ddr3`/`ddr5`/`nvme`/`hdd` déjà
+revérifiés récemment (12-17 à 12-21), non retraités aujourd'hui. **Aucune
+formule `ram.ts`/`storage.ts` modifiée aujourd'hui.**
+
+**Priorité 2** : rotation sur le matériel récent, curseur avancé de
+l'index 34 à 54 (`verification-cursor.json`, bloqué à 34 depuis 3 jours
+faute de budget). 20 entrées dans cette tranche, dont 3 déjà traitées en
+Priorité 1 aujourd'hui (`ryzen-7-7700x`, `ryzen-7-7700`, `ryzen-7-7800x3d`,
+sautées) -- 17 fraîchement vérifiées par recherche web réelle (4 agents en
+parallèle) :
+
+- **Confirmées correctes, aucun changement (15)** : `ryzen-5-7600`
+  (LeBonCoin 110/130/150€, neuf×0,7 ≈133€, colle à [100,130,160]) ;
+  `ryzen-5-7600x` (LeBonCoin 120/139€, cohérent avec [100,128,155] malgré
+  un neuf×0,7 un peu haut -- le X s'est déprécié plus vite que le non-X) ;
+  `i5-13600k` (LeBonCoin 155-170€, neuf×0,7 ≈189€, dans la tolérance de
+  [160,185,215]) ; `i5-14400f`, `ryzen-9-7900x` (LeBonCoin 215/240/260€,
+  moyenne ~238€, quasi identique à [215,250,285]) ; `i7-13700kf`
+  (LeBonCoin 240/300€, neuf encore en stock ×0,7≈238€, cohérent) ;
+  `i9-13900kf` (occasion eBay 243-347€, neuf×0,7≈360€ = moyen actuel
+  exact) ; `i9-13900k` (Rakuten 359,99€ + LeBonCoin 400€, neuf×0,7≈378€,
+  écart ~6% avec le moyen actuel) ; `ryzen-9-7950x` (LeBonCoin+eBay.de
+  280-360€, quasi identique à [280,320,370]) ; `i7-14700kf` (pas d'annonce
+  occasion exploitable trouvée, neuf×0,7≈273€ proche du moyen 290€, signalé
+  comme tel plutôt que d'inventer un chiffre) ; `i7-14700k` (proxy 14700KF
+  occasion 296€ pour un neuf 399,99€, ratio cohérent avec le moyen 335€) ;
+  `ryzen-9-7950x3d` (LeBonCoin 350/450€ dans la fourchette [390,480] ; un
+  pic isolé à 999,90€ rapporté par Cowcotland et qualifié d'anomalie par
+  la source elle-même, non corroboré -- pas de correction mais
+  revérification rapprochée recommandée vu les 4 mois sans mise à jour et
+  la volatilité démontrée du neuf) ; `i9-14900kf` (LeBonCoin 340/400€,
+  neuf×0,7≈406€, cohérent avec [340,400,460]) ; `i9-14900k` (neuf×0,7=420€
+  = plafond exact de la base, proxy 14900KF cohérent).
+- **Corrigées (2)** :
+  - `i5-13500` (cpu) : 175/200/225€ -> **150/170/195€** (dateMaj
+    2026-12-23). Base figée depuis le 08-25 (4 mois). Neuf introuvable en
+    boutique (fiches retirées depuis des années). 3 annonces LeBonCoin
+    convergentes pour le CPU seul : 160€, 170€, 175€ (moyenne ~168€),
+    -16% sous l'ancien moyen.
+  - `ryzen-9-7900x3d` (cpu) : 220/265/310€ -> **300/355/410€** (dateMaj
+    2026-12-23). Le neuf a baissé depuis le 10-30 (569,95€ -> ~505-525€,
+    comparateur-gamer.fr 09/11 + Powerplanet, 2 sources indépendantes),
+    rendant l'ancien raisonnement "neuf×0,7 ne colle pas" obsolète :
+    neuf×0,7 implique maintenant ~355-370€ d'occasion. Aucune annonce
+    LeBonCoin peer-to-peer exploitable (une seule, vendeur pro à 803€,
+    écartée) ; plusieurs annonces eBay.de (vendeurs pro, marge au-dessus
+    du pair-à-pair) convergent à 399-459€. Correction positionnée
+    prudemment vers le bas du sanity check plutôt que sur le cluster eBay
+    pro, faute de confirmation LeBonCoin directe -- **confiance modérée,
+    à reconfirmer dès qu'une annonce particulier apparaît.**
+
+`verification-cursor.json` : `lastIndex` 34 -> 54.
+
+**⚠️ Bug de masquage base/override toujours présent, non corrigé après 3
+signalements précédents (2026-12-18, 2026-12-21, 2026-12-22)** : revérifié
+aujourd'hui par script (comparaison automatisée `override.dateMaj` vs
+`base.dateMaj` sur les deux fichiers d'overrides) -- toujours **12
+composants** identiques à la liste du 12-22 affichent sur le site une
+valeur d'override strictement plus ancienne que leur base déjà corrigée
+depuis : CPU -- `i5-10400f`, `i7-4770k`, `ryzen-5-2600x`, `ryzen-5-3600`,
+`ryzen-7-3800x`, `ryzen-7-7700`, `ryzen-7-9700x` ; GPU -- `gtx-1070`,
+`gtx-1080`, `rtx-2060-super`, `rtx-3060`, `rtx-4090`. Toujours hors de mon
+périmètre (`cpus.ts`/`gpus.ts` ligne ~1580, fonction de fusion, "moteur de
+calcul" et non donnée de prix) -- re-signalé à l'utilisateur, 5 jours après
+le premier signalement, toujours sans correction constatée.
+
+**Conclusion** : 2 corrections appliquées sur `BASE_CPUS` (`i5-13500`,
+`ryzen-9-7900x3d`). Aucune formule `ram.ts`/`storage.ts` modifiée.
+`npm install`, `npm run build` et la suite de tests (188 tests, 14
+fichiers) passent avant ce commit.
+
 ### Vérifié par agent IA le 2026-12-22
 
 **Priorité 1** : la section "### Rejetés" du jour (`## 2026-12-22 (agent quotidien)`,
