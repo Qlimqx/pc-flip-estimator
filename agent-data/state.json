@@ -4,15 +4,15 @@
     "cpu:ryzen-7-9800x3d": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 124 % à la référence (355 € -> 795.37 €), au-delà de 60 %",
+      "reason": "écart de 173 % à la référence (355 € -> 969.96 €), au-delà de 60 %",
       "neuf": {
         "moyen": 586,
         "sampleCount": 12,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "cpu:ryzen-7-5800x3d": {
       "status": "donnees-insuffisantes",
@@ -21,62 +21,64 @@
       "neuf": {
         "moyen": 589.21,
         "sampleCount": 4,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-7800x3d": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 180 % à la référence (250 € -> 700.78 €), au-delà de 60 %",
+      "reason": "écart de 207 % à la référence (250 € -> 766.95 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 386.59,
-        "sampleCount": 20,
-        "on": "2026-12-23"
+        "moyen": 446.7,
+        "sampleCount": 17,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-01"
     },
     "gpu:rtx-4060": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-10-28",
       "failures": 0,
       "lastChangedOn": "2026-10-28",
       "neuf": {
         "moyen": 723.74,
-        "sampleCount": 6,
-        "on": "2026-12-23"
+        "sampleCount": 8,
+        "on": "2026-12-24"
       }
     },
     "gpu:rtx-5070": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
+      "reason": "écart de 282 % à la référence (720 € -> 2747.4 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 1567.62,
-        "sampleCount": 31,
-        "on": "2026-12-23"
+        "moyen": 1581.39,
+        "sampleCount": 30,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "failures": 0
+      "checkedOn": "2026-12-24",
+      "failures": 0,
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:rtx-5070-ti": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
+      "reason": "écart de 300 % à la référence (1150 € -> 4604.59 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 2257.98,
+        "moyen": 2291.77,
         "sampleCount": 8,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "failures": 0
+      "checkedOn": "2026-12-24",
+      "failures": 0,
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:rtx-4070": {
       "status": "donnees-insuffisantes",
@@ -85,7 +87,7 @@
         "on": "2026-12-20"
       },
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-20"
     },
@@ -93,7 +95,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-12-18",
       "failures": 0,
       "lastChangedOn": "2026-11-25"
@@ -103,11 +105,11 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 216.61,
+        "moyen": 249.57,
         "sampleCount": 11,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-5-5600x": {
@@ -117,23 +119,23 @@
       "neuf": {
         "moyen": 264.39,
         "sampleCount": 10,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-5700x": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 144 % à la référence (130 € -> 317.22 €), au-delà de 60 %",
+      "reason": "écart de 238 % à la référence (130 € -> 439.22 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 285.5,
-        "sampleCount": 14,
-        "on": "2026-12-23"
+        "moyen": 317,
+        "sampleCount": 15,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-11-27"
     },
     "cpu:ryzen-7-5800x": {
@@ -141,78 +143,79 @@
       "pending": null,
       "reason": "appliqué",
       "neuf": {
-        "moyen": 356.32,
-        "sampleCount": 16,
-        "on": "2026-12-23"
+        "moyen": 360.61,
+        "sampleCount": 15,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "gpu:rtx-4060-ti": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 136 % à la référence (340 € -> 802.31 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "neuf": {
         "moyen": 629.99,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       }
     },
     "gpu:rtx-4090": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-09",
       "neuf": {
         "moyen": 4486.7,
         "sampleCount": 5,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       }
     },
     "gpu:rtx-5060": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
+      "reason": "écart de 263 % à la référence (335 € -> 1216.45 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 926.16,
-        "sampleCount": 24,
-        "on": "2026-12-23"
+        "moyen": 925.08,
+        "sampleCount": 20,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "failures": 0
+      "checkedOn": "2026-12-24",
+      "failures": 0,
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:rtx-5060-ti": {
-      "status": "mis-a-jour-a-verifier",
+      "status": "rejete",
       "pending": null,
-      "reason": "appliqué mais écart de 46 % à la référence : relecture humaine conseillée",
+      "reason": "écart de 189 % à la référence (660 € -> 1907.21 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 1230.7,
-        "sampleCount": 41,
-        "on": "2026-12-23"
+        "moyen": 1223.3,
+        "sampleCount": 42,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
     "gpu:rtx-5080": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 210 % à la référence (1250 € -> 3869.37 €), au-delà de 60 %",
+      "reason": "écart de 256 % à la référence (1250 € -> 4452.73 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 3135.39,
-        "sampleCount": 41,
-        "on": "2026-12-23"
+        "moyen": 3189.7,
+        "sampleCount": 42,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-5090": {
@@ -221,11 +224,11 @@
       "reason": "appliqué mais écart de 46 % à la référence : relecture humaine conseillée",
       "neuf": {
         "moyen": 11487.36,
-        "sampleCount": 29,
-        "on": "2026-12-23"
+        "sampleCount": 27,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -234,11 +237,11 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 290,
+        "moyen": 291,
         "sampleCount": 5,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-5-9600x": {
@@ -248,9 +251,9 @@
       "neuf": {
         "moyen": 375.82,
         "sampleCount": 15,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-11-28",
       "lastChangedOn": "2026-11-21"
@@ -258,54 +261,54 @@
     "cpu:ryzen-7-9700x": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 134 % à la référence (205 € -> 478.68 €), au-delà de 60 %",
+      "reason": "écart de 177 % à la référence (205 € -> 567.01 €), au-delà de 60 %",
       "neuf": {
         "moyen": 475.27,
         "sampleCount": 14,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:rtx-3060": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 254 % à la référence (260 € -> 919.35 €), au-delà de 60 %",
+      "reason": "écart de 216 % à la référence (260 € -> 821.33 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 788.79,
-        "sampleCount": 31,
-        "on": "2026-12-23"
+        "moyen": 800.87,
+        "sampleCount": 34,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-13400f": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-7700x": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 109 % à la référence (180 € -> 375.91 €), au-delà de 60 %",
+      "reason": "écart de 153 % à la référence (180 € -> 454.62 €), au-delà de 60 %",
       "neuf": {
         "moyen": 463.97,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:rtx-4070-ti": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-12-10",
       "failures": 0,
       "lastChangedOn": "2026-12-06"
@@ -314,7 +317,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-5-5500": {
@@ -324,9 +327,9 @@
       "neuf": {
         "moyen": 153.17,
         "sampleCount": 6,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-20",
       "lastChangedOn": "2026-12-19"
@@ -336,26 +339,26 @@
       "pending": null,
       "reason": "appliqué",
       "neuf": {
-        "moyen": 237.38,
-        "sampleCount": 8,
-        "on": "2026-12-23"
+        "moyen": 268.15,
+        "sampleCount": 7,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-23"
     },
     "cpu:ryzen-7-7700": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 103 % à la référence (180 € -> 364.8 €), au-delà de 60 %",
+      "reason": "écart de 139 % à la référence (180 € -> 430.12 €), au-delà de 60 %",
       "neuf": {
         "moyen": 529.32,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-3060-ti": {
@@ -363,35 +366,35 @@
       "pending": null,
       "reason": "écart de 69 % à la référence (270 € -> 455.5 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 672.59,
-        "sampleCount": 12,
-        "on": "2026-12-23"
+        "moyen": 657.52,
+        "sampleCount": 10,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-05"
     },
     "gpu:rtx-3070": {
-      "status": "mis-a-jour-a-verifier",
+      "status": "rejete",
       "pending": null,
-      "reason": "appliqué mais écart de 52 % à la référence : relecture humaine conseillée",
+      "reason": "écart de 67 % à la référence (295 € -> 491.46 €), au-delà de 60 %",
       "neuf": {
         "moyen": 771.7,
         "sampleCount": 11,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
     "cpu:ryzen-5-3600": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 168 % à la référence (78 € -> 208.7 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 125 % à la référence (78 € -> 175.42 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-01"
     },
@@ -400,18 +403,18 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 196.79,
-        "sampleCount": 5,
-        "on": "2026-12-23"
+        "moyen": 214.9,
+        "sampleCount": 7,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-5900x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-19",
       "lastChangedOn": "2026-10-28"
@@ -420,7 +423,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-14400f": {
@@ -430,9 +433,9 @@
       "neuf": {
         "moyen": 317.69,
         "sampleCount": 14,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-14600kf": {
@@ -441,17 +444,17 @@
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
         "moyen": 409.87,
-        "sampleCount": 9,
-        "on": "2026-12-23"
+        "sampleCount": 8,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-7900x3d": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-9900x": {
@@ -461,34 +464,34 @@
       "neuf": {
         "moyen": 619.15,
         "sampleCount": 12,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-9950x3d": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
-        "moyen": 945.85,
-        "sampleCount": 5,
-        "on": "2026-12-23"
+        "moyen": 906,
+        "sampleCount": 6,
+        "on": "2026-12-24"
       }
     },
     "gpu:rtx-3070-ti": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 118 % à la référence (320 € -> 698.34 €), au-delà de 60 %",
+      "reason": "écart de 151 % à la référence (320 € -> 804.13 €), au-delà de 60 %",
       "neuf": {
         "moyen": 945.1,
         "sampleCount": 11,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-3080": {
@@ -496,12 +499,12 @@
       "pending": null,
       "reason": "appliqué mais écart de 48 % à la référence : relecture humaine conseillée",
       "neuf": {
-        "moyen": 1222,
-        "sampleCount": 15,
-        "on": "2026-12-23"
+        "moyen": 1332.7,
+        "sampleCount": 13,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-21"
     },
@@ -509,7 +512,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-11-21",
       "failures": 0
     },
@@ -517,7 +520,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-12-21",
       "failures": 0,
       "lastChangedOn": "2026-12-21"
@@ -526,8 +529,8 @@
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -540,7 +543,7 @@
         "sampleCount": 4,
         "on": "2026-11-21"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-7900x": {
@@ -548,35 +551,35 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 472.03,
-        "sampleCount": 8,
-        "on": "2026-12-23"
+        "moyen": 476.7,
+        "sampleCount": 7,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-13700kf": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
         "moyen": 494.58,
         "sampleCount": 5,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       }
     },
     "cpu:i7-13700k": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
         "moyen": 663.63,
         "sampleCount": 5,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       }
     },
     "cpu:i7-14700kf": {
@@ -586,9 +589,9 @@
       "neuf": {
         "moyen": 551.35,
         "sampleCount": 6,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-14700k": {
@@ -598,47 +601,47 @@
       "neuf": {
         "moyen": 595.84,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-7950x3d": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-7800-xt": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 94 % à la référence (510 € -> 989.6 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "reason": "écart de 95 % à la référence (510 € -> 994.24 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:rx-9070-xt": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 176 % à la référence (660 € -> 1824.25 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 1662.17,
+        "moyen": 1677.38,
         "sampleCount": 25,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-3700x": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "reason": "appliqué mais écart de 45 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "appliqué mais écart de 39 % à la référence : relecture humaine conseillée",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23",
+      "lastChangedOn": "2026-12-24",
       "neuf": {
         "moyen": 224.3,
         "sampleCount": 4,
@@ -654,7 +657,7 @@
         "sampleCount": 4,
         "on": "2026-11-15"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-12700k": {
@@ -662,44 +665,44 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 452.15,
-        "sampleCount": 6,
-        "on": "2026-12-23"
+        "moyen": 468.33,
+        "sampleCount": 7,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-9950x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
-        "moyen": 740.11,
-        "sampleCount": 5,
-        "on": "2026-12-23"
+        "moyen": 822.35,
+        "sampleCount": 4,
+        "on": "2026-12-24"
       }
     },
     "gpu:rtx-3080-ti": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "reason": "appliqué mais écart de 59 % à la référence : relecture humaine conseillée",
+      "reason": "appliqué mais écart de 60 % à la référence : relecture humaine conseillée",
       "neuf": {
         "moyen": 1751.22,
-        "sampleCount": 11,
-        "on": "2026-12-23"
+        "sampleCount": 9,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "gpu:rx-7700-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-9070": {
@@ -707,26 +710,26 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 1321.82,
-        "sampleCount": 18,
-        "on": "2026-12-23"
+        "moyen": 1363.9,
+        "sampleCount": 19,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-11400f": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-3800x": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 112 % à la référence (85 € -> 180.1 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-10-23"
     },
@@ -734,15 +737,15 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 60 % à la référence (280 € -> 448.81 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "cpu:ryzen-9-7950x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-14",
       "lastChangedOn": "2026-12-12"
@@ -750,14 +753,14 @@
     "gpu:rtx-3050": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 114 % à la référence (175 € -> 373.9 €), au-delà de 60 %",
+      "reason": "écart de 119 % à la référence (175 € -> 383.93 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 585.31,
+        "moyen": 588.58,
         "sampleCount": 39,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-6600": {
@@ -767,32 +770,32 @@
       "neuf": {
         "moyen": 496.3,
         "sampleCount": 5,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
     "gpu:rx-7600": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 72 % à la référence (275 € -> 472.75 €), au-delà de 60 %",
+      "reason": "écart de 120 % à la référence (275 € -> 604.25 €), au-delà de 60 %",
       "neuf": {
         "moyen": 766.78,
         "sampleCount": 16,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "cpu:ryzen-9-3900x": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 130 % à la référence (172 € -> 395.18 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 154 % à la référence (172 € -> 436.42 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-19"
     },
@@ -803,9 +806,9 @@
       "neuf": {
         "moyen": 341.27,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-12900k": {
@@ -813,40 +816,40 @@
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
       "neuf": {
-        "moyen": 585.62,
+        "moyen": 569.36,
         "sampleCount": 9,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-13900kf": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-13900k": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:core-ultra-7-265k": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-2060": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 68 % à la référence (155 € -> 260.7 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 68 % à la référence (155 € -> 260.69 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-06"
     },
@@ -854,8 +857,8 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 84 % à la référence (175 € -> 322.02 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-04"
     },
@@ -863,30 +866,30 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-12-13",
       "failures": 0,
       "lastChangedOn": "2026-12-10",
       "neuf": {
-        "moyen": 829.52,
-        "sampleCount": 5,
-        "on": "2026-12-23"
+        "moyen": 909.02,
+        "sampleCount": 4,
+        "on": "2026-12-24"
       }
     },
     "gpu:rx-6650-xt": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "reason": "écart de 115 % à la référence (280 € -> 601.96 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-18",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-17"
     },
     "gpu:rx-6700-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-11-29",
       "failures": 0,
       "lastChangedOn": "2026-11-26"
@@ -895,28 +898,28 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-11-02"
     },
     "gpu:rtx-3090": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 236 % à la référence (1150 € -> 3863.08 €), au-delà de 60 %",
+      "reason": "écart de 342 % à la référence (1150 € -> 5085.36 €), au-delà de 60 %",
       "neuf": {
         "moyen": 2250.7,
         "sampleCount": 4,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-7600-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-14900kf": {
@@ -926,9 +929,9 @@
       "neuf": {
         "moyen": 697.02,
         "sampleCount": 16,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-14900k": {
@@ -938,16 +941,16 @@
       "neuf": {
         "moyen": 721.8,
         "sampleCount": 9,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:core-ultra-9-285k": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
         "moyen": 917.7,
@@ -956,62 +959,62 @@
       }
     },
     "gpu:rtx-2070": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-05",
+      "reason": "écart de 156 % à la référence (175 € -> 447.22 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-05"
     },
     "gpu:rtx-2070-super": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 71 % à la référence (200 € -> 341.55 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 75 % à la référence (200 € -> 350 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-6800": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-6800-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-3090-ti": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-7900-xtx": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-3-3300x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-10400f": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-11-04",
       "failures": 0
     },
@@ -1019,21 +1022,21 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-9-3950x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-11600k": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:core-ultra-5-245k": {
@@ -1043,98 +1046,98 @@
       "neuf": {
         "moyen": 386.74,
         "sampleCount": 6,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-1660-super": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "reason": "appliqué mais écart de 60 % à la référence : relecture humaine conseillée",
+      "reason": "appliqué mais écart de 58 % à la référence : relecture humaine conseillée",
       "neuf": {
-        "moyen": 365,
+        "moyen": 301.26,
         "sampleCount": 9,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "gpu:rx-7900-gre": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-7900-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-3-3100": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-1660-ti": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 227 % à la référence (108 € -> 353.5 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-2080": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-21",
+      "reason": "écart de 141 % à la référence (185 € -> 445.99 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-18"
     },
     "gpu:rtx-2080-super": {
-      "status": "donnees-insuffisantes",
+      "status": "rejete",
       "pending": null,
-      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-10-30",
+      "reason": "écart de 105 % à la référence (260 € -> 531.74 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-6900-xt": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 31 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-22",
       "neuf": {
         "moyen": 1315.7,
         "sampleCount": 4,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       }
     },
     "gpu:rx-6950-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-5-2600": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 101 % à la référence (46 € -> 92.38 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 132 % à la référence (46 € -> 106.93 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-11"
     },
@@ -1142,46 +1145,46 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 88 % à la référence (48 € -> 90 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-05"
     },
     "cpu:ryzen-3-3200g": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "reason": "appliqué mais écart de 29 % à la référence : relecture humaine conseillée",
+      "reason": "appliqué mais écart de 27 % à la référence : relecture humaine conseillée",
       "neuf": {
         "moyen": 118.67,
         "sampleCount": 6,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "cpu:ryzen-7-2700": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-2700x": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 88 % à la référence (58 € -> 109.08 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-9400f": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 75 % à la référence (45 € -> 78.7 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-17"
     },
@@ -1189,7 +1192,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-18",
       "lastChangedOn": "2026-12-17"
@@ -1198,8 +1201,8 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 79 % à la référence (135 € -> 241.15 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-28"
     },
@@ -1207,14 +1210,14 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-10900k": {
-      "status": "rejete",
+      "status": "donnees-insuffisantes",
       "pending": null,
-      "reason": "écart de 128 % à la référence (225 € -> 513.1 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-23"
     },
@@ -1222,47 +1225,47 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i9-12900ks": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-1660": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 155 % à la référence (88 € -> 224.58 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 90 % à la référence (88 € -> 167.1 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-18"
     },
     "gpu:rx-5700-xt": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 102 % à la référence (165 € -> 333.1 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 111 % à la référence (165 € -> 347.62 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rtx-2080-ti": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 112 % à la référence (300 € -> 636 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 125 % à la référence (300 € -> 674.02 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-5-1600": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 118 % à la référence (33 € -> 71.85 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 142 % à la référence (33 € -> 79.99 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-19"
     },
@@ -1270,20 +1273,20 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i3-10100f": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 30 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
         "moyen": 129.99,
         "sampleCount": 4,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
       "lastChangedOn": "2026-12-17"
     },
@@ -1291,8 +1294,8 @@
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -1300,26 +1303,29 @@
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-17"
+      "lastChangedOn": "2026-12-24"
     },
     "cpu:i7-9700k": {
-      "status": "mis-a-jour",
-      "pending": null,
-      "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "status": "en-attente-confirmation",
+      "pending": {
+        "moyen": 240.4,
+        "on": "2026-12-24"
+      },
+      "reason": "saut de 44 % (166.64 € -> 240.4 €) : appliqué seulement s'il est confirmé au prochain run",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
     "cpu:i9-9900k": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 95 % à la référence (250 € -> 487.26 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 98 % à la référence (250 € -> 496 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-20"
     },
@@ -1327,28 +1333,28 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-10-27",
       "failures": 0
     },
     "gpu:gtx-1650": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 210 % à la référence (68 € -> 210.59 €), au-delà de 60 %",
+      "reason": "écart de 218 % à la référence (68 € -> 216.34 €), au-delà de 60 %",
       "neuf": {
         "moyen": 375.02,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-1650-super": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-11-27",
       "lastChangedOn": "2026-11-23"
@@ -1356,24 +1362,24 @@
     "gpu:gtx-1070": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 216 % à la référence (88 € -> 278.41 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 247 % à la référence (88 € -> 304.96 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-1070-ti": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 256 % à la référence (98 € -> 348.57 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-5600-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-12-21",
       "lastChangedOn": "2026-12-15"
@@ -1382,7 +1388,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "lastVerifiedOn": "2026-11-28",
       "lastChangedOn": "2026-11-12"
@@ -1390,25 +1396,25 @@
     "gpu:gtx-1080": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 148 % à la référence (122 € -> 302.84 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 171 % à la référence (122 € -> 330.89 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-16"
     },
     "gpu:gtx-1080-ti": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 133 % à la référence (180 € -> 419.3 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 148 % à la référence (180 € -> 446.09 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:arc-b570": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
       "neuf": {
         "moyen": 471.9,
@@ -1420,31 +1426,31 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:ryzen-7-1800x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-8600k": {
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-22"
     },
     "cpu:i7-8700k": {
-      "status": "mis-a-jour-a-verifier",
+      "status": "rejete",
       "pending": null,
-      "reason": "appliqué mais écart de 47 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 92 % à la référence (115 € -> 220.64 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -1452,63 +1458,63 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-6700k": {
-      "status": "mis-a-jour-a-verifier",
+      "status": "rejete",
       "pending": null,
-      "reason": "appliqué mais écart de 38 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
+      "reason": "écart de 69 % à la référence (58 € -> 97.8 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-23"
     },
     "cpu:i7-8700": {
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-22"
+      "lastChangedOn": "2026-12-24"
     },
     "gpu:gtx-1060-3gb": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-5500-xt": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:arc-a750": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-7500": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "reason": "appliqué mais écart de 51 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "appliqué mais écart de 54 % à la référence : relecture humaine conseillée",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "cpu:i5-7600k": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 29 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-17"
     },
@@ -1516,8 +1522,8 @@
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 31 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-21"
     },
@@ -1525,15 +1531,15 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-6500": {
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -1541,45 +1547,45 @@
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "cpu:i3-8100": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 36 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-21"
+      "lastChangedOn": "2026-12-24"
     },
     "gpu:gtx-1050-ti": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "reason": "appliqué mais écart de 48 % à la référence : relecture humaine conseillée",
+      "reason": "appliqué mais écart de 45 % à la référence : relecture humaine conseillée",
       "neuf": {
         "moyen": 449.86,
         "sampleCount": 4,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "gpu:rx-580": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 69 % à la référence (85 € -> 143.7 €), au-delà de 60 %",
+      "reason": "écart de 84 % à la référence (85 € -> 156.7 €), au-delà de 60 %",
       "neuf": {
-        "moyen": 251.76,
+        "moyen": 251.26,
         "sampleCount": 10,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-15"
     },
@@ -1587,16 +1593,16 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 84 % à la référence (105 € -> 192.85 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-4790k": {
-      "status": "mis-a-jour-a-verifier",
+      "status": "rejete",
       "pending": null,
-      "reason": "appliqué mais écart de 45 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 77 % à la référence (75 € -> 132.65 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -1604,72 +1610,72 @@
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 27 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-07"
     },
     "gpu:vega-56": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 259 % à la référence (90 € -> 323.32 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "reason": "écart de 293 % à la référence (90 € -> 353.5 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:vega-64": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-1630": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-570": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 97 % à la référence (65 € -> 127.75 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-4770k": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-470": {
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-16"
     },
     "cpu:i5-4460": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 30 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-19"
     },
     "cpu:i5-4590": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 35 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-22"
     },
@@ -1677,25 +1683,25 @@
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 55 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
     "gpu:gtx-980": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 414 % à la référence (42 € -> 215.68 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 433 % à la référence (42 € -> 223.85 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-980-ti": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 131 % à la référence (105 € -> 242.13 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 135 % à la référence (105 € -> 246.64 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-25"
     },
@@ -1703,7 +1709,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:rx-560": {
@@ -1715,38 +1721,38 @@
         "sampleCount": 4,
         "on": "2026-11-10"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-12-12",
       "failures": 0
     },
     "gpu:gtx-960": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 226 % à la référence (42 € -> 136.92 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 224 % à la référence (42 € -> 136.07 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-08"
     },
     "gpu:rx-550": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 518 % à la référence (27 € -> 166.9 €), au-delà de 60 %",
+      "reason": "écart de 544 % à la référence (27 € -> 173.9 €), au-delà de 60 %",
       "neuf": {
         "moyen": 201.99,
         "sampleCount": 7,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "cpu:i7-3770k": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 54 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -1754,8 +1760,8 @@
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
@@ -1763,46 +1769,46 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 506 % à la référence (28 € -> 169.82 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i7-2600k": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 212 % à la référence (22 € -> 68.63 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "reason": "écart de 294 % à la référence (22 € -> 86.72 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "cpu:i5-3570k": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 145 % à la référence (30 € -> 73.5 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:r9-fury": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:r9-fury-x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:i5-2500k": {
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-21"
     },
@@ -1810,30 +1816,30 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "cpu:fx-8350": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-760": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 451 % à la référence (25 € -> 137.77 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 512 % à la référence (25 € -> 152.94 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-770": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 37 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-17"
     },
@@ -1841,21 +1847,21 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:r9-290x": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-780": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-12-13",
       "failures": 0
     },
@@ -1863,7 +1869,7 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gt-1030": {
@@ -1872,11 +1878,11 @@
       "reason": "appliqué mais écart de 37 % à la référence : relecture humaine conseillée",
       "neuf": {
         "moyen": 164.99,
-        "sampleCount": 27,
-        "on": "2026-12-23"
+        "sampleCount": 29,
+        "on": "2026-12-24"
       },
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-18"
     },
@@ -1884,8 +1890,8 @@
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 29 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-12-01"
     },
@@ -1893,15 +1899,15 @@
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-660": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 183 % à la référence (25 € -> 70.73 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 119 % à la référence (25 € -> 54.79 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-06"
     },
@@ -1909,55 +1915,55 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 75 % à la référence (28 € -> 49.06 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-680": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 219 % à la référence (36 € -> 114.89 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "reason": "écart de 289 % à la référence (36 € -> 140.11 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:r9-270x": {
       "status": "rejete",
       "pending": null,
       "reason": "écart de 76 % à la référence (27 € -> 47.5 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:r9-280x": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 57 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-07"
     },
     "gpu:hd-7950": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:hd-7970": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-460": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 36 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
       "lastChangedOn": "2026-11-23"
     },
@@ -1965,92 +1971,95 @@
       "status": "rejete",
       "pending": null,
       "reason": "écart de 100 % à la référence (20 € -> 40.06 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:gtx-570": {
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 652 % à la référence (18 € -> 135.41 €), au-delà de 60 %",
-      "checkedOn": "2026-12-23",
+      "reason": "écart de 730 % à la référence (18 € -> 149.47 €), au-delà de 60 %",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "gpu:gtx-580": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:hd-7850": {
       "status": "donnees-insuffisantes",
       "pending": null,
       "reason": "moins de 4 annonces valides après filtrage : valeur conservée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0
     },
     "gpu:hd-7870": {
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 45 % à la référence : relecture humaine conseillée",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "failures": 0,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-16"
     },
     "gpu:hd-6870": {
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "failures": 0,
-      "lastChangedOn": "2026-12-23"
+      "lastChangedOn": "2026-12-24"
     },
     "ram:ddr3": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "status": "rejete",
       "pending": null,
-      "lastVerifiedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24"
     },
     "ram:ddr4": {
-      "checkedOn": "2026-12-23",
-      "status": "mis-a-jour",
-      "pending": null,
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "status": "en-attente-confirmation",
+      "pending": {
+        "moyen": 5.9541,
+        "on": "2026-12-24"
+      },
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-23"
     },
     "ram:ddr5": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "status": "donnees-insuffisantes",
       "pending": null
     },
     "stockage:hdd": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "status": "mis-a-jour",
       "pending": null,
-      "lastVerifiedOn": "2026-12-23",
-      "lastChangedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24",
+      "lastChangedOn": "2026-12-24"
     },
     "stockage:ssd": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "status": "mis-a-jour-a-verifier",
       "pending": null,
-      "lastVerifiedOn": "2026-12-23",
-      "lastChangedOn": "2026-12-23"
+      "lastVerifiedOn": "2026-12-24",
+      "lastChangedOn": "2026-12-24"
     },
     "stockage:nvme": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "status": "rejete",
       "pending": null,
-      "lastVerifiedOn": "2026-12-23",
+      "lastVerifiedOn": "2026-12-24",
       "lastChangedOn": "2026-12-21"
     },
     "cpu:i3-7100": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
@@ -2058,15 +2067,15 @@
       "lastChangedOn": "2026-12-23"
     },
     "cpu:i3-6100": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
       "failures": 0
     },
     "cpu:ryzen-7-5700": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "lastVerifiedOn": "2026-10-25",
       "status": "donnees-insuffisantes",
       "pending": null,
@@ -2075,12 +2084,12 @@
       "neuf": {
         "moyen": 255.93,
         "sampleCount": 4,
-        "on": "2026-12-23"
+        "on": "2026-12-24"
       }
     },
     "cpu:ryzen-3-1200": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
@@ -2088,17 +2097,17 @@
       "lastChangedOn": "2026-12-18"
     },
     "cpu:i7-6700": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "rejete",
       "pending": null,
-      "reason": "écart de 102 % à la référence (47 € -> 95.05 €), au-delà de 60 %",
+      "reason": "écart de 135 % à la référence (47 € -> 110.31 €), au-delà de 60 %",
       "failures": 0,
       "lastChangedOn": "2026-11-17"
     },
     "cpu:i3-4160": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 27 % à la référence : relecture humaine conseillée",
@@ -2106,8 +2115,8 @@
       "lastChangedOn": "2026-12-23"
     },
     "cpu:i5-8500": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
@@ -2115,8 +2124,8 @@
       "lastChangedOn": "2026-12-21"
     },
     "gpu:gtx-260": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour-a-verifier",
       "pending": null,
       "reason": "appliqué mais écart de 29 % à la référence : relecture humaine conseillée",
@@ -2124,17 +2133,20 @@
       "lastChangedOn": "2026-12-20"
     },
     "cpu:i5-7400": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
-      "status": "mis-a-jour",
-      "pending": null,
-      "reason": "appliqué",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
+      "status": "en-attente-confirmation",
+      "pending": {
+        "moyen": 78.84,
+        "on": "2026-12-24"
+      },
+      "reason": "saut de 21 % (65.26 € -> 78.84 €) : appliqué seulement s'il est confirmé au prochain run",
       "failures": 0,
       "lastChangedOn": "2026-12-23"
     },
     "cpu:i3-4150": {
-      "checkedOn": "2026-12-23",
-      "lastVerifiedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastVerifiedOn": "2026-12-24",
       "status": "mis-a-jour",
       "pending": null,
       "reason": "appliqué",
@@ -2156,17 +2168,17 @@
     },
     "cpu:i77700": {
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-24",
       "listingCount": 3
     },
     "gpu:gtx1060": {
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 9
     },
     "cpu:i34130": {
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 4
     },
     "cpu:i56600": {
@@ -2176,8 +2188,8 @@
     },
     "cpu:i56400": {
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-23",
-      "listingCount": 3
+      "lastSeen": "2026-12-24",
+      "listingCount": 4
     },
     "cpu:i77700k": {
       "firstSeen": "2026-10-23",
@@ -2191,7 +2203,7 @@
     },
     "cpu:i910900f": {
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 3
     },
     "cpu:i910900": {
@@ -2217,12 +2229,12 @@
     },
     "cpu:i32100": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 3
     },
     "cpu:i34170": {
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 5
     },
     "cpu:i76700": {
@@ -2281,8 +2293,8 @@
     },
     "cpu:i33240": {
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-23",
-      "listingCount": 4
+      "lastSeen": "2026-12-24",
+      "listingCount": 5
     },
     "cpu:i59500": {
       "firstSeen": "2026-11-04",
@@ -2322,7 +2334,7 @@
     },
     "gpu:rx9060xt": {
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 5
     },
     "gpu:gtx260": {
@@ -2353,7 +2365,7 @@
     },
     "cpu:i912900": {
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 4
     },
     "cpu:ryzen57500f": {
@@ -2363,7 +2375,7 @@
     },
     "cpu:i54440": {
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-24",
       "listingCount": 3
     },
     "cpu:i74790": {
@@ -2383,7 +2395,7 @@
     },
     "cpu:i75820k": {
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "listingCount": 3
     },
     "cpu:i912900kf": {
@@ -2393,7 +2405,7 @@
     }
   },
   "rates": {},
-  "updatedAt": "2026-12-23T06:11:07.153Z",
+  "updatedAt": "2026-12-24T06:11:29.873Z",
   "requests": {
     "8": {
       "firstSeen": "2026-10-25",
