@@ -410,10 +410,13 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 3 3200G',
     marque: 'AMD',
     socket: 'AM4',
-    min: 30,
-    moyen: 38,
-    max: 48,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-24 (vérification quotidienne IA) : encore vendu
+    // neuf 70-84€ fin 2026, le sanity check neuf×0,7 (~49-59€) dépasse déjà
+    // l'ancien max (48€) -- base légèrement sous-évaluée.
+    min: 32,
+    moyen: 42,
+    max: 54,
+    dateMaj: '2026-12-24',
     faciliteRevente: 0.55,
     decoteAnciennete: 0.9,
     tier: 1,
@@ -611,10 +614,16 @@ const BASE_CPUS: CpuPricing[] = [
     // Corrigé le 2026-12-21 : annonce Vinted "très bon état" à 80€, cohérente
     // avec la même dynamique de hausse AM4/DDR4 que le 3600 (demande
     // soutenue par la pénurie DDR5, presse convergente).
-    min: 58,
-    moyen: 85,
-    max: 110,
-    dateMaj: '2026-12-21',
+    //
+    // Corrigé le 2026-12-24 (vérification quotidienne IA) : revérifié 3
+    // jours plus tard -- annonce LeBonCoin concrète à 75€ et ventes eBay
+    // conclues convergentes 40-82€, nettement sous le moyen/max actuels.
+    // Léger retour en arrière par rapport au 12-21, confiance modérée
+    // (échantillon limité).
+    min: 50,
+    moyen: 68,
+    max: 88,
+    dateMaj: '2026-12-24',
     faciliteRevente: 0.72,
     decoteAnciennete: 0.95,
     tier: 2,
@@ -700,10 +709,14 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 5 4600G',
     marque: 'AMD',
     socket: 'AM4',
-    min: 58,
-    moyen: 72,
-    max: 86,
-    dateMaj: '2026-08-25',
+    // Corrigé le 2026-12-24 (vérification quotidienne IA) : se positionne
+    // entre le Ryzen 5 4500 (occasion 65-70€) et le 5600G (occasion ~120€)
+    // sur le marché FR/DE (eBay.de ~103€) -- l'ancienne moyenne (72€) était
+    // légèrement basse par rapport à ces repères voisins.
+    min: 62,
+    moyen: 80,
+    max: 98,
+    dateMaj: '2026-12-24',
     faciliteRevente: 0.6,
     decoteAnciennete: 0.95,
     tier: 2,
@@ -730,10 +743,14 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'Intel Core i7-10700K',
     marque: 'Intel',
     socket: 'LGA1200',
-    min: 115,
-    moyen: 140,
-    max: 170,
-    dateMaj: '2026-10-08',
+    // Corrigé le 2026-12-24 (vérification quotidienne IA) : 3 sources
+    // indépendantes convergent vers 160-215€ (eBay.de vendu 179€, Rakuten FR
+    // "dès" 214,99€, autres annonces eBay.de 159,90-189€), nettement
+    // au-dessus de l'ancien moyen (140€, non revérifié depuis le 10-08).
+    min: 140,
+    moyen: 175,
+    max: 210,
+    dateMaj: '2026-12-24',
     faciliteRevente: 0.55,
     decoteAnciennete: 0.93,
     tier: 3,

@@ -1767,10 +1767,16 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 5060',
     marque: 'NVIDIA',
     vramGo: 8,
-    min: 305,
-    moyen: 335,
-    max: 365,
-    dateMaj: '2026-08-24',
+    // Corrigé le 2026-12-24 (vérification quotidienne IA) : base jamais
+    // réévaluée depuis sa création (08-24), désormais très stale. 3 sources
+    // indépendantes confirment une flambée du neuf depuis cette date :
+    // Cowcotland #102568 (455€, +13% en 8j) puis #103413 Black Friday
+    // (516,90€) ; TechSpot GPU Pricing Q3 2026 (+23% vs juillet). neuf×0,7
+    // sur 455-517€ ≈ 319-362€, l'ancien moyen (335€) est désormais trop bas.
+    min: 390,
+    moyen: 430,
+    max: 480,
+    dateMaj: '2026-12-24',
     faciliteRevente: 0.85,
     decoteAnciennete: 1.06,
     tier: 4,
@@ -1827,10 +1833,20 @@ const BASE_GPUS: GpuPricing[] = [
     // avec la pénurie GDDR7/DRAM déjà documentée sur les RTX 5080/5090/5060 Ti
     // (même génération). Sanity check neuf×0,7 sur ces relevés ≈ 1022-1260€,
     // nettement au-dessus de l'ancien plafond (1050€).
-    min: 1000,
-    moyen: 1150,
-    max: 1350,
-    dateMaj: '2026-12-13',
+    //
+    // Corrigé le 2026-12-24 (vérification quotidienne IA) : le marché neuf
+    // s'est en fait détendu par rapport aux pics du 12-13 -- LDLC liste
+    // aujourd'hui plusieurs modèles entre 1079,95€ (MSI Ventus 3X) et
+    // 1349,95€ (ASUS PRIME/Gainward), nettement sous les 1459-1800€ relevés
+    // le 12-13. Une occasion pro (Materiel.net, Gainward Phantom) à 890,95€
+    // corrobore une occasion désormais sous l'ancien plancher (1000€).
+    // Sanity check neuf×0,7 sur la fourchette LDLC actuelle ≈ 756-945€,
+    // cohérent avec le nouveau moyen. Confiance modérée (marché très
+    // volatil, à reconfirmer si de nouveaux relevés divergent).
+    min: 850,
+    moyen: 1000,
+    max: 1250,
+    dateMaj: '2026-12-24',
     faciliteRevente: 0.9,
     decoteAnciennete: 1.07,
     tier: 5,
