@@ -1195,10 +1195,17 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 7 7700',
     marque: 'AMD',
     socket: 'AM5',
-    min: 155,
-    moyen: 180,
-    max: 205,
-    dateMaj: '2026-10-11',
+    // Corrigé le 2026-12-25 (vérification quotidienne IA) : base jamais
+    // réévaluée individuellement depuis le 10-11, retombée au-dessus du
+    // marché réel. Neuf actuel ~217-220€ (zeus-pc.com, relevé 10/11/2026),
+    // nettement sous les anciennes fiches catalogue LDLC (339,95€, prix
+    // plein tarif non représentatif) ; médiane de ventes réelles Leboncoin
+    // ~130€ (zeus-pc.com, 5 ventes oct. 2026) et annonces individuelles
+    // 120-200€ (cluster 150-185€) convergent sous l'ancien moyen (180€).
+    min: 135,
+    moyen: 160,
+    max: 190,
+    dateMaj: '2026-12-25',
     faciliteRevente: 0.78,
     decoteAnciennete: 1.02,
     tier: 4,

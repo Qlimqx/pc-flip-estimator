@@ -1370,10 +1370,20 @@ const BASE_GPUS: GpuPricing[] = [
     // jour (confiance modérée) -- ajustement prudent plutôt qu'un
     // alignement complet sur ces repères, à recibler avec une recherche
     // LeBonCoin directe au prochain cycle.
-    min: 900,
-    moyen: 1150,
-    max: 1700,
-    dateMaj: '2026-12-02',
+    //
+    // Re-corrigé le 2026-12-25 (vérification quotidienne IA) : la hausse
+    // tirée par la demande IA/LLM local semble s'être stabilisée, voire
+    // avoir reflué depuis début décembre plutôt que de continuer à grimper
+    // comme supposé le 12-02. Annonces LeBonCoin directes (cartes seules,
+    // hors PC complets, hors outlier isolé à 1900€) regroupées entre 740€
+    // et 1000€ (médiane ~825-850€), corroborées par 2 sources indépendantes
+    // sur la tendance de demande IA/LLM (d-central.tech, dev.to "Used RTX
+    // 3090 Buying Guide 2026"). moyen ramené de 1150 à 950€, min de 900 à
+    // 750€, max de 1700 à 1300€.
+    min: 750,
+    moyen: 950,
+    max: 1300,
+    dateMaj: '2026-12-25',
     faciliteRevente: 0.65,
     decoteAnciennete: 0.97,
     tier: 5,

@@ -5613,3 +5613,20 @@ rtx-4060-ti, gtx-1660-ti, gtx-1660, ryzen-5-2600, i5-3570k, ryzen-5-3600x, ryzen
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 39.18€ → 39.18€ (45% vs référence)
+
+### Vérifié par agent IA le 2026-12-25
+
+Budget du jour concentré sur la Priorité 1 (section "Rejetés" ci-dessus, ~70 entrées ce jour — très supérieur au budget quotidien habituel de ~20-25) : échantillon de 22 entrées sélectionnées parmi les plus récentes/volatiles et/ou jamais revérifiées individuellement depuis la création de la base (08-24/08-25). Pas de rotation Priorité 2 effectuée aujourd'hui (budget entièrement consommé par la Priorité 1) ; `verification-cursor.json` inchangé.
+
+**Confirmées correctes (aucun changement)** :
+ryzen-9-5950x, ryzen-9-5900x, ryzen-9-3900x, i9-12900k, i9-10900k, ryzen-7-5700x, ryzen-7-9800x3d, ryzen-7-7800x3d, ryzen-7-9700x, ryzen-7-7700x, rtx-3060, rtx-3060-ti, rtx-3070-ti, rtx-4060-ti, rx-6650-xt, rx-7600, rx-9070-xt, rtx-5060-ti (base), rtx-5070, rtx-5080.
+
+**Corrigées** :
+- **ryzen-7-7700** (cpu) : moyen 180€ → 160€ (min 155→135, max 205→190). Sources : zeus-pc.com (neuf ~217-220€, ventes réelles Leboncoin médiane ~130€, oct-nov 2026) + annonces Leboncoin individuelles 120-200€ consultées le 25/12/2026.
+- **RTX 3090** (gpu) : moyen 1150€ → 950€ (min 900→750, max 1700→1300). La hausse tirée par la demande IA/LLM local s'est stabilisée/reflué depuis début décembre. Sources : annonces Leboncoin directes (cartes seules) 740-1000€, d-central.tech, dev.to "Used RTX 3090 Buying Guide 2026".
+
+**Points de vigilance signalés (pas d'action aujourd'hui)** :
+- **i9-12900k** : valeur actuelle confirmée par sanity-check neuf×0,7, mais sans annonce Leboncoin/eBay.fr directe et datée trouvée aujourd'hui — à revérifier avec une recherche plus ciblée.
+- **RTX 5060 Ti** : la base manuelle (660€ moyen) est confirmée cohérente avec le marché réel (occasion attendue ≈620-765€ selon 3 sources indépendantes : Notebookcheck, WCCFTech, Overclocking.com). Mais le prix **actuellement affiché sur le site** vient de l'override eBay actif (`gpuOverrides.json`, moyen=960,74€, maj 2026-12-23, hors périmètre de cette routine) et semble surestimé (+~45% vs le marché réel observé) sans avoir dépassé le seuil de rejet à 60% de l'agent quotidien. À signaler pour relecture humaine du pipeline eBay/agent quotidien, car c'est le même type de dérive (override surestimé non rejeté) qui avait causé l'incident du 2026-09-27.
+
+**RAM/stockage** : vérification légère (quelques recherches web sur la tendance pénurie DRAM/NAND de décembre 2026). Aucune donnée FR précise et datée contredisant les tarifs actuels (`ram.ts` DDR5 relevé le 12-18, `storage.ts` NVMe relevé le 11-30) de plus de 20% — aucun changement.
