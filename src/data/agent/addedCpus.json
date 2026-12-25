@@ -301,5 +301,39 @@
       "annoncesVues": 7,
       "vendeursDistincts": 6
     }
+  },
+  {
+    "id": "i3-3240",
+    "nom": "Intel Core i3-3240",
+    "marque": "Intel",
+    "min": 10.54,
+    "moyen": 12.4,
+    "max": 14.26,
+    "dateMaj": "2026-12-25",
+    "faciliteRevente": 0.2,
+    "decoteAnciennete": 0.65,
+    "tier": 1,
+    "socket": "LGA1155",
+    "agent": {
+      "ajouteLe": "2026-12-25",
+      "confiance": "moyenne",
+      "sources": [
+        "eBay Browse FR (annonces d'occasion, prix demandés)",
+        "en.wikipedia.org"
+      ],
+      "prixEstimeDepuisNeuf": false,
+      "prixSaisiParDemandeur": false,
+      "attributsEstimes": [
+        "tier",
+        "faciliteRevente",
+        "decoteAnciennete",
+        "socket"
+      ],
+      "voisinReference": "i3-7100",
+      "echantillons": 14,
+      "prixNeufIndicatif": null,
+      "annoncesVues": 6,
+      "vendeursDistincts": 3
+    }
   }
 ]

@@ -3,17 +3,17 @@
     "min": 52.7,
     "moyen": 82,
     "max": 104.7,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 8,
     "rawCount": 11
   },
   "gtx-1050-ti": {
-    "min": 104.47,
-    "moyen": 122.9,
-    "max": 141.34,
-    "dateMaj": "2026-12-24",
-    "sampleCount": 22,
-    "rawCount": 42
+    "min": 111.17,
+    "moyen": 130.79,
+    "max": 150.41,
+    "dateMaj": "2026-12-25",
+    "sampleCount": 18,
+    "rawCount": 40
   },
   "gtx-1060-3gb": {
     "min": 55,
@@ -83,7 +83,7 @@
     "min": 54.89,
     "moyen": 64.58,
     "max": 74.27,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 9,
     "rawCount": 21
   },
@@ -91,9 +91,9 @@
     "min": 21,
     "moyen": 27.22,
     "max": 37.1,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 8,
-    "rawCount": 23
+    "rawCount": 22
   },
   "gtx-660": {
     "min": 33.52,
@@ -107,7 +107,7 @@
     "min": 33.48,
     "moyen": 37.1,
     "max": 54.11,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 5,
     "rawCount": 20
   },
@@ -115,7 +115,7 @@
     "min": 42.3,
     "moyen": 52.7,
     "max": 73.5,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 9,
     "rawCount": 17
   },
@@ -131,7 +131,7 @@
     "min": 72.64,
     "moyen": 85.46,
     "max": 98.28,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 24,
     "rawCount": 50
   },
@@ -147,7 +147,7 @@
     "min": 18.27,
     "moyen": 21.5,
     "max": 24.73,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 11,
     "rawCount": 17
   },
@@ -155,7 +155,7 @@
     "min": 31.9,
     "moyen": 39.18,
     "max": 49.95,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 4,
     "rawCount": 6
   },
@@ -163,7 +163,7 @@
     "min": 42.3,
     "moyen": 55,
     "max": 79.72,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 5,
     "rawCount": 9
   },
@@ -224,18 +224,18 @@
     "rawCount": 50
   },
   "rtx-3080": {
-    "min": 539.58,
-    "moyen": 634.8,
-    "max": 730.02,
-    "dateMaj": "2026-12-24",
-    "sampleCount": 25,
+    "min": 569.25,
+    "moyen": 669.7,
+    "max": 770.16,
+    "dateMaj": "2026-12-25",
+    "sampleCount": 29,
     "rawCount": 50
   },
   "rtx-3080-ti": {
-    "min": 759.99,
+    "min": 618.7,
     "moyen": 894.1,
-    "max": 1028.21,
-    "dateMaj": "2026-12-24",
+    "max": 1250,
+    "dateMaj": "2026-12-25",
     "sampleCount": 11,
     "rawCount": 19
   },
@@ -266,10 +266,10 @@
   "rtx-4080-super": {
     "min": 1230.7,
     "moyen": 1506.1,
-    "max": 2569.58,
-    "dateMaj": "2026-12-21",
+    "max": 2639.63,
+    "dateMaj": "2026-12-25",
     "sampleCount": 4,
-    "rawCount": 6
+    "rawCount": 5
   },
   "rtx-4090": {
     "min": 2046.7,
@@ -291,7 +291,7 @@
     "min": 6586.7,
     "moyen": 8486.7,
     "max": 9684.19,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 11,
     "rawCount": 12
   },
@@ -299,15 +299,15 @@
     "min": 37.09,
     "moyen": 42.45,
     "max": 63.1,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 4,
     "rawCount": 14
   },
   "rx-480": {
-    "min": 106.28,
+    "min": 96.43,
     "moyen": 146.3,
     "max": 167.1,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 4,
     "rawCount": 10
   },
@@ -328,18 +328,18 @@
     "rawCount": 20
   },
   "rx-580": {
-    "min": 106.68,
-    "moyen": 125.5,
-    "max": 144.32,
-    "dateMaj": "2026-12-21",
-    "sampleCount": 18,
-    "rawCount": 41
+    "min": 111.09,
+    "moyen": 130.7,
+    "max": 150.3,
+    "dateMaj": "2026-12-25",
+    "sampleCount": 15,
+    "rawCount": 45
   },
   "rx-6600": {
     "min": 250.3,
     "moyen": 291.9,
     "max": 358.8,
-    "dateMaj": "2026-12-24",
+    "dateMaj": "2026-12-25",
     "sampleCount": 5,
     "rawCount": 13
   },
@@ -377,10 +377,10 @@
   },
   "rx-6900-xt": {
     "min": 618.7,
-    "moyen": 720.7,
-    "max": 941.89,
-    "dateMaj": "2026-12-24",
-    "sampleCount": 5,
+    "moyen": 771.06,
+    "max": 1071.4,
+    "dateMaj": "2026-12-25",
+    "sampleCount": 6,
     "rawCount": 7
   }
 }
