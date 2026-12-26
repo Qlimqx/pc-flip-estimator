@@ -1164,14 +1164,16 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 3060 Ti',
     marque: 'NVIDIA',
     vramGo: 8,
-    // Corrigé le 2026-11-11 : base figée depuis le 08-24. 2 sources
-    // indépendantes au-dessus de l'ancien moyen (220€) : vente LeBonCoin
-    // conclue à 310€ (8Go), LDLC occasion (revendeur certifié) Gigabyte
-    // GAMING OC 8G à 319,95€.
-    min: 220,
-    moyen: 270,
-    max: 320,
-    dateMaj: '2026-11-11',
+    // Corrigé le 2026-12-26 (vérification quotidienne IA) : carte en fin de
+    // vie commerciale (remplacée par la RTX 5060 Ti 8Go), neuf résiduel
+    // ~399,95€ (LDLC/NVIDIA Marketplace). 3 annonces LeBonCoin indépendantes
+    // de cartes seules (Ventus 2X 8G 190€, Founders Edition 200-250€) plus
+    // une source d'analyse de marché (Accio, ~200-230€) convergent nettement
+    // sous l'ancien moyen (270€), devenu trop élevé depuis le 11-11.
+    min: 180,
+    moyen: 225,
+    max: 270,
+    dateMaj: '2026-12-26',
     faciliteRevente: 0.78,
     decoteAnciennete: 0.99,
     tier: 3,

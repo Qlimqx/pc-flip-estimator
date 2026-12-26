@@ -5635,3 +5635,20 @@ ryzen-9-5950x, ryzen-9-5900x, ryzen-9-3900x, i9-12900k, i9-10900k, ryzen-7-5700x
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 39.18€ → 39.18€ (45% vs référence)
+
+### Vérifié par agent IA le 2026-12-26
+
+Section "Rejetés" du jour inhabituellement volumineuse (~69 entrées, écarts eBay purement mécaniques jusqu'à +730%, cf. README du pipeline : historique d'incidents similaires). Budget quotidien concentré sur un échantillon de 15 entrées Priorité 1 ciblant le matériel réellement volatil (RTX 20xx-50xx, RX 5000-9000, Ryzen 3000-9000, Intel 10e-12e gen), en excluant celles déjà confirmées/corrigées dans les 1-3 dernières semaines (ryzen-7-9800x3d, ryzen-7-7800x3d, ryzen-7-5700x, ryzen-5-3600, ryzen-7-7700, rtx-5070-ti, rtx-5060, i7-10700k, rx-7800-xt, rtx-3090, i9-10900k — déjà revues 2026-12-13/20/21/24/25). Pas de rotation Priorité 2 effectuée aujourd'hui (budget entièrement consommé par la Priorité 1) ; `verification-cursor.json` inchangé.
+
+**Confirmées correctes (aucun changement, écart <15% avec recherche web + sanity-check neuf×0,7)** :
+rtx-4060-ti, i9-12900k, rtx-5070 (voir point de vigilance ci-dessous), ryzen-7-7700x, rx-5700-xt, ryzen-7-9700x (voir vigilance), rx-9070-xt, i7-10700kf, rtx-3050, rtx-3060 (gpu), rtx-3070-ti, ryzen-7-3800x, rx-7600.
+
+**Corrigée** :
+- **rtx-3060-ti** (gpu) : moyen 270€ → 225€ (min 220→180, max 320→270). La carte est en fin de vie commerciale (remplacée par la RTX 5060 Ti 8Go), neuf résiduel ~399,95€ (LDLC/NVIDIA Marketplace). 3 annonces LeBonCoin indépendantes de cartes seules convergent nettement sous l'ancien moyen : MSI Ventus 2X 8G 190€, Founders Edition 200-250€ (Rouen), plus une source d'analyse de marché tierce (Accio) à 200-230€. Base figée depuis le 11-11, jamais individuellement revérifiée depuis.
+
+**Points de vigilance signalés (pas d'action aujourd'hui, écart sous le seuil de correction mais à resurveiller)** :
+- **rtx-5070** : recherche web (LDLC Gigabyte WINDFORCE 779,95€/GAMING OC 719,95€ neuf, pénurie GDDR7) implique une occasion sanity-check ≈525-560€, et une annonce LeBonCoin directe à 545€ (très bon état), toutes deux sous le minimum actuel de la base (650€). Écart sur le moyen (720€ vs ~650€ estimé) reste <15%, donc pas de correction aujourd'hui, mais le minimum de la fourchette parait possiblement un peu haut. Échantillon occasion encore mince (2 annonces exploitables) — à revérifier avec plus de données avant d'agir.
+- **ryzen-7-9700x** : aucune annonce LeBonCoin/eBay directe trouvée aujourd'hui pour confirmer la base (165/205/245€, maj 10-13 avec sourcing LeBonCoin solide à l'époque) ; extrapolation depuis le neuf actuel (TopAchat/LDLC/Materiel.net convergent ~350-360€) suggère un moyen un peu plus haut (~230€), mais écart <15% et confiance basse (pas de source occasion directe) — pas de changement.
+- **i9-12900k** : toujours sans annonce LeBonCoin/eBay.fr de CPU seul trouvée (uniquement des PC complets dans les résultats web) ; confirmée comme le 12-25, signalé une seconde fois pour une recherche manuelle plus ciblée si possible.
+
+**RAM/stockage** : vérification légère (lecture `ram.ts`/`storage.ts` + recherches web France sur DDR4/DDR5/NVMe/SATA, 26/12/2026). Formules globalement cohérentes, aucun écart confirmé >20%. Seul point à resurveiller : NVMe 1To occasion (formule 115€, 2 annonces LeBonCoin trouvées à 130-150€, écart ~13-23% à la limite mais échantillon trop faible pour trancher) — à reconfirmer au prochain cycle avec plus de données avant d'ajuster.
