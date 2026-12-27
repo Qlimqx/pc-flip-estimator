@@ -5584,3 +5584,25 @@ rtx-4060-ti, i9-12900k, rtx-5070 (voir point de vigilance ci-dessous), ryzen-7-7
 - **R9 280X** (gpu) : 55€ → 55€ (57% vs référence)
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 39.18€ → 39.18€ (45% vs référence)
+
+### Vérifié par agent IA le 2026-12-27
+
+Section "Rejetés" du jour à nouveau très volumineuse (~70 entrées). Priorité 1 : échantillon de 8 entrées ciblant le matériel récent/volatil (RTX 20xx, RTX 4070, RX 6000) non revérifié individuellement dans les 1-3 dernières semaines (le reste des RTX 30xx-50xx/Ryzen 3000-9000/Intel 10-12e gen de la liste a déjà été confirmé ou corrigé les 2026-12-24/25/26, cf. sections précédentes — confirmé par continuité, pas rechecké une 4e fois de suite). Priorité 2 : reprise de la rotation matériel récent (curseur à l'arrêt depuis le 12-24, budget consommé par la Priorité 1 les 3 jours précédents) — 10 entrées CPU (Ryzen 5000/Intel 11e-13e gen jamais réévaluées individuellement depuis la création de la base le 08-24/25) + 1 entrée bonus issue des "Écarts notables acceptés" (rx-6600, déjà flaguée en vigilance le 12-19).
+
+**Confirmées correctes (aucun changement, écart <15% avec recherche web + sanity-check neuf×0,7, ou signaux insuffisants/contradictoires pour trancher)** :
+rtx-4070, ryzen-5-3600x, rtx-2070-super, rtx-2080-ti, rx-6600-xt, ryzen-5-5600x, i5-11600k, i5-12400f, i9-11900k, ryzen-7-5800x (sanity-check neuf×0,7 très cohérent), ryzen-7-5800x3d, i5-12600k, i7-12700k, i9-12900ks.
+
+**Corrigée** :
+- **rtx-2060** (gpu) : moyen 155€ → 130€ (min 115→100, max 195→165). 6 annonces LeBonCoin indépendantes de cartes 6Go seules (hors variante Super) : Gigabyte 130€, Asus OC 130€, KFA2 120€, Palit 120€, EVGA 140€, Gigabyte OC 90€ — médiane ~125€, nettement sous l'ancien moyen. Écart -19%, hors tolérance mais largement corroboré (6 sources).
+
+**Points de vigilance signalés (pas d'action aujourd'hui, données insuffisantes ou contradictoires)** :
+- **rtx-2070** et **rtx-2080** (non-Super/non-Ti) : aucune annonce LeBonCoin/eBay.fr de carte seule exploitable trouvée (uniquement des PC complets ou la mauvaise variante dans les résultats) — bases non réévaluées individuellement depuis respectivement le 12-02 et le 10-25 ; à cibler en priorité avec une recherche plus précise au prochain cycle.
+- **i5-13400f** : signaux neuf contradictoires (LDLC/Materiel.net ~149,95€ vs un comparateur à 275,67€ pour la même référence) — base inchangée faute de pouvoir trancher, à revérifier.
+- **rx-6600** : toujours aucune annonce LeBonCoin peer-to-peer directe trouvée malgré 2 tentatives (12-19 et aujourd'hui) ; seul le ratio neuf×0,7 (~385€) s'écarte franchement de la base (235€), mais ce n'est qu'un recoupement secondaire, pas une source occasion directe — inchangé, à cibler spécifiquement au prochain cycle.
+- **rtx-5060-ti** (base manuelle) : re-signalé pour mémoire (3e signalement consécutif, 12-25/12-26/12-27) — le prix affiché sur le site vient de l'override eBay (`gpuOverrides.json`), nettement au-dessus de la base et du marché réel, même type de dérive que l'incident du 2026-09-27. Hors périmètre de cette routine (moteur/override, pas donnée de base).
+
+**RAM/stockage** : vérification légère (recherches web FR sur DDR4 16Go, DDR5 32Go, NVMe 1To, 27/12/2026). ddr4 : 2 points occasion trouvés (Rakuten ~60€, Vinted SO-DIMM 40€) sous la base actuelle (88€ pour 16Go) mais échantillon trop faible/hétérogène (formats différents) pour trancher — inchangé. ddr5 : signaux contradictoires, fourchette LeBonCoin très large (120-440€ pour 32Go) incluant une vente négociée non datée à 190€ bien sous la base (416€) mais aussi des demandes à 440€ proches du neuf — inchangé, à revérifier avec des annonces datées. nvme : toujours aucune annonce occasion NVMe (non-SATA) directe trouvée, le flag du 12-26 (130-150€ vs 115€ formule) reste non confirmé/non infirmé — inchangé.
+
+Curseur `verification-cursor.json` avancé (lastIndex 73 → 85) avec la liste des 10 CPU traités en Priorité 2 aujourd'hui.
+
+*(Note technique : les commits des 2026-12-26 et 2026-12-27 précédant cette routine existaient localement mais n'avaient pas encore atteint `origin/main` dans ce conteneur — resynchronisé en début de session via fetch/fast-forward, aucune perte de données, aucune action corrective supplémentaire nécessaire.)*

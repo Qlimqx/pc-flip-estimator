@@ -932,10 +932,24 @@ const BASE_GPUS: GpuPricing[] = [
     // au-dessus de l'ancien moyen (140€). Hausse modérée (+10-15%),
     // nettement sous le signal du pipeline eBay (224€, retenu comme trop
     // haut par rapport aux relevés directs).
-    min: 115,
-    moyen: 155,
-    max: 195,
-    dateMaj: '2026-11-17',
+    //
+    // Recorrigé le 2026-12-27 (vérification quotidienne IA) : léger retour
+    // en arrière après 6 semaines. 6 annonces LeBonCoin indépendantes de
+    // cartes 6Go seules (hors variante Super) relevées ce jour : Gigabyte
+    // 130€, Asus OC 130€, KFA2 120€, Palit 120€, EVGA 140€, Gigabyte OC
+    // 90€ -- médiane ~125€, nettement sous l'ancien moyen (155€). Écart
+    // (-19%) hors tolérance (~15%) mais corroboré par 6 sources
+    // convergentes, donc action malgré un changement <30% (seuil des 2
+    // sources strictes non requis mais largement dépassé). Signalé pour
+    // mémoire : le prix actuellement affiché sur le site vient de
+    // l'override eBay (`gpuOverrides.json`, ~240€, hors périmètre de cette
+    // routine) qui reste nettement au-dessus de cette base et du marché
+    // réel observé -- même type de dérive (override surestimé non
+    // rejeté par le pipeline) que l'incident du 2026-09-27, à surveiller.
+    min: 100,
+    moyen: 130,
+    max: 165,
+    dateMaj: '2026-12-27',
     faciliteRevente: 0.65,
     decoteAnciennete: 0.92,
     tier: 2,
