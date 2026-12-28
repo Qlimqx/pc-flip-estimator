@@ -1,8 +1,8 @@
 {
-  "lastIndex": 85,
-  "lastRunDate": "2026-12-27",
+  "lastIndex": 95,
+  "lastRunDate": "2026-12-28",
   "lastProcessed": [
-    "ryzen-5-5600x", "i5-11600k", "i5-12400f", "i9-11900k", "ryzen-7-5800x",
-    "ryzen-7-5800x3d", "i5-13400f", "i5-12600k", "i7-12700k", "i9-12900ks"
+    "ryzen-5-7600", "ryzen-5-7600x", "i5-13600k", "i5-13500", "i5-14400f",
+    "i5-14600kf", "ryzen-9-7900x", "i7-13700kf", "i7-13700k", "ryzen-9-7900x3d"
   ]
 }

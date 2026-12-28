@@ -1094,20 +1094,18 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RX 6600',
     marque: 'AMD',
     vramGo: 8,
-    // Corrigé le 2026-12-19 (vérification quotidienne IA) : base figée
-    // depuis le 08-24, jamais réévaluée alors que l'override eBay (effectif
-    // 275.95€, 6 échantillons, maj 12-17) s'en est nettement écarté. Prix
-    // neuf actuel (comparateur-gamer.fr/Amazon.fr, 460-612€) implique via le
-    // ratio 0.7 une occasion ~322-428€, cohérent en direction avec
-    // l'override mais sans annonce LeBonCoin peer-to-peer directe trouvée ce
-    // jour (confiance modérée) -- correction prudente sous le niveau de
-    // l'override plutôt qu'un alignement complet. moyen relevé de 185 à
-    // 235€ (min 155->210, max 215->270), à reconfirmer via une recherche
-    // LeBonCoin directe au prochain passage sur ce composant.
-    min: 210,
-    moyen: 235,
-    max: 270,
-    dateMaj: '2026-12-19',
+    // Recorrigé le 2026-12-28 (vérification quotidienne IA) : 1res annonces
+    // LeBonCoin peer-to-peer directes trouvées pour ce composant (3
+    // tentatives infructueuses les 12-19/12-27) -- 2 cartes seules RX 6600
+    // (non-XT) : Sapphire Pulse 180€, Sapphire (modèle standard) 200€,
+    // médiane ~190€, nettement sous la base du 12-19 (235€, fixée faute de
+    // mieux sur un ratio neuf indirect) et sous l'override eBay (effectif
+    // 302,29€ au 12-28, qui reste hors périmètre de cette routine). moyen
+    // ramené de 235 à 195€ (min 210->165, max 270->225).
+    min: 165,
+    moyen: 195,
+    max: 225,
+    dateMaj: '2026-12-28',
     faciliteRevente: 0.68,
     decoteAnciennete: 0.97,
     tier: 3,
@@ -1812,21 +1810,24 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 5060 Ti',
     marque: 'NVIDIA',
     vramGo: 16,
-    // Corrigé le 2026-11-16 (agent IA quotidien) : base figée depuis le
-    // 10-07, non réévaluée depuis la pénurie mondiale de mémoire GDDR7
-    // (même cause que la RTX 5080, voir plus haut) qui a fait grimper le
-    // neuf France de cette carte 16Go de ~550-600€ à 819,95-839,95€ chez
-    // LDLC/Materiel.net (ASUS Dual/Prime, MSI Ventus 2X OC Plus, Gigabyte
-    // Aero OC), voire 999,95-1079,95€ sur les modèles haut de gamme ;
-    // confirmé par tech-insider.org (02/11, PNY à 799,99$ sur le store US
-    // Nvidia, +87% vs MSRP 429$) et TweakTown/NoobFeed/TechPowerUp (médiane
-    // US passée de 429$ à ~800-805$). Occasion relevée proportionnellement
-    // (~70-85% du neuf actuel), nettement sous la valeur eBay rejetée par
-    // le pipeline (865.35€) mais corroborant sa direction.
-    min: 580,
-    moyen: 660,
-    max: 760,
-    dateMaj: '2026-11-16',
+    // Recorrigé le 2026-12-28 (vérification quotidienne IA) : la pénurie
+    // GDDR7 qui justifiait la hausse du 11-16 s'est nettement résorbée.
+    // Neuf France 16Go aujourd'hui ~469,99-579€ sur la marketplace NVIDIA FR
+    // (ASUS Prime O16G 549€, Gigabyte Gaming OC 16G 579€, MSI Gaming OC 16G
+    // 559€, Gainward Python III OC 469,99€ en promo) -- loin des
+    // 819,95-1079,95€ relevés en novembre. Occasion confirmée en direct sur
+    // LeBonCoin : MSI Inspire 2X 16Go "neuve jamais ouverte" 500€, Gigabyte
+    // Eagle Max OC 16Go "très bon état" 560€ ; un témoignage récurrent situe
+    // aussi des 16Go d'occasion courantes autour de 300€. Sanity-check
+    // neuf×0,7 ≈ 330-405€. moyen ramené de 660 à 440€ (min 580->380, max
+    // 760->520), au centre de ces repères. Note : le prix effectif affiché
+    // sur le site vient de l'override eBay (gpuOverrides.json, ~960€),
+    // nettement au-dessus de cette base révisée -- hors périmètre de cette
+    // routine (voir PRICE_REVIEW.md, signalé depuis le 12-25).
+    min: 380,
+    moyen: 440,
+    max: 520,
+    dateMaj: '2026-12-28',
     faciliteRevente: 0.85,
     decoteAnciennete: 1.06,
     tier: 5,
