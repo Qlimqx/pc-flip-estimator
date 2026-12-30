@@ -3,7 +3,7 @@
     "min": 26.7,
     "moyen": 34.9,
     "max": 56.99,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 6,
     "rawCount": 6
   },
@@ -11,23 +11,23 @@
     "min": 52.7,
     "moyen": 65,
     "max": 83.9,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 5,
     "rawCount": 8
   },
   "i3-3240": {
-    "min": 10.07,
-    "moyen": 11.85,
-    "max": 13.63,
-    "dateMaj": "2026-12-29",
-    "sampleCount": 13,
+    "min": 10.54,
+    "moyen": 12.4,
+    "max": 14.26,
+    "dateMaj": "2026-12-30",
+    "sampleCount": 14,
     "rawCount": 36
   },
   "i3-4150": {
     "min": 8.07,
     "moyen": 9.49,
     "max": 10.91,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 21,
     "rawCount": 39
   },
@@ -35,7 +35,7 @@
     "min": 9.86,
     "moyen": 11.6,
     "max": 13.34,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 7,
     "rawCount": 38
   },
@@ -43,23 +43,23 @@
     "min": 9.18,
     "moyen": 10.8,
     "max": 12.42,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 23,
     "rawCount": 50
   },
   "i3-7100": {
-    "min": 10.97,
-    "moyen": 12.9,
-    "max": 14.84,
-    "dateMaj": "2026-12-24",
-    "sampleCount": 15,
-    "rawCount": 49
+    "min": 15.1,
+    "moyen": 17.76,
+    "max": 20.42,
+    "dateMaj": "2026-12-30",
+    "sampleCount": 10,
+    "rawCount": 50
   },
   "i3-8100": {
     "min": 15.26,
     "moyen": 17.95,
     "max": 20.64,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 18,
     "rawCount": 50
   },
@@ -67,7 +67,7 @@
     "min": 30,
     "moyen": 41.79,
     "max": 42.59,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 6,
     "rawCount": 12
   },
@@ -91,7 +91,7 @@
     "min": 18.27,
     "moyen": 21.5,
     "max": 24.73,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 11,
     "rawCount": 16
   },
@@ -99,7 +99,7 @@
     "min": 22.05,
     "moyen": 25.94,
     "max": 29.83,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 4,
     "rawCount": 29
   },
@@ -107,7 +107,7 @@
     "min": 27.51,
     "moyen": 32.37,
     "max": 37.23,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 10,
     "rawCount": 32
   },
@@ -115,7 +115,7 @@
     "min": 22.7,
     "moyen": 26.7,
     "max": 30.71,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 22,
     "rawCount": 50
   },
@@ -123,7 +123,7 @@
     "min": 26.78,
     "moyen": 36.45,
     "max": 52.7,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 9,
     "rawCount": 17
   },
@@ -131,7 +131,7 @@
     "min": 66.95,
     "moyen": 78.76,
     "max": 90.57,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 18,
     "rawCount": 39
   },
@@ -139,7 +139,7 @@
     "min": 52.53,
     "moyen": 61.8,
     "max": 71.07,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 12,
     "rawCount": 32
   },
@@ -147,15 +147,15 @@
     "min": 37.9,
     "moyen": 51.56,
     "max": 82.2,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 7,
     "rawCount": 12
   },
   "i5-8400": {
-    "min": 38.5,
-    "moyen": 45.3,
-    "max": 52.09,
-    "dateMaj": "2026-12-29",
+    "min": 38.05,
+    "moyen": 44.77,
+    "max": 51.49,
+    "dateMaj": "2026-12-30",
     "sampleCount": 8,
     "rawCount": 16
   },
@@ -163,15 +163,15 @@
     "min": 34.19,
     "moyen": 40.22,
     "max": 46.25,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 11,
-    "rawCount": 27
+    "rawCount": 28
   },
   "i5-8600k": {
     "min": 47.5,
     "moyen": 52.13,
     "max": 65,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 8,
     "rawCount": 9
   },
@@ -184,11 +184,11 @@
     "rawCount": 8
   },
   "i5-9600k": {
-    "min": 67.28,
-    "moyen": 79.15,
-    "max": 91.02,
-    "dateMaj": "2026-12-29",
-    "sampleCount": 12,
+    "min": 63.23,
+    "moyen": 74.39,
+    "max": 85.55,
+    "dateMaj": "2026-12-30",
+    "sampleCount": 11,
     "rawCount": 18
   },
   "i7-10700kf": {
@@ -200,10 +200,10 @@
     "rawCount": 5
   },
   "i7-3770k": {
-    "min": 47.24,
+    "min": 56.42,
     "moyen": 74.03,
     "max": 92.22,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 5,
     "rawCount": 7
   },
@@ -243,9 +243,9 @@
     "min": 74.9,
     "moyen": 103.84,
     "max": 109.19,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 5,
-    "rawCount": 21
+    "rawCount": 20
   },
   "i7-8700k": {
     "min": 143.91,
@@ -275,7 +275,7 @@
     "min": 31.9,
     "moyen": 31.9,
     "max": 47.5,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 5,
     "rawCount": 10
   },
@@ -283,7 +283,7 @@
     "min": 43.01,
     "moyen": 50.6,
     "max": 58.19,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 6,
     "rawCount": 13
   },
@@ -315,7 +315,7 @@
     "min": 83.23,
     "moyen": 97.92,
     "max": 112.61,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 7,
     "rawCount": 16
   },
@@ -323,7 +323,7 @@
     "min": 93.59,
     "moyen": 104.7,
     "max": 144.21,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 4,
     "rawCount": 6
   },
@@ -339,7 +339,7 @@
     "min": 94.3,
     "moyen": 120.3,
     "max": 146.3,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 4,
     "rawCount": 6
   },
@@ -355,7 +355,7 @@
     "min": 104.7,
     "moyen": 124.75,
     "max": 204.53,
-    "dateMaj": "2026-12-29",
+    "dateMaj": "2026-12-30",
     "sampleCount": 6,
     "rawCount": 7
   },
@@ -408,12 +408,12 @@
     "rawCount": 6
   },
   "ryzen-9-3900x": {
-    "min": 229.71,
-    "moyen": 270.25,
-    "max": 310.79,
-    "dateMaj": "2026-12-27",
-    "sampleCount": 7,
-    "rawCount": 9
+    "min": 217.26,
+    "moyen": 255.6,
+    "max": 293.94,
+    "dateMaj": "2026-12-30",
+    "sampleCount": 6,
+    "rawCount": 8
   },
   "ryzen-9-5900x": {
     "min": 230,
