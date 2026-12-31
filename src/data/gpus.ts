@@ -1482,10 +1482,18 @@ const BASE_GPUS: GpuPricing[] = [
     nom: 'RTX 4060',
     marque: 'NVIDIA',
     vramGo: 8,
-    min: 200,
-    moyen: 240,
-    max: 280,
-    dateMaj: '2026-10-23',
+    // Corrigé le 2026-12-31 (vérification quotidienne IA, priorité 2 --
+    // jamais réévaluée individuellement depuis la création de la base).
+    // 4 sources indépendantes convergentes : LeBonCoin (PNY 8Go 245€, MSI
+    // Ventus 2X Black OC 300€, carte 8Go 299€), Materiel.net occasion
+    // (Gainward Python II 331,45€), LDLC reconditionné (ASUS Dual EVO OC
+    // 8G 299,99€), Rakuten occasion (dès 280€). Fourchette observée
+    // 245-331€, nettement au-dessus de l'ancien moyen (240€, +17%),
+    // cohérent avec la pénurie mémoire documentée sur ce segment.
+    min: 220,
+    moyen: 280,
+    max: 330,
+    dateMaj: '2026-12-31',
     faciliteRevente: 0.92,
     decoteAnciennete: 1.03,
     tier: 4,
