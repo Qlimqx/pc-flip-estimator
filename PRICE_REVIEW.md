@@ -5512,3 +5512,90 @@ Curseur `verification-cursor.json` avancé (lastIndex 104 → 111). Note : `rx-7
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 39.18€ → 39.18€ (45% vs référence)
 - **Radeon HD 6870** (gpu) : 25.66€ → 25.66€ (28% vs référence)
+
+### Vérifié par agent IA le 2027-01-01
+
+**Constat préalable** : la section "Rejetés" du jour reste massive (79
+entrées, quasi tout le catalogue) avec des écarts eBay-pipeline très
+majoritairement +70% à +670% (ex. RTX 3090 +440%, GTX 750 Ti +671%), sur
+des composants anciens et stables sans raison de marché -- même diagnostic
+que les 12-24/12-31 : artefact de mesure côté pipeline eBay, pas un vrai
+mouvement. La seule entrée réellement nouvelle dans ce lot (jamais vue dans
+les "Rejetés" des jours précédents) est **Intel Core Ultra 7 265K** ; les
+~74 autres sont des répétitions déjà vérifiées individuellement par
+recherche web réelle lors des passages précédents (12-13 à 12-31, voir
+sections archivées) sans changement de base depuis -- verdict reconduit
+tel quel, aucune nouvelle recherche sur ces répétitions.
+
+**Méthode** : budget ~22 entrées, combinant Priorité 1 (la seule entrée
+neuve du jour) et Priorité 2 (rotation `verification-cursor.json`,
+111→17 après bouclage sur la liste réduite de 113 composants récents/
+volatils, + rattrapage de `rx-7900-xtx`/`rtx-4090` explicitement signalés
+en attente depuis le 12-31). 3 agents de recherche web en parallèle
+(LDLC/TopAchat/Materiel.net/Amazon/Grosbill/Cdiscount/Rue du Commerce pour
+le neuf ; LeBonCoin/Vinted/eBay.fr/eBay.de/Amazon occasion pour
+l'occasion ; sanity-check neuf×0,7), sans jamais utiliser le chiffre
+eBay-pipeline comme référence.
+
+**Résultat : 1 correction sur 22 entrées vérifiées.**
+
+**Corrigée (1)** :
+- **rtx-5080** (gpu) : 1100/1250/1500€ → **1550/1800/2050€** (dateMaj
+  2027-01-01). 2 sources indépendantes convergentes : mon7up.fr (déc. 2026,
+  mis à jour) situe le marché LeBonCoin/Vinted actuel à 1700-1900€ (état
+  neuf/très bon état), cohérent avec la médiane Flipdeal (nov. 2026) citée
+  par le même article (1700€) ; confirmé côté neuf par la trajectoire LDLC
+  (1749,95€ le 13/09 → 1849,95€ le 09/10 → 2129,95€ le 09/11,
+  kami-labs.fr) et d'autres enseignes à 1799-2050€ début novembre, sans
+  signe de baisse. Le correctif du 12-05 (1250€) s'appuyait sur des
+  comparateurs généralistes USD (resaleprices.com/jawa.gg) moins fiables
+  pour le marché FR que les données LeBonCoin directes d'aujourd'hui.
+
+**Confirmées correctes, aucun changement (21)** :
+- **core-ultra-7-265k** (Priorité 1, nouvelle entrée) : 220/255/290€
+  confirmé -- neuf box 350-385€ / tray 315-330€ (Pixmania, Grosbill,
+  eBay.de), ratio×0,7 ≈ 245-270€, cohérent avec le moyen actuel. Pas
+  d'annonce occasion directe (CPU trop récent), aucun signal contraire.
+- CPU AM4/LGA1200 discontinués (aucune source fiable ne converge sur un
+  changement >30%, comparateurs souvent périmés/contradictoires ou
+  mélangeant des variantes K/KF/XT/F) : `i3-10100f`, `ryzen-3-3200g`,
+  `ryzen-3-3100`, `ryzen-3-3300x`, `i5-10400f`, `ryzen-5-3600x`,
+  `i5-11400f`, `i5-10600k`, `ryzen-5-4600g`, `i7-10700kf`, `i7-10700k`,
+  `i9-10900k`, `ryzen-5-3600`, `ryzen-7-3700x` (point de vigilance : un
+  signal isolé "Amazon occasion" à 156€ au-dessus du max actuel 115€,
+  une seule source, pas de changement sans convergence), `ryzen-7-3800x`,
+  `ryzen-9-3900x`, `ryzen-9-3950x`.
+- GPU haut de gamme : `rtx-5090` (confirmé 5200/5800/6500€ -- pénurie
+  GDDR7 documentée, neuf plancher ≥5300€, occasion "n'a jamais vraiment
+  baissé" ; l'override eBay à 8486€ reste écarté comme aberrant, signalé
+  ci-dessous), `rx-7900-xtx` (confirmé, données contradictoires -- annonces
+  LeBonCoin 700-750€ vs un comparateur affichant un pic aberrant 4634€ --
+  aucune convergence fiable, rattrapage du 12-31), `rtx-4090` (confirmé
+  2050/2350/2900€, occasion FR/DE dans la fourchette malgré une forte
+  tension sur le neuf, rattrapage du 12-31).
+
+**RAM/stockage** : vérification légère (recherche web, quelques requêtes).
+`ddr4` : kits 16Go occasion LeBonCoin/Vinted/Rakuten 69-105€ (médiane
+~85-95€) vs 5,5€/Go actuel (88€ pour 16Go) -- dans la tolérance, inchangé.
+`ddr5` : kits 32Go occasion LeBonCoin 380-440€ (hors un point bas isolé à
+150€) vs 13€/Go actuel (416€ pour 32Go) -- cohérent, inchangé. `ssd`/`nvme`
+: pas de nouvelle donnée occasion FR directe ce jour, aucun signal fort de
+changement -- inchangés (0,115€/Go). `hdd` non revérifié (dernière
+vérification le 11-05, trop récente).
+
+Curseur `verification-cursor.json` avancé (lastIndex 111 → 17, après
+bouclage sur la liste réduite de 113 composants récents/volatils).
+
+**Signalement complémentaire (hors périmètre, pour information)** :
+l'override eBay sur **rtx-5060-ti** reste figé bien au-dessus de la base
+depuis le 2026-12-23 (10e jour consécutif signalé sans résolution côté
+pipeline) et l'override sur **rtx-5090** affiche de nouveau un chiffre
+aberrant (~8487€, écarté comme non fiable dans cette vérification). Autre
+dérive du même type côté RAM/stockage : `src/data/agent/storageOverrides.json`
+applique un taux **nvme à 0,178€/Go depuis le 2026-12-25** (7e jour) et
+**ssd à 0,16€/Go depuis aujourd'hui**, tous deux nettement au-dessus de la
+base de référence vérifiée ici (0,115€/Go) et proches ou au-dessus du prix
+NEUF d'entrée de gamme documenté dans storage.ts -- signe probable du même
+biais de mesure côté pipeline eBay que pour les GPU. Correction hors du
+périmètre (fichiers de base uniquement) de cette routine ; à investiguer
+côté `scripts/agent/run.mjs`.

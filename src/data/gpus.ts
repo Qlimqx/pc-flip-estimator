@@ -1915,10 +1915,24 @@ const BASE_GPUS: GpuPricing[] = [
     // conclues (1000-1540€, majorité 1000-1330€) et LeBonCoin (annonces
     // occasion 1000-1300€, ~1300€ pour "comme neuf"). moyen ramené de 1550
     // à 1250€, min de 1300 à 1100€, max de 1800 à 1500€.
-    min: 1100,
-    moyen: 1250,
-    max: 1500,
-    dateMaj: '2026-12-05',
+    //
+    // Recorrigé le 2027-01-01 (vérification quotidienne IA) : nouvelle
+    // hausse nette confirmée par 2 sources indépendantes convergentes --
+    // mon7up.fr (déc. 2026, mis à jour) situe le marché LeBonCoin/Vinted
+    // actuel entre 1700-1900€ (état neuf/très bon état), cohérent avec la
+    // médiane Flipdeal (nov. 2026) à 1700€ citée par le même article ;
+    // confirmé côté neuf par la trajectoire LDLC (1749,95€ le 13/09 ->
+    // 1849,95€ le 09/10 -> 2129,95€ le 09/11, kami-labs.fr) et d'autres
+    // enseignes à 1799-2050€ début novembre, sans signe de baisse (stocks
+    // toujours tendus, pénurie GDDR7). Le correctif du 12-05 s'appuyait sur
+    // des comparateurs generalistes USD (resaleprices.com/jawa.gg) moins
+    // fiables pour le marché FR que les données LeBonCoin directes
+    // d'aujourd'hui. moyen relevé de 1250 à 1800€, min de 1100 à 1550€, max
+    // de 1500 à 2050€.
+    min: 1550,
+    moyen: 1800,
+    max: 2050,
+    dateMaj: '2027-01-01',
     faciliteRevente: 0.85,
     decoteAnciennete: 1.07,
     tier: 5,

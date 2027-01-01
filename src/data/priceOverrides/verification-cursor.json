@@ -1,7 +1,7 @@
 {
-  "lastIndex": 111,
-  "lastRunDate": "2026-12-31",
+  "lastIndex": 17,
+  "lastRunDate": "2027-01-01",
   "lastProcessed": [
-    "rtx-4080", "rtx-4080-super", "rx-9070", "rx-9070-xt"
+    "ryzen-7-3700x", "ryzen-7-3800x", "ryzen-9-3900x", "ryzen-9-3950x"
   ]
 }
