@@ -1060,10 +1060,17 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'Intel Core i5-13400F',
     marque: 'Intel',
     socket: 'LGA1700',
-    min: 115,
-    moyen: 145,
-    max: 175,
-    dateMaj: '2026-10-25',
+    // Corrigé le 2027-01-02 (vérification quotidienne IA) : l'ancienne
+    // moyenne (145€) était quasiment au niveau du prix neuf actuel (149,95€
+    // LDLC/Materiel.net boîte, 154,99-192,31€ Rue du Commerce), ce qui est
+    // intenable pour de l'occasion -- neuf×0,7 ≈ 105-115€. Aucune annonce
+    // LeBonCoin individuelle trouvée ce jour pour confirmer un 2e point
+    // d'occasion direct (changement <30%, donc pas de règle des 2 sources
+    // stricte) -- à reconfirmer sur LeBonCoin au prochain passage.
+    min: 95,
+    moyen: 120,
+    max: 145,
+    dateMaj: '2027-01-02',
     faciliteRevente: 0.8,
     decoteAnciennete: 1.0,
     tier: 4,
@@ -1125,10 +1132,16 @@ const BASE_CPUS: CpuPricing[] = [
     nom: 'AMD Ryzen 7 7700X',
     marque: 'AMD',
     socket: 'AM5',
-    min: 150,
-    moyen: 180,
-    max: 210,
-    dateMaj: '2026-10-10',
+    // Corrigé le 2027-01-02 (vérification quotidienne IA) : 3 sources
+    // convergentes sous l'ancienne fourchette -- neuf ~214€ (comparateur,
+    // relevé du 10/11/2026) → neuf×0,7 ≈ 150€ ; moyenne d'occasion
+    // LeBonCoin observée par zeus-pc.com ~145€ sur 16 annonces ; annonces
+    // LeBonCoin individuelles CPU seul à 135€, 140€, 175€ (excellent état),
+    // 200€ (avec boîte/facture).
+    min: 125,
+    moyen: 155,
+    max: 190,
+    dateMaj: '2027-01-02',
     faciliteRevente: 0.8,
     decoteAnciennete: 1.02,
     tier: 4,

@@ -5576,3 +5576,109 @@ côté `scripts/agent/run.mjs`.
 - **GTX 460** (gpu) : 27.22€ → 27.22€ (36% vs référence)
 - **Radeon HD 7870** (gpu) : 39.18€ → 41.26€ (53% vs référence)
 - **Radeon HD 6870** (gpu) : 25.66€ → 26.91€ (35% vs référence)
+
+### Vérifié par agent IA le 2027-01-02
+
+**Constat préalable** : la section "Rejetés" du jour (74 entrées) est
+identique composant pour composant à celle du 01-01 (0 entrée réellement
+nouvelle, 3 entrées qui étaient rejetées hier ne le sont plus aujourd'hui :
+`ryzen-5-3600x`, `rtx-2080-super`, `rtx-4060`) -- même diagnostic reconduit
+depuis le 12-13 : écart structurel entre prix demandés eBay et marché
+d'occasion FR réel (LeBonCoin), pas un vrai mouvement de marché. Aucune
+nouvelle recherche sur ces répétitions ; budget entièrement consacré à la
+Priorité 2.
+
+**Méthode** : budget 22 entrées (Priorité 2, rotation
+`verification-cursor.json`, 17→39 sur la liste réduite de 121 composants
+récents/volatils -- CPU Intel 10e gén.+/AMD Ryzen 3000+, GPU RTX
+20xx-50xx/RX 5000-9000, Intel Arc inclus). 3 agents de recherche web en
+parallèle (LDLC/TopAchat/Materiel.net/Rue du Commerce/Amazon/Cdiscount
+pour le neuf ; LeBonCoin/Amazon occasion/eBay.fr particuliers pour
+l'occasion, variantes filtrées -- K/KF/X/X3D/G distingués ; sanity-check
+neuf×0,7), sans jamais utiliser un chiffre eBay-pipeline isolé comme
+référence.
+
+**Résultat : 2 corrections sur 22 entrées vérifiées.**
+
+**Corrigées (2)** :
+- **i5-13400f** (cpu) : 115/145/175€ → **95/120/145€**. L'ancienne
+  moyenne (145€) était quasiment au niveau du prix neuf actuel (149,95€
+  LDLC/Materiel.net boîte, 154,99-192,31€ Rue du Commerce) → neuf×0,7 ≈
+  105-115€. Aucune annonce LeBonCoin individuelle trouvée ce jour pour
+  une 2e source d'occasion directe (changement de -17%, sous le seuil de
+  30% imposant 2 sources) -- à reconfirmer sur LeBonCoin au prochain
+  passage.
+- **ryzen-7-7700x** (cpu) : 150/180/210€ → **125/155/190€**. 3 sources
+  convergentes : neuf ~214€ (comparateur, relevé du 10/11/2026) →
+  neuf×0,7 ≈ 150€ ; moyenne d'occasion LeBonCoin observée par
+  zeus-pc.com ~145€ sur 16 annonces ; annonces LeBonCoin individuelles
+  CPU seul à 135€, 140€, 175€ (excellent état), 200€ (avec boîte/facture).
+
+**Confirmées correctes, aucun changement (20)** :
+- `ryzen-5-5500`, `ryzen-5-5600`, `ryzen-5-5600g`, `ryzen-5-5600x`,
+  `ryzen-7-5700x` : fourchettes cohérentes avec neuf×0,7 et/ou annonces
+  LeBonCoin directes trouvées.
+- `i5-11600k`, `i5-12400f` : aucune annonce LeBonCoin individuelle
+  exploitable trouvée ce jour (uniquement des prix reconditionneurs pro ou
+  des variantes différentes -- KF confondu) ; pas de contradiction nette
+  (>15%) avec la base actuelle -- à revérifier directement sur LeBonCoin
+  au prochain passage.
+- `ryzen-9-5900x` : 2 annonces LeBonCoin CPU seul (~240€/270€) dans la
+  tolérance du moyen actuel (280€).
+- `ryzen-7-5800x` : corrigé récemment (10-18), aucune donnée fraîche
+  contraire.
+- `ryzen-7-5800x3d` : fourchette corrigée le 12-16 confirmée -- un
+  commentaire Dealabs évoque 400-450€ en occasion (cohérent avec le max
+  actuel 410€) mais source unique et antérieure, pas de preuve d'une
+  poursuite de la hausse depuis le 12-16.
+- `ryzen-9-5950x` : vérifié pour de vrai (jamais fait individuellement
+  avant) -- neuf NOS ~320-375€ (×0,7 ≈ 226-262€) + annonce LeBonCoin 300€
+  encadrent bien le triplet actuel [250,280,315].
+- `i5-12600k`, `i7-12700k` : neuf×0,7 cohérent avec la base actuelle,
+  pas de contradiction.
+- `i9-12900k` : neuf×0,7 (~315-330€) au-dessus de la base, mais un
+  comparateur (zeus-pc.com, 15 annonces LeBonCoin) situe la moyenne
+  d'occasion réelle ~230€, proche de la base -- écart <15%, inchangé.
+- `i9-12900ks` : signal haussier côté neuf×0,7 (~357-385€ vs base
+  280€) mais une seule annonce LeBonCoin exploitable (~350€) sans 2e
+  source convergente -- pas de changement faute de corroboration, à
+  revérifier avec davantage d'annonces.
+- `ryzen-5-7600`, `ryzen-5-7600x` : clusters LeBonCoin (plusieurs
+  annonces 80-160€) dans la tolérance des fourchettes actuelles.
+- `i5-13600k`, `i5-13500` : neuf×0,7 et annonces LeBonCoin convergents
+  avec les bases actuelles (13500 confirmé depuis sa correction du 12-23).
+
+Curseur `verification-cursor.json` avancé (lastIndex 17 → 39, sur la
+liste réduite de 121 composants récents/volatils).
+
+**RAM/stockage** : vérification légère. `ddr5` (13€/Go, 32Go=416€) :
+aucune annonce LeBonCoin datée trouvée aujourd'hui, repères neufs
+(Grosbill/Materiel.net/Dealabs, non datés précisément) 400-800€ selon le
+kit, dans l'ordre de grandeur -- inchangé, donnée insuffisante pour
+trancher. `ssd`/`nvme` (0,115€/Go) : pas de prix d'occasion FR direct
+trouvé ; presse tech confirme la pénurie NAND toujours active (Kioxia :
+production 2026 déjà vendue, tension probable jusqu'en 2027) mais
+TrendForce prévoit une baisse de 0 à 5% des prix CONTRACTUELS NAND dès le
+T1 2027 (les prix de détail suivent avec retard) -- aucun signal de
+changement pour l'occasion aujourd'hui, inchangé. `ddr3`/`ddr4`/`hdd` non
+revérifiés aujourd'hui (dernières vérifications trop récentes ou hors
+budget du jour).
+
+**Signalement complémentaire (hors périmètre, pour information -- suite
+du signalement du 01-01, la dérive s'aggrave)** :
+- **rtx-5060-ti** : override eBay toujours figé à dateMaj 2026-12-23,
+  soit 11 jours consécutifs sans mise à jour, toujours bien au-dessus de
+  la base vérifiée.
+- **rtx-5090** : override eBay à nouveau aberrant aujourd'hui (7786,7€,
+  dateMaj 2027-01-02) contre une base vérifiée ~5200/5800/6500€ --
+  confirmé par la nouvelle section "Écarts notables acceptés" de
+  PRICE_REVIEW.md qui le signale explicitement à 34% d'écart vs référence
+  tout en l'ayant appliqué.
+- **storageOverrides.json** : `nvme` toujours figé à 0,178€/Go depuis le
+  2026-12-25 (9 jours consécutifs), `ssd` à 0,158€/Go (mis à jour
+  aujourd'hui mais toujours ~37% au-dessus de la base vérifiée
+  0,115€/Go).
+Correction hors du périmètre (fichiers de base uniquement) de cette
+routine ; pattern qui persiste et s'aggrave depuis au moins le 12-25 sans
+résolution côté `scripts/agent/run.mjs` -- recommande une investigation
+humaine de ce pipeline.
